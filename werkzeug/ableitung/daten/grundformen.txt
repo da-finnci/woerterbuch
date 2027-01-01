@@ -1,0 +1,2373 @@
+# Substantive mit Beugung und Definition aus der Sprachkenntnis von Claude Opus 5.6: Wort; S; Genitivendungen|Mehrzahl; Definition
+Abbasside;S;n|Abbassiden;Angehöriger einer Dynastie von Kalifen
+Abbasiden;S;|Abbasiden;Dynastie von Kalifen
+Abbreviator;S;s|Abbreviatoren;früher: päpstlicher Schreiber
+Abchasier;S;s|Abchasier;Angehöriger eines Volkes im Kaukasus
+Abderit;S;en|Abderiten;einfältiger Mensch, Schildbürger
+Abendruh;S;|;gehoben: Stille am Abend
+Abenteuerei;S;|Abenteuereien;leichtsinniges Suchen nach Abenteuern
+Abenteurerei;S;|Abenteurereien;leichtsinniges Suchen nach Abenteuern
+Abermilliarden;S;|Abermilliarden;sehr viele Milliarden
+Aberdutzende;S;|Aberdutzende;sehr viele Dutzende
+Abfalter;S;s|Abfalter;landschaftlich: Schmetterling
+Abfang;S;s,es|;Schnabel und Fänge eines Greifvogels
+Abgriff;S;s,es|Abgriffe;Anschluss in der Mitte einer Spule
+Abgunst;S;|;veraltet: Missgunst
+Ablativus;S;|Ablativus;fünfter Fall im Latein
+Abmangel;S;s|;schweiz.: Mangel, Fehlbetrag
+Abmaß;S;es|Abmaße;Abweichung vom Nennmaß
+Abmoderation;S;|Abmoderationen;Schlussworte einer Sendung
+Abmontage;S;|Abmontagen;Abbau
+Abolition;S;|Abolitionen;Einstellung eines Strafverfahrens; Abschaffung
+Abolitionismus;S;|;Bewegung zur Abschaffung der Sklaverei
+Abolitionist;S;en|Abolitionisten;Gegner der Sklaverei
+Aboriginal;S;s|Aboriginals;Ureinwohner Australiens
+Abortus;S;|Abortus;Fehlgeburt
+Abreaktion;S;|Abreaktionen;Abbau innerer Spannung
+Abreicherung;S;|Abreicherungen;Senkung eines Gehalts, etwa von Uran
+Abreife;S;|;letzte Reifung von Getreide
+Abrutsch;S;s,es|Abrutsche;Nachgeben von Erde am Hang
+Abruzzese;S;n|Abruzzesen;Bewohner einer Bergregion in Italien
+Abschrankung;S;|Abschrankungen;Sperre aus Schranken
+Abstäubung;S;|Abstäubungen;Entfernen von Staub
+Absätzchen;S;s|Absätzchen;kleiner Absatz
+Abtestat;S;s,es|Abtestate;Unterschrift am Ende einer Vorlesung
+Abtwiler;S;s|Abtwiler;Einwohner eines Ortes in der Schweiz
+Abwicklung;S;|Abwicklungen;Durchführung; Auflösung einer Firma
+Accelerando;S;s|Accelerandos,Accelerandi;Musikstelle, die schneller wird
+Ache;S;|Achen;fließendes Wasser, Bergbach
+Adduktor;S;s|Adduktoren;Muskel, der ein Glied heranzieht
+Adiabat;S;en|Adiabaten;Kurve ohne Austausch von Wärme
+Adiabate;S;|Adiabaten;Kurve ohne Austausch von Wärme
+Adjunktion;S;|Adjunktionen;Hinzufügung; logisches Oder
+Adlung;S;|Adlungen;Erhebung in den Adelsstand
+Admiraner;S;s|Admiraner;Anhänger eines Wiener Fußballvereins
+Adoleszent;S;en|Adoleszenten;Jugendlicher
+Adsorbens;S;|Adsorbenzien,Adsorbentia;Stoff, der andere an sich bindet
+Adveniat;S;s|Adveniats;Kirchensammlung zu Weihnachten
+Adventist;S;en|Adventisten;Anhänger einer christlichen Freikirche
+Adverb;S;s|Adverbien;Umstandswort
+Aeronaut;S;en|Aeronauten;Luftfahrer
+Aeronomie;S;|;Lehre von der hohen Atmosphäre
+Afferenz;S;|Afferenzen;Erregung, die zum Gehirn läuft
+Afghane;S;n|Afghanen;Einwohner Afghanistans; Windhund
+Afro;S;s|Afros;kurz für Afrolook, krause Frisur
+Afrobeat;S;s|;Musik aus Nigeria mit Jazz und Funk
+Agar;S;s|;Geliermittel aus Algen
+Agglutinin;S;s|Agglutinine;Stoff, der Zellen verklumpt
+Agrochemie;S;|;Chemie für die Landwirtschaft
+Agrochemikalie;S;|Agrochemikalien;chemisches Mittel für die Landwirtschaft
+Agroindustrie;S;|Agroindustrien;industrielle Landwirtschaft
+Aktivum;S;s|Aktiva;Vermögenswert in der Bilanz
+Aktor;S;s|Aktoren;Bauteil, das Signale in Bewegung umsetzt
+Akustiker;S;s|Akustiker;Fachmann für Schall oder Hörgeräte
+Alaaf;S;s|Alaafs;Hochruf im Kölner Karneval
+Alarmismus;S;|;übertriebene Warnung vor Gefahren
+Alawit;S;en|Alawiten;Anhänger einer islamischen Gruppe in Syrien
+Alba;S;|Alben;weißes Gewand des Priesters
+Aleph;S;s|Alephs;erster hebräischer Buchstabe
+Alevit;S;en|Aleviten;Anhänger einer islamischen Gruppe in der Türkei
+Algebraisierung;S;|Algebraisierungen;Umformung in Algebra
+Algorithmus;S;|Algorithmen;Rechenverfahren in festen Schritten
+Alias;S;|Alias,Aliasse;Deckname
+Alkaloid;S;s|Alkaloide;giftiger Pflanzenstoff
+Alkan;S;s|Alkane;gesättigter Kohlenwasserstoff
+Alken;S;s|Alkene;ungesättigter Kohlenwasserstoff
+Alkoholisierung;S;|Alkoholisierungen;Versetzen mit Alkohol; Rausch
+Allel;S;s|Allele;Form eines Gens
+Allokation;S;|Allokationen;Zuweisung von Mitteln
+Allquantor;S;s|Allquantoren;logisches Zeichen für „für alle“
+Aloha;S;s|Alohas;Gruß auf Hawaii
+Alumnus;S;|Alumni;Absolvent einer Hochschule
+Amid;S;s|Amide;Verbindung aus Ammoniak
+Amniozentese;S;|Amniozentesen;Untersuchung des Fruchtwassers
+Amstettner;S;s|Amstettner;Einwohner einer Stadt in Niederösterreich
+Amtei;S;|Amteien;veraltet: Amtsbereich
+Amusement;S;s|Amusements;Vergnügen
+Amygdaloid;S;s|Amygdaloide;Teil des Gehirns, Mandelkern
+Amyloid;S;s|Amyloide;krankhaft abgelagertes Eiweiß
+Anaconda;S;|Anacondas;südamerikanische Riesenschlange
+Anaglyph;S;en|Anaglyphen;Bild für räumliches Sehen mit Farbbrille
+Analysator;S;s|Analysatoren;Gerät zum Untersuchen
+Andersheit;S;|Andersheiten;Verschiedenheit
+Androgen;S;s|Androgene;männliches Geschlechtshormon
+Anfrischung;S;|Anfrischungen;Auffrischung
+Angelei;S;|Angeleien;ugs.: ständiges Angeln
+Angiogenese;S;|Angiogenesen;Bildung neuer Blutgefäße
+Anglikaner;S;s|Anglikaner;Angehöriger der englischen Staatskirche
+Angora;S;s|Angoras;Wolle vom Kaninchen
+Anima;S;|Animas;Seele; weiblicher Teil im Mann nach Jung
+Animal;S;s|Animals;scherzhaft: Tier
+Ankick;S;s|Ankicks;Anstoß beim Fußball
+Ankopplung;S;|Ankopplungen;Verbinden durch Kuppeln
+Ankünder;S;s|Ankünder;jemand, der etwas ankündigt
+Anmoderation;S;|Anmoderationen;einleitende Worte einer Sendung
+Annektion;S;|Annektionen;gewaltsame Aneignung eines Gebiets
+Annelide;S;n|Anneliden;Ringelwurm
+Annonce;S;|Annoncen;Kleinanzeige
+Anraser;S;s|Anraser;ugs.: jemand, der sich zu schnell nähert
+Anriss;S;es|Anrisse;feiner Riss; vorgezeichnete Linie
+Anschober;S;s|Anschober;Haufen aus Heu oder Garben
+Anstieg;S;s,es|Anstiege;Zunahme; Weg nach oben
+Antarktik;S;|;Gebiet um den Südpol
+Antestat;S;s,es|Antestate;Unterschrift am Anfang einer Vorlesung
+Anthocyan;S;s|Anthocyane;roter oder blauer Pflanzenfarbstoff
+Anthropoide;S;n|Anthropoiden;Menschenaffe
+Antialiasing;S;s|;Glätten von Stufen in Bildern
+Antidot;S;s|Antidote;Gegengift
+Antiemetikum;S;s|Antiemetika;Mittel gegen Erbrechen
+Antiklinale;S;|Antiklinalen;Sattel im gefalteten Gestein
+Antimykotikum;S;s|Antimykotika;Mittel gegen Pilze
+Antioxidans;S;|Antioxidantien,Antioxidanzien;Stoff gegen Oxidation
+Antipasto;S;s|Antipasti;italienische Vorspeise
+Antirheumatikum;S;s|Antirheumatika;Mittel gegen Rheuma
+Antitranspirant;S;s,es|Antitranspirante,Antitranspirants;Mittel gegen Schwitzen
+Anwachs;S;es|Anwachse;Zunahme
+Anwahl;S;|Anwahlen;Wählen einer Nummer
+Anwuchs;S;es|Anwüchse;junger Wald
+Anästhesiologie;S;|;Lehre von der Betäubung
+Apokalyptik;S;|;Lehre vom Weltuntergang
+Apokalyptiker;S;s|Apokalyptiker;jemand, der den Weltuntergang verkündet
+Apophenie;S;|Apophenien;Wahn, überall Zusammenhänge zu sehen
+Aquamanile;S;|Aquamanilen;mittelalterliches Gießgefäß
+Arabisierung;S;|Arabisierungen;Anpassung an die arabische Kultur
+Archaeopteryx;S;|Archaeopteryxe;Urvogel
+Archaik;S;|;früheste Zeit einer Kultur
+Archivalie;S;|Archivalien;Schriftstück in einem Archiv
+Archont;S;en|Archonten;höchster Beamter im alten Athen
+Argiver;S;s|Argiver;Einwohner einer altgriechischen Stadt
+Aromat;S;en|Aromaten;ringförmige chemische Verbindung; Duftstoff
+Arpeggio;S;s|Arpeggien,Arpeggios;Akkord mit Tönen nacheinander
+Arpeggione;S;s|Arpeggionen;Mischung aus Cello und Gitarre
+Arrangeur;S;s|Arrangeure;jemand, der Musik einrichtet
+Arsenid;S;s|Arsenide;Verbindung mit Arsen
+Arteriosklerose;S;|Arteriosklerosen;Verkalkung der Adern
+Arthroskopie;S;|Arthroskopien;Spiegelung eines Gelenks
+Artillerist;S;en|Artilleristen;Soldat an Geschützen
+Aschkenasim;S;|Aschkenasim;Juden aus Mittel- und Osteuropa
+Aszites;S;|Aszites;Bauchwassersucht
+Ascites;S;|Ascites;Bauchwassersucht
+Asiatikum;S;s|Asiatika;Werk oder Gegenstand aus Asien
+Aszet;S;en|Aszeten;enthaltsam lebender Mensch
+Aszetiker;S;s|Aszetiker;enthaltsam lebender Mensch
+Athener;S;s|Athener;Einwohner der griechischen Hauptstadt
+Athenienser;S;s|Athenienser;Einwohner des alten Athen
+Attitude;S;|Attituden;Haltung im Ballett; Einstellung
+Attraktivierung;S;|Attraktivierungen;Verschönerung, Aufwertung
+Audition;S;|Auditionen;Vorsprechen, Vorsingen
+Aufflug;S;s,es|Aufflüge;Flug nach oben
+Aufputz;S;es|;auffälliger Schmuck
+Augur;S;en|Auguren;altrömischer Priester, der die Zukunft deutet
+Auguste;S;|Augusten;Kartenname oder Clown
+Aurikel;S;|Aurikeln;gelbe Schlüsselblume der Alpen
+Aushandlung;S;|Aushandlungen;Einigung nach Gesprächen
+Auskopplung;S;|Auskopplungen;Song, der einzeln vom Album erscheint
+Auslenkung;S;|Auslenkungen;Bewegung aus der Ruhelage
+Auslösbarkeit;S;|Auslösbarkeiten;Möglichkeit, etwas auszulösen
+Ausmarsch;S;s,es|Ausmärsche;Abzug einer Truppe
+Auspizium;S;s|Auspizien;Vorzeichen; Schirmherrschaft
+Ausriss;S;es|Ausrisse;herausgerissenes Stück
+Ausrückung;S;|Ausrückungen;Einsatz der Feuerwehr
+Ausspiel;S;s,es|;erstes Ausspielen beim Kartenspiel
+Ausspitzung;S;|Ausspitzungen;Anschärfen eines Bohrers
+Ausstrich;S;s,es|Ausstriche;Probe auf einem Glasplättchen
+Aust;S;s,es|;norddeutsch: Ernte
+Austrokanadier;S;s|Austrokanadier;Kanadier aus Österreich
+Auszackung;S;|Auszackungen;Rand mit Zacken
+Autodidaxie;S;|;Lernen ohne Lehrer
+Autonomist;S;en|Autonomisten;Kämpfer für Selbstständigkeit
+Autorefraktion;S;|Autorefraktionen;automatische Messung der Sehschärfe
+Autorenschaft;S;|;Verfassersein
+Avance;S;|Avancen;Entgegenkommen; Annäherung
+Aviation;S;|;Luftfahrt
+Aware;S;n|Awaren;Angehöriger eines früheren Steppenvolkes
+Axamer;S;s|Axamer;Einwohner eines Ortes in Tirol
+Azotämie;S;|Azotämien;zu viel Stickstoff im Blut
+Azteke;S;n|Azteken;Angehöriger eines alten Volkes in Mexiko
+Babuschka;S;|Babuschkas;russisch: Großmutter
+Bafög;S;s|Bafögs;ugs.: staatliches Geld für Studenten
+Bajuware;S;n|Bajuwaren;alter oder scherzhafter Name für einen Bayern
+Bakelit;S;s|;früher Kunststoff
+Bakteriophage;S;n|Bakteriophagen;Virus, das Bakterien befällt
+Balinese;S;n|Balinesen;Einwohner einer Insel in Indonesien
+Banalisierung;S;|Banalisierungen;Vereinfachung ins Platte
+Banditentum;S;s|;Treiben von Räubern
+Banking;S;s|;Bankgeschäfte
+Banquette;S;|Banquettes;gepolsterte Bank
+Bantam;S;s|Bantams;kleines Zwerghuhn
+Bantuistik;S;|;Lehre von afrikanischen Sprachen
+Barracuda;S;s|Barracudas;räuberischer Fisch der Meere
+Barrakuda;S;s|Barrakudas;räuberischer Fisch der Meere
+Barter;S;s|;Tauschhandel
+Bastelei;S;|Basteleien;Basteln; Gebasteltes
+Batist;S;s|Batiste;feiner, dichter Stoff
+Bauerntum;S;s|;Leben und Stand der Bauern
+Baulichkeit;S;|Baulichkeiten;Gebäude
+Bazille;S;|Bazillen;ugs.: Krankheitserreger
+Bechamel;S;|;weiße Soße
+Beduine;S;n|Beduinen;arabischer Nomade
+Begierlichkeit;S;|Begierlichkeiten;Verlangen
+Begine;S;|Beginen;fromme Frau in einer Gemeinschaft ohne Gelübde
+Behandler;S;s|Behandler;Arzt oder Therapeut
+Behaviorismus;S;|;Lehre vom beobachtbaren Verhalten
+Behaviorist;S;en|Behavioristen;Anhänger einer Lehre vom Verhalten
+Behaviourist;S;en|Behaviouristen;Anhänger einer Lehre vom Verhalten
+Behübschung;S;|Behübschungen;österr.: Verschönerung
+Beiprogramm;S;s,es|Beiprogramme;Zusatz zum Hauptprogramm
+Beisl;S;s|Beisln,Beisl;österr.: einfaches Gasthaus
+Bellizist;S;en|Bellizisten;Befürworter eines Krieges
+Beplankung;S;|Beplankungen;Verkleidung mit Platten
+Beriemung;S;|Beriemungen;Bezug mit Riemen
+Beteilung;S;|Beteilungen;österr.: Zuteilung
+Bijektion;S;|Bijektionen;umkehrbar eindeutige Zuordnung
+Biking;S;s|;Fahren mit Rad oder Motorrad
+Bildnerei;S;|Bildnereien;gehoben: Bildhauerei
+Billet;S;s|Billets;Eintrittskarte; Briefchen
+Billetteur;S;s|Billetteure;österr.: Platzanweiser
+Biohof;S;s,es|Biohöfe;ökologischer Bauernhof
+Bioindikator;S;s|Bioindikatoren;Lebewesen, das die Umwelt anzeigt
+Biobetrieb;S;s,es|Biobetriebe;ökologisch arbeitender Betrieb
+Biofrau;S;|Biofrauen;ugs.: Frau, die auf Ökokost achtet
+Bioprodukt;S;s,es|Bioprodukte;ökologisch erzeugte Ware
+Biosensor;S;s|Biosensoren;Messgerät mit biologischem Teil
+Biotechnologe;S;n|Biotechnologen;Forscher, der Lebewesen technisch nutzt
+Biowaffe;S;|Biowaffen;Waffe mit Krankheitserregern
+Biologismus;S;|Biologismen;einseitig biologische Erklärung
+Biplot;S;s|Biplots;Diagramm für Daten und Merkmale zugleich
+Birnchen;S;s|Birnchen;kleine Birne
+Bisimulation;S;|Bisimulationen;Gleichwertigkeit zweier Systeme in der Informatik
+Bizone;S;|;britisch-amerikanisches Gebiet nach 1945
+Blankeneser;S;s|Blankeneser;Einwohner eines Hamburger Stadtteils
+Blastoderm;S;s|Blastoderme;Keimhaut
+Blastomer;S;s|Blastomere;Zelle durch Furchung
+Blatter;S;|Blattern;Hautbläschen; früher: Pocken
+Blattl;S;s|Blattln;österr.: Blättchen, Zeitung
+Blattlosigkeit;S;|;Fehlen von Blättern
+Blubb;S;s|Blubbs;ugs.: Geräusch einer Blase; kleine Menge
+Blättlein;S;s|Blättlein;kleines Blatt
+Blödler;S;s|Blödler;ugs.: Spaßmacher
+Bonanza;S;|Bonanzas;reiche Erzader; Glücksgriff
+Boogie;S;s|Boogies;kurz für Boogie-Woogie, ein Tanz
+Boomerang;S;s,es|Boomerangs,Boomerange;Wurfholz, das zurückkommt
+Borrelie;S;|Borrelien;Bakterium, das Zecken übertragen
+Bosniake;S;n|Bosniaken;muslimischer Bewohner Bosniens
+Boson;S;s|Bosonen;Elementarteilchen mit ganzzahligem Spin
+Boulette;S;|Bouletten;berlinerisch: Frikadelle
+Boykotteur;S;s|Boykotteure;jemand, der etwas boykottiert
+Brahmanentum;S;s|;Lehre der obersten Hindukaste
+Braille;S;|;Blindenschrift
+Bravur;S;|Bravuren;meisterhaftes Können
+Brettl;S;s|Brettln;süddt.: Ski; Kleinkunstbühne
+Brezn;S;|Brezn;süddt.: Brezel
+Brezen;S;|Brezen;süddt.: Brezel
+Brigadist;S;en|Brigadisten;Mitglied einer Brigade
+Brillant;S;en|Brillanten;geschliffener Diamant
+Bronchie;S;|Bronchien;Ast der Luftröhre
+Brutalo;S;s|Brutalos;ugs.: roher Mensch
+Brutto;S;s|Bruttos;Betrag vor Abzügen
+Buddy;S;s|Buddys;ugs.: Freund, Kumpel
+Buklee;S;s|Buklees;Garn mit Schlingen
+Bungee;S;s|;Springen am Gummiseil
+Bureau;S;s|Bureaus;Büro in alter Schreibung
+Burmese;S;n|Burmesen;Einwohner Birmas
+Bushido;S;s|;Ehrenregeln der Samurai
+Buxtehuder;S;s|Buxtehuder;Einwohner einer Stadt bei Hamburg
+Bähnli;S;s|Bähnli;schweiz.: kleine Bahn
+Bälde;S;|;nur „in Bälde“: bald
+Bändlein;S;s|Bändlein;kleines Band
+Bänklein;S;s|Bänklein;kleine Bank
+Bäuerlein;S;s|Bäuerlein;kleiner Bauer; Rülpser eines Babys
+Büchschen;S;s|Büchschen;kleine Dose
+Büffet;S;s|Büffets;Speisen zur Selbstbedienung; Anrichte
+Büffett;S;s|Büffetts;Speisen zur Selbstbedienung; Anrichte
+Bündlung;S;|Bündlungen;Zusammenfassen
+Calceolarie;S;|Calceolarien;Pantoffelblume
+Camellia;S;|Camellias;Zierstrauch mit rosenartigen Blüten
+Canzone;S;|Canzoni;italienisches Lied
+Carabiniere;S;s|Carabinieri;italienischer Polizist
+Caramba;S;s|Carambas;Fluch: Donnerwetter
+Caravelle;S;|Caravellen;früheres Segelschiff; Flugzeug
+Carbamat;S;s|Carbamate;Salz der Carbaminsäure
+Cardigan;S;s|Cardigans;Strickjacke
+Carillon;S;s|Carillons;Glockenspiel
+Carotinoid;S;s|Carotinoide;gelbroter Naturfarbstoff
+Carrier;S;s|Carriers;Anbieter von Transport oder Netzen
+Carton;S;s|Cartons;Karton in fremder Schreibung
+Cartridge;S;|Cartridges;austauschbarer Behälter
+Cassette;S;|Cassetten;Kassette in fremder Schreibung
+Catchen;S;s|;Ringen als Schau
+Caucus;S;|Caucus;amerikanische Vorwahl in einer Versammlung
+Cellophan;S;s|;durchsichtige Folie
+Cembalist;S;en|Cembalisten;Spieler eines alten Tasteninstruments
+Challenger;S;s|Challengers;Herausforderer
+Champus;S;|;ugs.: Champagner
+Chartist;S;en|Chartisten;englischer Arbeiterkämpfer; Deuter von Börsenkurven
+Chassid;S;s|Chassidim;Anhänger einer frommen jüdischen Bewegung
+Chemikant;S;en|Chemikanten;Facharbeiter der chemischen Industrie
+Cherub;S;s|Cherubim,Cherubinen;Engel, der das Paradies bewacht
+Chirotherapie;S;|Chirotherapien;Behandlung der Gelenke mit der Hand
+Chlamydie;S;|Chlamydien;krank machendes Bakterium
+Chloroplast;S;en|Chloroplasten;grüner Teil der Pflanzenzelle
+Chronometrie;S;|Chronometrien;Zeitmessung
+Cinematograph;S;en|Cinematographen;früher Filmapparat
+Cirrus;S;|Cirrus,Cirren;Federwolke
+Claqueur;S;s|Claqueure;bezahlter Beifallklatscher
+Clenbuterol;S;s|;Mittel zum Masten und Dopen
+Closure;S;|Closures;Funktion mit ihrer Umgebung beim Programmieren
+Clübchen;S;s|Clübchen;kleiner Club
+Codec;S;s|Codecs;Verfahren zum Packen von Bild und Ton
+Coleur;S;|Coleuren;Farbe einer Studentenverbindung
+Colibri;S;s|Colibris;winziger Vogel, Kolibri
+Collegium;S;s|Collegien;Kollegium in alter Schreibung
+Comic;S;s|Comics;gezeichnete Bildergeschichte
+Commodore;S;s|Commodores;Flottenführer
+Commune;S;|Communen;Kommune in fremder Schreibung
+Compagnon;S;s|Compagnons;Teilhaber, Gefährte
+Comtesse;S;|Comtessen;unverheiratete Gräfin
+Concertino;S;s|Concertinos;kleines Konzert
+Connaisseur;S;s|Connaisseurs;Kenner
+Connaisseuse;S;|Connaisseusen;Kennerin
+Conquista;S;|;Eroberung Mittel- und Südamerikas
+Cornet;S;s,es|Cornets,Cornette;Waffeltüte; Blechblasinstrument
+Cortison;S;s|;entzündungshemmendes Hormon
+Crimpen;S;s|;Klemmen von Kabeln
+Cuisine;S;|Cuisines;Küche, Kochkunst
+Cyanid;S;s|Cyanide;Salz der Blausäure
+Cyanobakterium;S;s|Cyanobakterien;Blaualge
+Cyberpunk;S;s|Cyberpunks;düstere Zukunftsliteratur
+Cybersex;S;es|;Erotik über den Computer
+Cyberwelt;S;|Cyberwelten;Welt im Netz
+Dachung;S;|Dachungen;Dachdeckung
+Dahlie;S;|Dahlien;Gartenblume im Herbst
+Dekorator;S;s|Dekoratoren;Gestalter von Räumen
+Decodierung;S;|Decodierungen;Entschlüsselung
+Dederon;S;s|;Kunstfaser der DDR
+Deixis;S;|;Zeigen mit Wörtern wie „hier“
+Dekoder;S;s|Dekoder;Entschlüsselungsgerät
+Demoaufnahme;S;|Demoaufnahmen;Aufnahme zum Vorspielen
+Demoskop;S;en|Demoskopen;Meinungsforscher
+Dengue;S;|;tropisches Fieber
+Denitrifikation;S;|Denitrifikationen;Abbau von Nitrat durch Bakterien
+Denunziantentum;S;s|;Treiben von Verrätern
+Depletion;S;|Depletionen;Verminderung im Körper
+Depositum;S;s|Depositen,Deposita;hinterlegter Wert
+Desalination;S;|Desalinationen;Entsalzung
+Desertation;S;|Desertationen;Fahnenflucht
+Desertifikation;S;|Desertifikationen;Entstehen von Wüste
+Desorganisation;S;|Desorganisationen;Unordnung
+Desorption;S;|Desorptionen;Freisetzen gebundener Stoffe
+Destillat;S;s,es|Destillate;durch Verdampfen gewonnene Flüssigkeit
+Detektivität;S;|Detektivitäten;Empfindlichkeit eines Messgeräts
+Deutschtum;S;s|;deutsche Eigenart
+Devolution;S;|Devolutionen;Übergang von Rechten
+Dezil;S;s|Dezile;Zehntel einer geordneten Menge
+Dharma;S;s|Dharmas;Weltgesetz im Hinduismus
+Diabolo;S;s|Diabolos;Spiel mit Doppelkegel und Schnur
+Diagnostikum;S;s|Diagnostika;Mittel zur Untersuchung
+Diakonisse;S;|Diakonissen;evangelische Schwester
+Dianetik;S;|;Lehre der Scientology
+Dieder;S;s|Dieder;Gebilde aus zwei Flächen
+Dielektrikum;S;s|Dielektrika;nicht leitender Stoff
+Differentiation;S;|Differentiationen;Ableiten; Aufspaltung
+Differenziation;S;|Differenziationen;Ableiten; Aufspaltung
+Digitizer;S;s|Digitizer;Gerät zum Umwandeln in Daten
+Diglycerid;S;s|Diglyceride;Fett mit zwei Fettsäuren
+Dimensionalität;S;|Dimensionalitäten;Zahl der Ausdehnungen
+Dipteren;S;|Dipteren;Fliegen und Mücken
+Dirndl;S;s|Dirndln;österr.: Trachtenkleid; Mädchen
+Diskretisierung;S;|Diskretisierungen;Aufteilung in einzelne Schritte
+Dissens;S;es|Dissense;Meinungsverschiedenheit
+Dissidenz;S;|Dissidenzen;Abweichen von der herrschenden Lehre
+Disulfat;S;s|Disulfate;Salz der Dischwefelsäure
+Diversifikation;S;|Diversifikationen;Verbreiterung des Angebots
+Divo;S;s|Divi,Divos;gefeierter Sänger
+Dollarisierung;S;|Dollarisierungen;Umstellung auf den Dollar
+Domestik;S;en|Domestiken;Dienstbote
+Dominator;S;s|Dominatoren;Beherrscher
+Dominum;S;s|Domina;Herrschaft
+Dompteur;S;s|Dompteure;Tierbändiger
+Doublette;S;|Doubletten;doppeltes Stück
+Downbeat;S;s|Downbeats;betonte erste Zeit im Takt
+Download;S;s|Downloads;Herunterladen; geladene Datei
+Downsampling;S;s|Downsamplings;Verringern der Abtastrate
+Dragster;S;s|Dragster;Rennwagen für kurze Strecken
+Drumming;S;s|;Schlagzeugspiel
+Dschihadist;S;en|Dschihadisten;islamistischer Kämpfer
+Duce;S;s|Duces;Titel Mussolinis
+Duellant;S;en|Duellanten;Teilnehmer an einem Zweikampf
+Durchleitung;S;|Durchleitungen;Transport durch ein Netz
+Durchschleifung;S;|Durchschleifungen;Weiterleiten eines Signals
+Durchstieg;S;s,es|Durchstiege;Öffnung zum Durchsteigen
+Dysarthrie;S;|Dysarthrien;Störung des Sprechens
+Dysbalance;S;|Dysbalancen;gestörtes Gleichgewicht der Muskeln
+Dysgrammatismus;S;|;Störung beim Satzbau
+Dyskinesie;S;|Dyskinesien;gestörte Bewegung
+Dyslalie;S;|Dyslalien;Stammeln
+Dyslexie;S;|Dyslexien;Lesestörung
+Dyslexiker;S;s|Dyslexiker;Mensch mit Lesestörung
+Dysmorphomanie;S;|Dysmorphomanien;Wahn, entstellt zu sein
+Dysphagie;S;|Dysphagien;Schluckstörung
+Dysphorie;S;|Dysphorien;Missstimmung
+Dysplasie;S;|Dysplasien;Fehlbildung
+Dyspraxie;S;|Dyspraxien;Störung bei gezielten Bewegungen
+Dysregulation;S;|Dysregulationen;gestörte Steuerung
+Dysthymie;S;|Dysthymien;leichte, dauernde Schwermut
+Dörflein;S;s|Dörflein;kleines Dorf
+Dörfli;S;s|Dörfli;schweiz.: kleines Dorf
+Effektivierung;S;|Effektivierungen;Steigerung der Wirkung
+Egoperspektive;S;|Egoperspektiven;Blick aus den Augen der Spielfigur
+Einkommen;S;s|Einkommen;Verdienst
+Einbuchung;S;|Einbuchungen;Eintragen einer Buchung
+Einfädler;S;s|Einfädler;Hilfe zum Einfädeln
+Einkopplung;S;|Einkopplungen;Einleiten eines Signals
+Einkünfte;S;|Einkünfte;Einnahmen, Verdienst
+Einrede;S;|Einreden;Einwand vor Gericht
+Einriss;S;es|Einrisse;beginnender Riss
+Einsiedel;S;s|Einsiedels;veraltet: Einsiedler
+Einstreu;S;|Einstreuen;Stroh oder Ähnliches im Stall
+Eintiefung;S;|Eintiefungen;Vertiefung
+Eintrachtler;S;s|Eintrachtler;ugs.: Anhänger eines Fußballvereins
+Einverleibung;S;|Einverleibungen;Aneignung
+Einwahl;S;|Einwahlen;Verbinden mit einem Netz
+Einwinterung;S;|Einwinterungen;Vorbereiten auf den Winter
+Einzonung;S;|Einzonungen;schweiz.: Zuordnung zum Bauland
+Ekstatik;S;|;Verzückung als Haltung
+Elastomer;S;s|Elastomere;gummiartiger Kunststoff
+Elben;S;|Elben;Naturgeister, Elfen
+Elektor;S;s|Elektoren;Wähler
+Elektro;S;s|Elektros;ugs.: elektronische Musik
+Elektroaktie;S;|Elektroaktien;Aktie einer Elektrofirma
+Elektroanlage;S;|Elektroanlagen;elektrische Anlage
+Elektropop;S;s|Elektropops;Popmusik mit elektronischem Klang
+Elektroschlag;S;s,es|Elektroschläge;Schlag durch Strom
+Elevin;S;|Elevinnen;Schülerin beim Ballett oder Theater
+Elisabethine;S;|Elisabethinen;Nonne eines Ordens
+Elitarismus;S;|;Denken, zu den Besten zu gehören
+Elysium;S;s|Elysien;Ort der Seligen
+Emulgator;S;s|Emulgatoren;Stoff, der Öl und Wasser mischt
+Endivie;S;|Endivien;bitterer Salat
+Endomorphismus;S;|Endomorphismen;Abbildung einer Struktur auf sich selbst
+Endoparasit;S;en|Endoparasiten;Schmarotzer im Körper
+Endoplasma;S;s|Endoplasmen;innere Schicht der Zelle
+Endorphin;S;s|Endorphine;Glückshormon des Körpers
+Engerl;S;s|Engerln;österr.: Engelchen
+Enigma;S;s|Enigmen,Enigmata;Rätsel; Chiffriermaschine
+Enkerl;S;s|Enkerln;österr.: Enkelkind
+Enterokokke;S;n|Enterokokken;Darmbakterium
+Enthalpie;S;|Enthalpien;Wärmeinhalt
+Entprellung;S;|Entprellungen;Unterdrücken von Mehrfachimpulsen eines Tasters
+Entstaatlichung;S;|Entstaatlichungen;Überführung in Privatbesitz
+Enzyklopädist;S;en|Enzyklopädisten;Verfasser eines großen Nachschlagewerks
+Ephor;S;en|Ephoren;Aufseher im alten Sparta
+Epiglottitis;S;|Epiglottitiden;Entzündung des Kehldeckels
+Epigramm;S;s|Epigramme;kurzes Spottgedicht
+Epimorphismus;S;|Epimorphismen;surjektive Abbildung einer Struktur
+Epitaph;S;s|Epitaphe;Grabinschrift
+Epitestosteron;S;s|;Hormon, wichtig für Dopingtests
+Epithalamus;S;|Epithalami;Teil des Zwischenhirns
+Epitheton;S;s|Epitheta;schmückendes Beiwort
+Epoxyd;S;s|Epoxyde;Verbindung mit Sauerstoffring, Kunstharz
+Erdling;S;s|Erdlinge;Bewohner der Erde
+Erratum;S;s|Errata;Druckfehler
+Erythropoietin;S;s|Erythropoietins;Hormon für rote Blutkörperchen
+Eselein;S;s|Eselein;kleiner Esel
+Eskudo;S;s|Eskudos;alte portugiesische Währung
+Essayistik;S;|;Kunst des Essays
+Etappierung;S;|Etappierungen;Einteilung in Abschnitte
+Etatismus;S;|;starkes Vertrauen in den Staat
+Ethnisierung;S;|Ethnisierungen;Deutung nach der Volksgruppe
+Ethnizität;S;|Ethnizitäten;Zugehörigkeit zu einem Volk
+Ethnozentrismus;S;|;Maßnehmen am eigenen Volk
+Ethologe;S;n|Ethologen;Verhaltensforscher
+Euböer;S;s|Euböer;Bewohner einer griechischen Insel
+Eugeniker;S;s|Eugeniker;Anhänger der Lehre von Erbgesundheit
+Euglena;S;|Euglenen;Augentierchen
+Eukaryot;S;en|Eukaryoten;Lebewesen mit Zellkern
+Eukaryont;S;en|Eukaryonten;Lebewesen mit Zellkern
+Euphemismus;S;|Euphemismen;beschönigendes Wort
+Euphonium;S;s|Euphonien;tiefes Blechblasinstrument
+Eurokrat;S;en|Eurokraten;abwertend: Beamter der EU
+Eutrophikum;S;s|Eutrophika;aufbauendes Mittel
+Evangeliar;S;s,es|Evangeliare,Evangeliarien;Buch der vier Evangelien
+Evangelisierung;S;|Evangelisierungen;Bekehrung zum Christentum
+Exeget;S;en|Exegeten;Ausleger von Texten
+Exemplifikation;S;|Exemplifikationen;Erläuterung an Beispielen
+Exerzitium;S;s|Exerzitien;geistliche Übung
+Exhibitionismus;S;|;Drang, sich nackt zu zeigen
+Exkrement;S;s,es|Exkremente;Ausscheidung
+Exmatrikulation;S;|Exmatrikulationen;Abmeldung von der Hochschule
+Exoplanet;S;en|Exoplaneten;Planet außerhalb unseres Sonnensystems
+Exotismus;S;|Exotismen;Vorliebe für Fremdes
+Expansionismus;S;|;Streben nach mehr Gebiet
+Explanandum;S;s|Explananda;das zu Erklärende
+Extensivierung;S;|Extensivierungen;Nutzung mit weniger Aufwand
+Externat;S;s,es|Externate;Schule ohne Wohnheim
+Externist;S;en|Externisten;österr.: Schüler, der außerhalb wohnt
+Extrakosten;S;|Extrakosten;zusätzliche Ausgaben
+Extrawunsch;S;s,es|Extrawünsche;besonderer Wunsch
+Extremum;S;s|Extrema;höchster oder tiefster Wert
+Exzerpt;S;s,es|Exzerpte;schriftlicher Auszug
+Fake;S;s|Fakes;Fälschung, Schwindel
+Fakir;S;s|Fakire;indischer Asket
+Falange;S;|;spanische faschistische Bewegung
+Falsifikat;S;s,es|Falsifikate;Fälschung
+Fastelovend;S;s|Fastelovends;rheinisch: Fastnacht
+Felache;S;n|Felachen;ägyptischer Bauer
+Feller;S;s|Feller;landschaftlich: Fellhändler
+Femtosekunde;S;|Femtosekunden;billiardstel Sekunde
+Fermion;S;s|Fermionen;Elementarteilchen mit halbzahligem Spin
+Ferroelektrikum;S;s|Ferroelektrika;Stoff mit umpolbarer Ladung
+Fibroblast;S;en|Fibroblasten;Zelle des Bindegewebes
+Fibrose;S;|Fibrosen;Vermehrung von Bindegewebe
+Fibu;S;|Fibus;ugs.: Finanzbuchhaltung
+Figurine;S;|Figurinen;kleine Figur; Kostümentwurf
+Filmographie;S;|Filmographien;Verzeichnis der Filme einer Person
+Firmling;S;s|Firmlinge;Kind, das die Firmung empfängt
+Fisole;S;|Fisolen;österr.: grüne Bohne
+Flacon;S;s|Flacons;Fläschchen für Parfum
+Flade;S;|Fladen;landschaftlich: flacher Kuchen
+Flame;S;n|Flamen;Einwohner Flanderns
+Flaneur;S;s|Flaneure;jemand, der umherschlendert
+Flascherl;S;s|Flascherln;österr.: Fläschchen
+Flause;S;|Flausen;dummer Einfall
+Flavonoid;S;s|Flavonoide;gelber Pflanzenfarbstoff
+Floppy;S;|Floppys;ugs.: Diskette
+Floristik;S;|;Blumenbinderei; Lehre von den Pflanzen eines Gebiets
+Fluorescein;S;s|;leuchtender Farbstoff
+Fluoreszein;S;s|;leuchtender Farbstoff
+Fluoreszin;S;s|;leuchtender Farbstoff
+Flux;S;es|;medizinisch: Fluss; magnetischer Fluss
+Flöckchen;S;s|Flöckchen;kleine Flocke
+Foliant;S;en|Folianten;großes, dickes Buch
+Formalin;S;s|;Desinfektionsmittel, Lösung von Formaldehyd
+Forsythie;S;|Forsythien;gelb blühender Frühlingsstrauch
+Fortbestand;S;s,es|;Weiterbestehen
+Fortexistenz;S;|Fortexistenzen;Weiterbestehen
+Fortzahlung;S;|Fortzahlungen;weitere Zahlung
+Fossil;S;s|Fossilien;versteinertes Lebewesen
+Fotodiode;S;|Fotodioden;Bauteil, das auf Licht reagiert
+Fotopapier;S;s|Fotopapiere;Papier für Bilder
+Fototechnik;S;|Fototechniken;Technik des Fotografierens
+Fraternisation;S;|Fraternisationen;Verbrüderung
+Frauerl;S;s|Frauerln;österr.: Frauchen
+Frikandel;S;|Frikandellen;niederländische Wurst zum Frittieren
+Fritze;S;n|Fritzen;ugs.: Händler oder Mann, abwertend
+Fuchsie;S;|Fuchsien;Zierpflanze mit hängenden Blüten
+Fulleren;S;s|Fullerene;kugelförmiges Molekül aus Kohlenstoff
+Fungizid;S;s|Fungizide;Mittel gegen Pilze
+Funktionalismus;S;|;Lehre, dass der Zweck die Form bestimmt
+Furan;S;s|Furane;giftige ringförmige Verbindung
+Fusionitis;S;|;scherzhaft: Sucht nach Firmenfusionen
+Futurist;S;en|Futuristen;Künstler, der Technik und Tempo feiert
+Fährnis;S;|Fährnisse;gehoben: Gefahr
+Fäkalie;S;|Fäkalien;Kot, Ausscheidung
+Fängerei;S;|Fängereien;ugs.: Fangen
+Färöer;S;|Färöer;Einwohner nordischer Inseln
+Föderalisierung;S;|Föderalisierungen;Aufbau als Bundesstaat
+Förmchen;S;s|Förmchen;kleine Backform; Sandspielzeug
+Fötus;S;|Föten,Fötusse;ungeborenes Kind
+Fünfling;S;s|Fünflinge;eines von fünf zugleich geborenen Kindern
+Galimatias;S;|Galimatias;verworrenes Gerede
+Galvaniseur;S;s|Galvaniseure;Handwerker, der Metall überzieht
+Gamba;S;|Gambas;große Garnele
+Gambit;S;s|Gambits;Bauernopfer beim Schach
+Ganglion;S;s|Ganglien;Nervenknoten; Überbein
+Gasolin;S;s|;Benzin
+Gebrabbel;S;s|;ugs.: undeutliches Reden
+Geblinke;S;s|;ugs.: dauerndes Blinken
+Gebäulichkeit;S;|Gebäulichkeiten;schweiz.: Gebäude
+Gedröhne;S;s|;dauerndes Dröhnen
+Gedärm;S;s,es|Gedärme;Eingeweide
+Gegenanzeige;S;|Gegenanzeigen;Grund gegen eine Behandlung; Anzeige als Antwort
+Gejammere;S;s|;ugs.: dauerndes Jammern
+Gekeuche;S;s|;dauerndes Keuchen
+Gekose;S;s|;Zärtlichkeiten
+Gekrabbel;S;s|;ugs.: dauerndes Krabbeln
+Gekrache;S;s|;dauerndes Krachen
+Gekrächz;S;es|;heiseres Schreien
+Generikum;S;s|Generika;Arznei mit gleichem Wirkstoff
+Genital;S;s|Genitalien;Geschlechtsteil
+Geomatiker;S;s|Geomatiker;Fachmann für digitale Vermessung
+Geraffel;S;s|;landschaftlich: Gerümpel
+Germanisierung;S;|Germanisierungen;Anpassung an die deutsche Kultur
+Gerülpse;S;s|;ugs.: dauerndes Rülpsen
+Geschichtchen;S;s|Geschichtchen;kleine Geschichte
+Geselchte;S;adj|;österr.: Rauchfleisch
+Gestose;S;|Gestosen;Krankheit in der Schwangerschaft
+Getratsche;S;s|;ugs.: dauerndes Klatschen über andere
+Gettoisierung;S;|Gettoisierungen;Abdrängen in ein eigenes Viertel
+Ghettoisierung;S;|Ghettoisierungen;Abdrängen in ein eigenes Viertel
+Gewirre;S;s|;Durcheinander
+Gewurstel;S;s|;ugs.: planloses Arbeiten
+Gewölk;S;s,es|;viele Wolken
+Gewühle;S;s|;Gedränge
+Geysir;S;s|Geysire;heiße Springquelle
+Gezeiten;S;|Gezeiten;Ebbe und Flut
+Gezelt;S;s,es|Gezelte;gehoben: Zelt
+Ghanese;S;n|Ghanesen;Einwohner eines Landes in Westafrika
+Gierde;S;|Gierden;gehoben: Verlangen
+Gießener;S;s|Gießener;Einwohner einer Stadt in Hessen
+Gigawatt;S;|Gigawatt;eine Milliarde Watt
+Gilet;S;s|Gilets;schweiz.: Weste
+Gingko;S;s|Gingkos;alte Baumart mit Fächerblättern
+Ginkgo;S;s|Ginkgos;alte Baumart mit Fächerblättern
+Gladiole;S;|Gladiolen;Gartenblume mit langem Blütenstand
+Glaserl;S;s|Glaserln;österr.: Gläschen
+Glissando;S;s|Glissandos,Glissandi;gleitender Tonübergang
+Glitter;S;s|;Glitzerzeug
+Globulus;S;|Globuli;Kügelchen der Homöopathie
+Gloriette;S;|Glorietten;offener Gartenpavillon
+Gloss;S;|Gloss;Lipgloss, glänzender Lippenstift
+Gluon;S;s|Gluonen;Teilchen, das Quarks zusammenhält
+Gogo;S;|Gogos;Vortänzerin in der Disco
+Goiserer;S;s|Goiserer;österr.: schwerer Bergschuh
+Goleador;S;s,es|Goleadores;Torjäger
+Golem;S;s|Golems;künstlicher Mensch aus Lehm
+Gondoliere;S;s|Gondolieri;Ruderer in Venedig
+Grader;S;s|Grader;Baumaschine zum Glätten
+Graffito;S;s|Graffiti;Wandmalerei mit Spray
+Grass;S;es|;ugs.: Marihuana
+Gregorianik;S;|;alter Kirchengesang
+Grenadier;S;s|Grenadiere;Infanterist
+Gries;S;es|Griese;Grieß in alter Schreibung
+Grizzly;S;s|Grizzlys;nordamerikanischer Braunbär
+Gstanzl;S;s|Gstanzln;österr.: Spottlied
+Gugl;S;|Gugln;mittelalterliche Kapuze
+Gynokratie;S;|Gynokratien;Herrschaft der Frauen
+Gynozentrismus;S;|;Sicht, die Frauen in die Mitte stellt
+Gyroskopie;S;|;Messen mit dem Kreisel
+Gyrostat;S;en|Gyrostaten;Kreisel im geschlossenen Gehäuse
+Gödelisierung;S;|Gödelisierungen;Kodierung von Formeln als Zahlen
+Habitat;S;s,es|Habitate;Lebensraum einer Art
+Habituation;S;|Habituationen;Gewöhnung
+Hacktivist;S;en|Hacktivisten;politisch handelnder Hacker
+Halobakterium;S;s|Halobakterien;Einzeller, der viel Salz mag
+Hanse;S;|;mittelalterlicher Bund von Handelsstädten
+Harlekin;S;s|Harlekine;Spaßmacher in bunter Tracht
+Hasardeur;S;s|Hasardeure;leichtsinniger Glücksspieler
+Haschemit;S;en|Haschemiten;Angehöriger eines arabischen Herrscherhauses
+Haubitze;S;|Haubitzen;schweres Geschütz
+Havarist;S;en|Havaristen;verunglücktes Schiff
+Hecht;S;s,es|Hechte;Raubfisch
+Hedonist;S;en|Hedonisten;Mensch, der nach Genuss strebt
+Hellenisierung;S;|Hellenisierungen;Verbreitung griechischer Kultur
+Helvetik;S;|;Zeit der Schweiz um 1800
+Helvetismus;S;|Helvetismen;schweizerischer Ausdruck
+Hemianopsie;S;|Hemianopsien;Ausfall des halben Gesichtsfelds
+Hendl;S;s|Hendln;österr.: Hähnchen
+Heparin;S;s|;Mittel gegen Blutgerinnsel
+Herbarium;S;s|Herbarien;Sammlung getrockneter Pflanzen
+Hering;S;s|Heringe;silberner Meeresfisch; Zeltpflock
+Hermetik;S;|;Dunkelheit eines Textes
+Heros;S;|Heroen;Held, Halbgott
+Heroisierung;S;|Heroisierungen;Verherrlichung als Held
+Herrl;S;s|Herrln;österr.: Herrchen
+Herzerl;S;s|Herzerln;österr.: Herzchen
+Herzilein;S;s|Herzilein;Kosewort: Herzchen
+Herzogtum;S;s|Herzogtümer;Gebiet eines Herzogs
+Heterosexismus;S;|;Abwertung nicht heterosexueller Menschen
+Heureka;S;s|Heurekas;Ausruf: ich hab es gefunden
+Hexdump;S;s|Hexdumps;Ausgabe von Daten in Sechzehnerziffern
+Hexlein;S;s|Hexlein;kleine Hexe
+Hickhack;S;s|Hickhacks;ugs.: sinnloses Hin und Her
+Hierarch;S;en|Hierarchen;hoher Priester
+Hindu;S;s|Hindus;Anhänger einer indischen Religion
+Hinreise;S;|Hinreisen;Reise zum Ziel
+Hinkampf;S;s,es|Hinkämpfe;erster von zwei Kämpfen
+Hinserie;S;|Hinserien;erste Hälfte der Spielzeit
+Hinterbühne;S;|Hinterbühnen;Raum hinter der Bühne
+Hinterseite;S;|Hinterseiten;Rückseite
+Hintertürl;S;s|Hintertürln;österr.: Hintertür, Ausweg
+Hinterwand;S;|Hinterwände;Rückwand
+Hippy;S;s|Hippys;Blumenkind, Hippie
+Histomat;S;s|;historischer Materialismus
+Historiographie;S;|Historiographien;Geschichtsschreibung
+Historizismus;S;|Historizismen;Überbetonung der Geschichte
+Historizität;S;|;geschichtliche Echtheit
+Hitlertum;S;s|;Wesen des Nationalsozialismus
+Hochgotik;S;|;Blütezeit der Gotik
+Hochimpedanz;S;|Hochimpedanzen;hoher Widerstand
+Hochrenaissance;S;|;Blütezeit der Renaissance
+Hochwohlgeboren;S;|;alte Anrede
+Holländer;S;s|Holländer;Einwohner der Niederlande
+Hollandaise;S;|Hollandaisen;Soße aus Butter und Eigelb
+Hominide;S;n|Hominiden;Menschenartiger
+Homogenisierung;S;|Homogenisierungen;gleichmäßiges Mischen
+Homomorphie;S;|Homomorphien;Gleichheit der Struktur
+Homomorphismus;S;|Homomorphismen;strukturerhaltende Abbildung
+Homöopathikum;S;s|Homöopathika;stark verdünnte Arznei
+Honoratior;S;s,en|Honoratioren;angesehener Bürger
+Hooliganismus;S;|;Gewalt durch Randalierer
+Hospitation;S;|Hospitationen;Besuch des Unterrichts als Gast
+Hostel;S;s|Hostels;günstige Unterkunft für Rucksackreisende
+Hottentotte;S;n|Hottentotten;abwertend: Angehöriger eines Volkes in Südafrika
+Hussit;S;en|Hussiten;Anhänger des Jan Hus
+Hutterer;S;s|Hutterer;Angehöriger einer Täufergemeinde in Nordamerika
+Hyazinthe;S;|Hyazinthen;stark duftende Frühlingsblume
+Hybridisierung;S;|Hybridisierungen;Kreuzung, Vermischung
+Hydrauliker;S;s|Hydrauliker;Fachmann für Flüssigkeitstechnik
+Hydrid;S;s|Hydride;Verbindung mit Wasserstoff
+Hydromatik;S;|;Getriebe mit Flüssigkeit
+Hyperthermie;S;|Hyperthermien;Überwärmung des Körpers
+Hyperämie;S;|Hyperämien;starke Durchblutung
+Hypotoniker;S;s|Hypotoniker;Mensch mit niedrigem Blutdruck
+Hämatokrit;S;s|Hämatokrite;Anteil der roten Zellen am Blut
+Hämatom;S;s|Hämatome;Bluterguss
+Hämmerchen;S;s|Hämmerchen;kleiner Hammer
+Hänselei;S;|Hänseleien;Neckerei
+Häusle;S;s|Häusle;schwäbisch: kleines Haus
+Häusling;S;s|Häuslinge;früher: Dorfbewohner ohne Land
+Häutchen;S;s|Häutchen;dünne Haut
+Hündlein;S;s|Hündlein;kleiner Hund
+Hütlein;S;s|Hütlein;kleiner Hut
+Identifikator;S;s|Identifikatoren;eindeutiges Kennzeichen
+Ideologisierung;S;|Ideologisierungen;Durchdringung mit einer Ideologie
+Illu;S;|Illus;ugs.: Illustrierte
+Illuminat;S;en|Illuminaten;Mitglied eines Geheimbunds
+Imam;S;s,es|Imame,Imams;Vorbeter in der Moschee
+Immatrikulation;S;|Immatrikulationen;Einschreibung an der Hochschule
+Immission;S;|Immissionen;Einwirkung von Schadstoffen
+Imperialist;S;en|Imperialisten;jemand, der nach Weltmacht strebt
+Imperium;S;s|Imperien;Weltreich
+Imponderabilien;S;|Imponderabilien;Unwägbarkeiten
+Impressum;S;s|Impressen;Angaben zum Herausgeber
+Impressionismus;S;|;Kunstrichtung des Augenblicks und Lichts
+Imputation;S;|Imputationen;Beschuldigung; Ergänzen fehlender Daten
+Individuum;S;s|Individuen;einzelner Mensch
+Indiz;S;es|Indizien;Hinweis auf einen Täter
+Indirektion;S;|Indirektionen;Zugriff über einen Umweg
+Inferenz;S;|Inferenzen;Schlussfolgerung
+Infothek;S;|Infotheken;Stelle für Auskünfte
+Ingusche;S;n|Inguschen;Angehöriger eines Volkes im Kaukasus
+Inhibitor;S;s|Inhibitoren;Hemmstoff
+Inklinometer;S;s|Inklinometer;Neigungsmesser
+Innovator;S;s|Innovatoren;Erneuerer
+Insignie;S;|Insignien;Zeichen der Würde
+Instant;S;s|Instants;Augenblick
+Instrumentarium;S;s|Instrumentarien;Satz von Werkzeugen
+Instrumentation;S;|Instrumentationen;Besetzung mit Instrumenten
+Inszenator;S;s|Inszenatoren;jemand, der etwas in Szene setzt
+Intangibilität;S;|;Unantastbarkeit
+Intarsie;S;|Intarsien;Einlegearbeit in Holz
+Integrator;S;s|Integratoren;jemand oder etwas, das zusammenführt
+Integrist;S;en|Integristen;streng konservativer Katholik
+Intelligenzia;S;|;gebildete Schicht in Russland
+Interferon;S;s|Interferone;Eiweiß gegen Viren
+Interlacing;S;s|;Bildaufbau in Halbbildern
+Interleukin;S;s|Interleukine;Botenstoff der Abwehr
+Interpreter;S;s|Interpreter;Programm, das Code direkt ausführt
+Interrupt;S;s|Interrupts;Unterbrechung im Computer
+Intrigant;S;en|Intriganten;Ränkeschmied
+Invektive;S;|Invektiven;Schmähung
+Ippon;S;s|Ippons;voller Punkt beim Judo
+Iraki;S;s|Irakis;Einwohner eines arabischen Landes
+Irokese;S;n|Irokesen;Indianer in Nordamerika
+Irrationalismus;S;|Irrationalismen;Abkehr vom Verstand
+Irreligion;S;|Irreligionen;Unglaube
+Irrung;S;|Irrungen;gehoben: Irrtum
+Islamit;S;en|Islamiten;veraltet: Muslim
+Isobase;S;|Isobasen;Linie gleicher Hebung
+Isomorphismus;S;|Isomorphismen;umkehrbare strukturgleiche Abbildung
+Isopropanol;S;s|;Alkohol zum Reinigen
+Isorhythmie;S;|;gleicher Rhythmus bei wechselnder Melodie
+Israelit;S;en|Israeliten;Angehöriger des Volkes im Alten Testament
+Jacket;S;s|Jackets;Jackett in fremder Schreibung; Zahnkrone
+Janitschar;S;en|Janitscharen;Soldat der Leibwache des Sultans
+Jemenit;S;en|Jemeniten;Einwohner eines arabischen Landes
+Jenische;S;adj|;Angehöriger einer fahrenden Gruppe
+Joga;S;s|Jogas;Yoga
+Jogurt;S;s|Jogurts;dicke gesäuerte Milch
+Jojo;S;s|Jojos;Spielzeug an einer Schnur
+Jonglage;S;|Jonglagen;Kunst des Jonglierens
+Jongleur;S;s|Jongleure;Geschicklichkeitskünstler
+Jonier;S;s|Jonier;Ionier, Angehöriger eines altgriechischen Stammes
+Jubilation;S;|Jubilationen;Jubel
+Judaicum;S;s|Judaica;Schrift oder Gegenstand des Judentums
+Jumping;S;s|Jumpings;Springen
+Jungenschaft;S;|Jungenschaften;Gruppe von Jungen
+Jungfernschaft;S;|;Jungfräulichkeit
+Junktimierung;S;|Junktimierungen;Verknüpfung zweier Entscheidungen
+Jurierung;S;|Jurierungen;Bewertung durch eine Jury
+Justitiar;S;s|Justitiare;Rechtsberater einer Firma
+Justiziar;S;s|Justiziare;Rechtsberater einer Firma
+Junk;S;s|Junks;Müll, Schrott
+Junior;S;s|Junioren;Jüngerer, Sohn; junger Sportler
+Kabrio;S;s|Kabrios;Auto mit offenem Verdeck
+Kabuki;S;s|Kabukis;japanisches Theater
+Kaiman;S;s|Kaimane;südamerikanisches Krokodil
+Kaisertum;S;s|Kaisertümer;Herrschaft eines Kaisers
+Kalbin;S;|Kalbinnen;österr.: junge Kuh vor dem ersten Kalb
+Kalvinist;S;en|Kalvinisten;Anhänger Calvins
+Kamellie;S;|Kamellien;Zierstrauch mit rosenartigen Blüten
+Kammerer;S;s|Kammerer;früher: Verwalter einer Kasse
+Kammerl;S;s|Kammerln;österr.: Kämmerchen
+Kandare;S;|Kandaren;Gebissstange im Pferdemaul
+Kanonisierung;S;|Kanonisierungen;Heiligsprechung
+Kapillare;S;|Kapillaren;feinstes Blutgefäß
+Kapitol;S;s|Kapitole;Sitz des Parlaments der USA
+Kapperl;S;s|Kapperln;österr.: Käppchen
+Kapslung;S;|Kapslungen;dichte Umhüllung
+Karamel;S;s|;gebrannter Zucker, alte Schreibung
+Kardinalität;S;|Kardinalitäten;Zahl der Elemente einer Menge
+Kardiomyopathie;S;|Kardiomyopathien;Erkrankung des Herzmuskels
+Karmeliterin;S;|Karmeliterinnen;Nonne eines Ordens
+Karthaginenser;S;s|Karthaginenser;Einwohner einer antiken Stadt in Afrika
+Kartonage;S;|Kartonagen;Verpackung aus Pappe
+Karyatide;S;|Karyatiden;Säule in Frauengestalt
+Kasematte;S;|Kasematten;bombensicherer Raum einer Festung
+Kasperle;S;s|Kasperle;lustige Handpuppe
+Katechismus;S;|Katechismen;Lehrbuch des Glaubens
+Kation;S;s|Kationen;positiv geladenes Teilchen
+Kaveole;S;|Kaveolen;kleine Bucht in der Zellwand
+Kelp;S;s|Kelps;Asche aus Tang; Seetang
+Kelte;S;n|Kelten;Angehöriger alter Völker in Westeuropa
+Keramiker;S;s|Keramiker;Töpfer
+Kerblein;S;s|Kerblein;kleine Kerbe
+Kerning;S;s|Kernings;Abstand zwischen Buchstaben
+Ketschup;S;s|Ketschups;dicke Tomatensoße
+Ketchup;S;s|Ketchups;dicke Tomatensoße
+Kibbuz;S;|Kibbuzim,Kibbuze;Siedlung in Israel mit gemeinsamem Besitz
+Kieme;S;|Kiemen;Atemorgan der Fische
+Kiga;S;s|Kigas;ugs.: Kindergarten
+Kinematographie;S;|Kinematographien;Filmkunst
+Kinderlein;S;|Kinderlein;liebevoll: Kinder
+Kirchlein;S;s|Kirchlein;kleine Kirche
+Kirgise;S;n|Kirgisen;Einwohner eines Landes in Zentralasien
+Kirschlein;S;s|Kirschlein;kleine Kirsche
+Kistchen;S;s|Kistchen;kleine Kiste
+Klampe;S;|Klampen;Halterung für Taue
+Klampfer;S;s|Klampfer;österr.: Spengler
+Klan;S;s|Klans;Stammesverband
+Klassizist;S;en|Klassizisten;Künstler nach antikem Vorbild
+Klatscherei;S;|Klatschereien;ugs.: dauerndes Klatschen
+Klau;S;s|Klaus;ugs.: Diebstahl
+Klausulierung;S;|Klausulierungen;Fassen in Vertragsbedingungen
+Kleinod;S;s|Kleinode,Kleinodien;Schmuckstück, Kostbarkeit
+Klett;S;s|Kletts;ugs.: Klettverschluss
+Klingone;S;n|Klingonen;Außerirdischer aus einer Fernsehserie
+Kliniker;S;s|Kliniker;Arzt an einer Klinik
+Klon;S;s|Klone;genetisch gleiches Lebewesen
+Klops;S;es|Klopse;Fleischkloß
+Knabberei;S;|Knabbereien;Kleinigkeit zum Knabbern
+Kniff;S;s,es|Kniffe;Trick; Falte
+Knobelei;S;|Knobeleien;Rätselaufgabe
+Koan;S;s|Koans;rätselhafter Spruch im Zen
+Kocherei;S;|Kochereien;ugs.: dauerndes Kochen
+Kognitivismus;S;|;Lehre vom Erkennen und Denken
+Kollage;S;|Kollagen;Klebebild
+Kollegiat;S;en|Kollegiaten;Schüler der Oberstufe
+Kollier;S;s|Kolliers;Halsschmuck
+Kolofonium;S;s|;Harz für Geigenbögen
+Kolonisator;S;s|Kolonisatoren;Eroberer und Besiedler
+Koloskopie;S;|Koloskopien;Darmspiegelung
+Kolumbier;S;s|Kolumbier;Einwohner eines Landes in Südamerika
+Kombinatorik;S;|;Lehre vom Zählen der Möglichkeiten
+Kombo;S;|Kombos;Zusammenstellung
+Kommunarde;S;n|Kommunarden;Mitglied einer Kommune
+Kommunikee;S;s|Kommunikees;amtliche Mitteilung
+Kommuniqué;S;s|Kommuniqués;amtliche Mitteilung
+Kommunitarismus;S;|;Lehre vom Vorrang der Gemeinschaft
+Kommunitarist;S;en|Kommunitaristen;Anhänger der Lehre von der Gemeinschaft
+Kompilat;S;s,es|Kompilate;zusammengestelltes Werk
+Komplice;S;n|Komplicen;Mittäter
+Komplizenschaft;S;|Komplizenschaften;Mittäterschaft
+Komplott;S;s,es|Komplotte;Verschwörung
+Kompositum;S;s|Komposita,Kompositen;zusammengesetztes Wort
+Komposter;S;s|Komposter;Behälter für Gartenabfall
+Komödiantik;S;|;Witz und Spielfreude auf der Bühne
+Kondolation;S;|Kondolationen;Beileid
+Konkatenation;S;|Konkatenationen;Verkettung
+Konkretheit;S;|Konkretheiten;Anschaulichkeit
+Konstruktor;S;s|Konstruktoren;Teil eines Programms, der Objekte anlegt
+Konsul;S;s|Konsuln;Vertreter eines Staates im Ausland
+Konsumerismus;S;|;Schutz oder Übermaß des Konsums
+Kontextualismus;S;|;Lehre von der Bedeutung des Umfelds
+Kontingent;S;s,es|Kontingente;zugeteilte Menge
+Konterspiel;S;s,es|Konterspiele;Spiel mit schnellen Gegenangriffen
+Kontrapunkt;S;s,es|Kontrapunkte;Kunst, Stimmen gegeneinander zu führen
+Kontrasignatur;S;|Kontrasignaturen;Gegenzeichnung
+Kontrazeptivum;S;s|Kontrazeptiva;Verhütungsmittel
+Konvertibilität;S;|;Umtauschbarkeit einer Währung
+Konzeptualist;S;en|Konzeptualisten;Künstler, dem die Idee genügt
+Konzessionär;S;s|Konzessionäre;Inhaber einer Genehmigung
+Kopte;S;n|Kopten;ägyptischer Christ
+Korinthier;S;s|Korinthier;Einwohner einer griechischen Stadt
+Korrelator;S;s|Korrelatoren;Gerät, das Signale vergleicht
+Kosmetikum;S;s|Kosmetika;Mittel zur Schönheitspflege
+Kosmologe;S;n|Kosmologen;Erforscher des Weltalls
+Kosmopolitismus;S;|;Weltbürgertum
+Kosovar;S;en|Kosovaren;Einwohner eines Landes auf dem Balkan
+Kottelet;S;s|Kottelets;Rippenstück in alter Schreibung
+Krabbler;S;s|Krabbler;ugs.: krabbelndes Tier oder Kind
+Krainer;S;|Krainer;österr.: gewürzte Wurst
+Krampus;S;|Krampusse,Krampen;österr.: Teufel, der den Nikolaus begleitet
+Kreationist;S;en|Kreationisten;Gegner der Evolutionslehre
+Kreditor;S;s|Kreditoren;Gläubiger
+Kretenser;S;s|Kretenser;Einwohner einer griechischen Insel
+Kreuzerl;S;s|Kreuzerln;österr.: Kreuzchen
+Kristallisation;S;|Kristallisationen;Bildung von Kristallen
+Kritikus;S;|Kritikusse;abwertend: Kritiker
+Krokette;S;|Kroketten;frittiertes Röllchen aus Kartoffelbrei
+Kräutlein;S;s|Kräutlein;kleines Kraut
+Krügerl;S;s|Krügerln;österr.: halber Liter Bier
+Krüglein;S;s|Krüglein;kleiner Krug
+Kubist;S;en|Kubisten;Maler, der in Würfeln zerlegt
+Kugler;S;s|Kugler;Handwerker, der Glas schleift
+Kuhl;S;|Kuhlen;Mitteldeck eines Segelschiffs
+Kulturlosigkeit;S;|;Mangel an Kultur
+Kupee;S;s|Kupees;Abteil; sportliches Auto
+Kuriosum;S;s|Kuriosa;merkwürdige Sache
+Kursor;S;s,en|Kursoren;Positionszeiger am Bildschirm
+Kusine;S;|Kusinen;Tochter von Onkel oder Tante
+Kustos;S;|Kustoden;Betreuer einer Sammlung
+Kutteln;S;|Kutteln;gekochter Rindermagen
+Kuwaiti;S;s|Kuwaitis;Einwohner eines Landes am Golf
+Kuwaiter;S;s|Kuwaiter;Einwohner eines Landes am Golf
+Känguruh;S;s|Känguruhs;Beuteltier in alter Schreibung
+Käppeli;S;s|Käppeli;schweiz.: kleine Kapelle
+Kästli;S;s|Kästli;schweiz.: Kästchen
+Kätzlein;S;s|Kätzlein;kleine Katze
+Königtum;S;s|Königtümer;Herrschaft eines Königs
+Körberl;S;s|Körberln;österr.: Körbchen
+Kümmernis;S;|Kümmernisse;gehoben: Sorge
+Laientum;S;s|;Stand der Nichtfachleute
+Laizist;S;en|Laizisten;Verfechter der Trennung von Kirche und Staat
+Landerl;S;s|Landerln;österr.: Ländchen
+Landlose;S;adj|;Mensch ohne Landbesitz
+Lanthanoid;S;s|Lanthanoide;Metall der seltenen Erden
+Lateran;S;s|Laterans;päpstlicher Palast in Rom
+Latifundium;S;s|Latifundien;riesiges Landgut
+Latin;S;s|;lateinamerikanische Musik
+Laureat;S;en|Laureaten;Preisträger
+Lederer;S;s|Lederer;landschaftlich: Gerber
+Legat;S;en|Legaten;päpstlicher Gesandter
+Legionelle;S;|Legionellen;Bakterium in warmem Wasser
+Legist;S;en|Legisten;Rechtsgelehrter im Mittelalter
+Leiberl;S;s|Leiberln;österr.: T-Shirt
+Lemur;S;en|Lemuren;Halbaffe; Totengeist
+Lemure;S;n|Lemuren;Totengeist
+Leninist;S;en|Leninisten;Anhänger Lenins
+Leptin;S;s|;Hormon, das den Appetit bremst
+Lepton;S;s|Leptonen;leichtes Elementarteilchen
+Leukozyt;S;en|Leukozyten;weißes Blutkörperchen
+Leviathan;S;s|Leviathans;Seeungeheuer der Bibel
+Levit;S;en|Leviten;jüdischer Tempeldiener
+Liedl;S;s|Liedln;österr.: Liedchen
+Ligist;S;en|Ligisten;Sportler in einer Liga
+Linearisierung;S;|Linearisierungen;Annäherung durch eine Gerade
+Lipid;S;s|Lipide;Fett oder fettähnlicher Stoff
+Lira;S;|Lire;frühere Währung in Italien
+Listerie;S;|Listerien;Bakterium in Lebensmitteln
+Logarithmierung;S;|Logarithmierungen;Umrechnung in Logarithmen
+Logotherapie;S;|Logotherapien;Behandlung über die Frage nach dem Sinn
+Lolli;S;s|Lollis;Lutscher am Stiel
+Lorgnette;S;|Lorgnetten;Brille am Stiel
+Loyalist;S;en|Loyalisten;Anhänger der Regierung oder Krone
+Luddit;S;en|Ludditen;Maschinenstürmer
+Lukullismus;S;|Lukullismen;Vorliebe für feines Essen
+Lumpazi;S;s|Lumpazis;scherzhaft: Lump
+Lumpi;S;s|Lumpis;ugs.: Hundename; Lümmel
+Lupine;S;|Lupinen;Schmetterlingsblütler mit Blütenkerze
+Lurch;S;s,es|Lurche;Amphibie
+Lyrismus;S;|Lyrismen;gefühlvolle Stelle
+Länderei;S;|Ländereien;großer Grundbesitz
+Ländle;S;s|Ländle;ugs.: Baden-Württemberg oder Vorarlberg
+Lüfterl;S;s|Lüfterln;österr.: leichter Wind
+Maar;S;s,es|Maare;kraterförmiger See vulkanischer Herkunft
+Macchiato;S;s|Macchiatos;Espresso mit wenig Milchschaum
+Machiavellismus;S;|;Machtpolitik ohne Moral
+Machination;S;|Machinationen;Ränke, Machenschaft
+Maderl;S;s|Maderln;österr.: Mädchen
+Mäderl;S;s|Mäderln;österr.: Mädchen
+Madl;S;s|Madln;süddt.: Mädchen
+Mädl;S;s|Mädln;süddt.: Mädchen
+Madschlis;S;|Madschlis;Parlament in islamischen Ländern
+Maestro;S;s|Maestri,Maestros;großer Musiker, Dirigent
+Mafioso;S;s|Mafiosi;Mitglied der Mafia
+Maghrebiner;S;s|Maghrebiner;Bewohner Nordwestafrikas
+Magiker;S;s|Magiker;Zauberer
+Magistrale;S;|Magistralen;Hauptverkehrsstraße
+Magnetik;S;|;Lehre vom Magnetismus
+Magnificat;S;s|Magnificats;Lobgesang Marias
+Mahjongg;S;s|Mahjonggs;chinesisches Spiel mit Ziegeln
+Mailing;S;s|Mailings;Werbung per Post oder Mail
+Majonäse;S;|Majonäsen;kalte Soße aus Öl und Eigelb
+Majorette;S;|Majoretten;Mädchen in Uniform bei Umzügen
+Makrophage;S;n|Makrophagen;große Fresszelle des Körpers
+Malaie;S;n|Malaien;Angehöriger eines Volkes in Südostasien
+Malaysier;S;s|Malaysier;Einwohner eines Landes in Südostasien
+Malthusianismus;S;|;Lehre von der Überbevölkerung
+Malversation;S;|Malversationen;Veruntreuung
+Maläse;S;|Maläsen;Unbehagen, missliche Lage
+Malaise;S;|Malaisen;Unbehagen, missliche Lage
+Maman;S;|Mamans;französisch: Mama
+Mameluck;S;en|Mamelucken;Soldat eines ägyptischen Sultans
+Mamelucke;S;n|Mamelucken;Soldat eines ägyptischen Sultans
+Mameluk;S;en|Mameluken;Soldat eines ägyptischen Sultans
+Mammi;S;|Mammis;Koseform für Mutter
+Mangrove;S;|Mangroven;Küstenwald in den Tropen
+Manierismus;S;|Manierismen;gekünstelter Stil nach der Renaissance
+Mantilla;S;|Mantillas;spanischer Schleier
+Maoist;S;en|Maoisten;Anhänger Maos
+Mare;S;|Mare,Maria;dunkle Ebene auf dem Mond
+Margerite;S;|Margeriten;weiße Wiesenblume mit gelber Mitte
+Marone;S;|Maronen;Esskastanie; Speisepilz
+Maronit;S;en|Maroniten;Christ aus dem Libanon
+Marsianer;S;s|Marsianer;Bewohner des Mars
+Martyrium;S;s|Martyrien;schweres Leiden
+Maschinchen;S;s|Maschinchen;kleine Maschine
+Maskulinum;S;s|Maskulina;männliches Substantiv
+Masquerading;S;s|;Verbergen von Rechnern hinter einer Adresse
+Material;S;s|Materialien;Stoff, Werkstoff
+Materialität;S;|;Stofflichkeit
+Maturand;S;en|Maturanden;schweiz.: Abiturient
+Mausoleum;S;s|Mausoleen;prächtiges Grabmal
+Maximum;S;s|Maxima;höchster Wert
+Mechanismus;S;|Mechanismen;Getriebe, Ablauf
+Mediothek;S;|Mediotheken;Bücherei mit Filmen und Musik
+Medley;S;s|Medleys;Folge von Melodien
+Megachip;S;s|Megachips;Speicher mit einer Million Bits
+Megadeal;S;s|Megadeals;ugs.: riesiges Geschäft
+Megafon;S;s|Megafone;Sprachrohr, tragbarer Lautsprecher
+Megafusion;S;|Megafusionen;Zusammenschluss riesiger Firmen
+Megaprojekt;S;s,es|Megaprojekte;riesiges Vorhaben
+Megastau;S;s|Megastaus;ugs.: sehr langer Stau
+Megastadt;S;|Megastädte;Stadt mit vielen Millionen Menschen
+Megatonne;S;|Megatonnen;eine Million Tonnen
+Megatrend;S;s|Megatrends;große, lange Entwicklung
+Melamin;S;s|Melamine;Rohstoff für Kunstharz
+Melanom;S;s|Melanome;schwarzer Hautkrebs
+Melisma;S;s|Melismen;Tonfolge auf einer Silbe
+Memorabilien;S;|Memorabilien;Denkwürdigkeiten
+Memorandum;S;s|Memoranden,Memoranda;Denkschrift
+Meningokokke;S;n|Meningokokken;Bakterium, das Hirnhautentzündung auslöst
+Mennonit;S;en|Mennoniten;Angehöriger einer Täuferkirche
+Menu;S;s|Menus;Menü in fremder Schreibung
+Mephisto;S;|Mephistos;Teufel; teuflischer Mensch
+Meridian;S;s|Meridiane;Längenkreis
+Meriten;S;|Meriten;Verdienste
+Meskal;S;s|Meskals;mexikanischer Agavenschnaps
+Mescal;S;s|Mescals;mexikanischer Agavenschnaps
+Meson;S;s|Mesonen;instabiles Teilchen aus Quarks
+Mestize;S;n|Mestizen;Nachkomme von Weißen und Indianern
+Metadaten;S;|Metadaten;Daten über Daten
+Metastase;S;|Metastasen;Tochtergeschwulst
+Meteorologe;S;n|Meteorologen;Wetterforscher
+Methexis;S;|;Teilhabe bei Platon
+Metonym;S;s|Metonyme;Ersatz durch einen verwandten Begriff
+Metrum;S;s|Metren,Metra;Versmaß, Takt
+Metronom;S;s|Metronome;Taktgeber
+Mezzanin;S;s|Mezzanine;Zwischengeschoss
+Mezzanine;S;|Mezzanine;Mischform aus Eigen- und Fremdkapital
+Microchip;S;s|Microchips;winziger elektronischer Baustein
+Mietze;S;|Mietzen;ugs.: Katze, alte Schreibung
+Mignon;S;|Mignons;Liebling; kleine Batterie
+Mikrointervall;S;s,es|Mikrointervalle;Tonabstand unter einem Halbton
+Mikroskopie;S;|Mikroskopien;Untersuchung mit starker Vergrößerung
+Mikrotubulus;S;|Mikrotubuli;feines Röhrchen in der Zelle
+Milan;S;s|Milane;Greifvogel mit gegabeltem Schwanz
+Millirem;S;|Millirem;alte Einheit der Strahlung
+Milliwatt;S;|Milliwatt;tausendstel Watt
+Milliönchen;S;s|Milliönchen;scherzhaft: Million
+Mind;S;s|Minds;Verstand, Denkweise
+Mineral;S;s|Minerale,Mineralien;fester Stoff aus dem Gestein
+Mineur;S;s|Mineure;Bergmann im Tunnelbau
+Minimum;S;s|Minima;kleinster Wert
+Mini;S;s|Minis;ugs.: Minirock oder kleines Auto
+Ministerium;S;s|Ministerien;oberste Behörde
+Ministrant;S;en|Ministranten;Messdiener
+Minorit;S;en|Minoriten;Mönch eines Bettelordens
+Minotaurus;S;|Minotauren;Ungeheuer mit Stierkopf
+Missgriff;S;s,es|Missgriffe;Fehler, falsche Wahl
+Misslichkeit;S;|Misslichkeiten;unangenehme Lage
+Mistel;S;|Misteln;Schmarotzer auf Bäumen
+Mitbesitz;S;es|;gemeinsamer Besitz
+Mitbruder;S;s|Mitbrüder;Ordensbruder
+Miteigner;S;s|Miteigner;Teilhaber
+Mitigation;S;|Mitigationen;Abmilderung
+Mitinsasse;S;n|Mitinsassen;anderer Fahrgast oder Häftling
+Mithaftung;S;|Mithaftungen;gemeinsame Verantwortung
+Mitochondrion;S;s|Mitochondrien;Kraftwerk der Zelle
+Mitopus;S;|Mitopus;Gattung der Weberknechte
+Mitschrift;S;|Mitschriften;während eines Vortrags Notiertes
+Mitursache;S;|Mitursachen;eine von mehreren Ursachen
+Mizwa;S;|Mizwas,Mizwot;Gebot im Judentum
+Modus;S;|Modi;Art und Weise; Aussageweise des Verbs
+Modifikator;S;s|Modifikatoren;etwas, das abwandelt
+Modulator;S;s|Modulatoren;Gerät, das Signale aufprägt
+Mohammedanismus;S;|;veraltet: Islam
+Mohawk;S;s|Mohawks;Angehöriger eines Indianervolkes
+Mokassin;S;s|Mokassins;weicher Lederschuh
+Moldauer;S;s|Moldauer;Einwohner eines Landes in Osteuropa
+Molli;S;s|Mollis;ugs.: Molotowcocktail
+Molly;S;s|Mollys;ugs.: Molotowcocktail
+Molosser;S;s|Molosser;schwerer, großer Hund
+Monetarismus;S;|;Lehre von der Steuerung der Geldmenge
+Monetarist;S;en|Monetaristen;Anhänger der Geldmengenlehre
+Monochromie;S;|;Einfarbigkeit
+Monodram;S;s|Monodramen;Stück mit einer einzigen Person
+Monomorphismus;S;|Monomorphismen;eindeutige Abbildung einer Struktur
+Monopoly;S;s|Monopolys;Brettspiel um Straßen und Häuser
+Monstranz;S;|Monstranzen;Schaugefäß für die Hostie
+Monstrum;S;s|Monstren,Monstra;Ungeheuer
+Moratorium;S;s|Moratorien;vereinbarter Aufschub
+Morphin;S;s|Morphine;starkes Schmerzmittel aus Opium
+Morphismus;S;|Morphismen;Abbildung zwischen Objekten
+Morphophonem;S;s|Morphophoneme;Laut, der in Wortformen wechselt
+Motus;S;|Motus;Bewegung
+Mudschahed;S;s|Mudschahedin,Mudschaheddin;islamischer Kämpfer
+Muffin;S;s|Muffins;kleiner runder Kuchen
+Mufflon;S;s|Mufflons;Wildschaf
+Muhamedaner;S;s|Muhamedaner;veraltet: Muslim
+Multiplex;S;|Multiplexe;Großkino
+Multitalent;S;s,es|Multitalente;vielseitig begabter Mensch
+Musealisierung;S;|Musealisierungen;Umwandlung in ein Museum
+Musikalien;S;|Musikalien;Noten
+Myelin;S;s|;Hülle der Nervenfasern
+Myelinisierung;S;|Myelinisierungen;Umhüllung der Nervenfasern
+Myelinolyse;S;|Myelinolysen;Zerfall der Nervenhüllen
+Myoblast;S;en|Myoblasten;Vorstufe der Muskelzelle
+Myofibrille;S;|Myofibrillen;Faser im Muskel
+Myofibroblast;S;en|Myofibroblasten;Zelle der Wundheilung
+Myofilament;S;s,es|Myofilamente;Eiweißfaden im Muskel
+Myokarditis;S;|Myokarditiden;Entzündung des Herzmuskels
+Mysterium;S;s|Mysterien;Geheimnis
+Mythos;S;|Mythen;Sage; Legende
+Mythus;S;|Mythen;Sage; Legende
+Mäntelein;S;s|Mäntelein;kleiner Mantel
+Märkchen;S;s|Märkchen;kleine Marke
+Mäuslein;S;s|Mäuslein;kleine Maus
+Mops;S;es|Möpse;kleiner Hund mit platter Nase
+Mund;S;s,es|Münder,Munde;Öffnung zum Essen und Sprechen
+Nabla;S;s|Nablas;mathematisches Zeichen für Ableitungen
+Nachbar;S;n,s|Nachbarn;Mensch von nebenan
+Nachbau;S;s,es|Nachbauten,Nachbaue;Kopie eines Baus
+Nachbedingung;S;|Nachbedingungen;Bedingung nach einem Ablauf
+Nachbrenner;S;s|Nachbrenner;Schubverstärker am Flugzeug
+Nachhülfe;S;|Nachhülfen;veraltet: Nachhilfe
+Nachkrieg;S;s|;Zeit nach dem Krieg
+Nachkömmling;S;s|Nachkömmlinge;spät geborenes Kind
+Nachregnen;S;s|;weiteres Regnen
+Nachruhm;S;s,es|;Ruhm nach dem Tod
+Nachschulung;S;|Nachschulungen;zusätzliche Schulung
+Nachsteuer;S;|Nachsteuern;zusätzlich erhobene Steuer
+Nachverdichtung;S;|Nachverdichtungen;dichteres Bebauen
+Nachvollzug;S;s,es|;Verstehen im Nachhinein
+Nachwende;S;|Nachwenden;Zeit nach 1989
+Nadler;S;s|Nadler;früher: Hersteller von Nadeln
+Nanogramm;S;s|Nanogramm;milliardstel Gramm
+Nanopartikel;S;s|Nanopartikel;winzigstes Teilchen
+Nanoröhre;S;|Nanoröhren;winziges Rohr aus Kohlenstoff
+Nanoröhrchen;S;s|Nanoröhrchen;winziges Rohr aus Kohlenstoff
+Nanotechnologie;S;|Nanotechnologien;Technik mit winzigsten Teilen
+Naphthalin;S;s|;Stoff aus Teer, früher gegen Motten
+Narkotikum;S;s|Narkotika;betäubendes Mittel
+Narodnik;S;s|Narodniki;russischer Volksfreund im 19. Jahrhundert
+Narrheit;S;|Narrheiten;Dummheit, Torheit
+Nascherei;S;|Naschereien;Süßigkeit
+Nationalismus;S;|Nationalismen;übersteigertes Nationalgefühl
+Naturalist;S;en|Naturalisten;Vertreter einer Kunst nach der Natur
+Neckerei;S;|Neckereien;harmloser Spott
+Negligé;S;s|Negligés;zartes Nachthemd
+Negligee;S;s|Negligees;zartes Nachthemd
+Negro;S;s|Negros;abwertend: Schwarzer
+Nematode;S;n|Nematoden;Fadenwurm
+Neofaschist;S;en|Neofaschisten;heutiger Anhänger des Faschismus
+Neologismus;S;|Neologismen;neu gebildetes Wort
+Neonatologie;S;|;Heilkunde für Neugeborene
+Nepalese;S;n|Nepalesen;Einwohner eines Landes im Himalaja
+Nepote;S;n|Nepoten;begünstigter Verwandter
+Nervus;S;|Nervi;medizinisch: Nerv
+Netto;S;s|Nettos;Betrag nach Abzügen
+Neuroanatomie;S;|Neuroanatomien;Lehre vom Bau der Nerven
+Neuroblast;S;en|Neuroblasten;Vorstufe der Nervenzelle
+Neuroblastom;S;s|Neuroblastome;Geschwulst aus Nervenzellen bei Kindern
+Neuroepithel;S;s|Neuroepithele;Gewebe, aus dem Nerven entstehen
+Neuroinformatik;S;|;Lehre von künstlichen Nervennetzen
+Neuroleptikum;S;s|Neuroleptika;Mittel gegen Wahn
+Neuropathologe;S;n|Neuropathologen;Arzt für krankes Nervengewebe
+Niesel;S;s|Niesels;feiner Regen
+Nirvana;S;|;Erlösung im Buddhismus
+Nirwana;S;|;Erlösung im Buddhismus
+Nisse;S;|Nissen;Ei der Laus
+Nobilitierung;S;|Nobilitierungen;Erhebung in den Adel
+Nocke;S;|Nocken;Vorsprung auf einer Welle
+Nockerl;S;s|Nockerln;österr.: Klößchen
+Nomadentum;S;s|;Leben ohne festen Wohnsitz
+Nomen;S;s|Nomen,Nomina;Hauptwort
+Nomos;S;|Nomoi;Gesetz, Brauch im alten Griechenland
+Nonkonformismus;S;|;unangepasste Haltung
+Noradrenalin;S;s|;Stresshormon
+Noriker;S;s|Noriker;schweres Gebirgspferd
+Norne;S;|Nornen;Schicksalsgöttin der Nordgermanen
+Notariat;S;s,es|Notariate;Amt eines Notars
+Notat;S;s,es|Notate;Aufzeichnung
+Note;S;|Noten;Tonzeichen; Zensur; Banknote
+Notion;S;|Notionen;Begriff, Gedanke
+Nukleotid;S;s|Nukleotide;Baustein der Erbsubstanz
+Nähtlein;S;s|Nähtlein;kleine Naht
+Nüsslein;S;s|Nüsslein;kleine Nuss
+Nüster;S;|Nüstern;Nasenloch des Pferdes
+Nützling;S;s|Nützlinge;nützliches Tier
+Oase;S;|Oasen;grüne Stelle in der Wüste
+Oberbau;S;s,es|Oberbauten;oberer Teil eines Baus
+Oberbayer;S;n|Oberbayern;Einwohner Südbayerns
+Oberhausener;S;s|Oberhausener;Einwohner einer Stadt im Ruhrgebiet
+Oberhaut;S;|Oberhäute;äußerste Hautschicht
+Obermenge;S;|Obermengen;Menge, die eine andere enthält
+Oberpfälzer;S;s|Oberpfälzer;Einwohner Ostbayerns
+Oberwelle;S;|Oberwellen;Schwingung mit vielfacher Frequenz
+Oberzentrum;S;s|Oberzentren;größere Stadt mit Versorgung für das Umland
+Oblast;S;|Oblasten;russischer Verwaltungsbezirk
+Obmann;S;s,es|Obmänner,Obleute;Vorsitzender, Sprecher
+Observatorium;S;s|Observatorien;Sternwarte
+Obster;S;s|Obster;ugs.: Obstler
+Obulus;S;|Obulus,Obulusse;kleine Spende, altgriechische Münze
+Obolus;S;|Obolus,Obolusse;kleine Spende, altgriechische Münze
+Obus;S;|Obusse;Bus mit Oberleitung
+Octopus;S;|Octopusse;Krake, Oktopus
+Oheim;S;s|Oheime;veraltet: Onkel
+Olympianer;S;s|Olympianer;Bewohner des Götterbergs
+Olympionike;S;n|Olympioniken;Teilnehmer oder Sieger bei Olympia
+Opelaner;S;s|Opelaner;ugs.: Mitarbeiter oder Fan von Opel
+Optimat;S;en|Optimaten;Angehöriger der römischen Oberschicht
+Optokoppler;S;s|Optokoppler;Bauteil, das Signale mit Licht überträgt
+Orangist;S;en|Orangisten;Anhänger der Protestanten in Nordirland
+Oratorium;S;s|Oratorien;geistliches Musikwerk
+Ordinarium;S;s|Ordinarien;feste Teile der Messe
+Organell;S;en|Organellen;Teil der Zelle mit eigener Aufgabe
+Organelle;S;|Organellen;Teil der Zelle mit eigener Aufgabe
+Organismus;S;|Organismen;Lebewesen
+Organon;S;s|Organa;Werkzeug, Schrift zur Logik
+Organum;S;s|Organa;frühe Mehrstimmigkeit
+Orgasmus;S;|Orgasmen;sexueller Höhepunkt
+Orgler;S;s|Orgler;österr.: Orgelspieler
+Orientalismus;S;|;Vorliebe für den Orient
+Origami;S;s|Origamis;japanische Faltkunst
+Orthostase;S;|Orthostasen;aufrechte Haltung
+Orthostat;S;en|Orthostaten;aufrechter Quader im antiken Tempel
+Osmane;S;n|Osmanen;Türke im alten Großreich
+Ossete;S;n|Osseten;Angehöriger eines Volkes im Kaukasus
+Oszilloskop;S;s|Oszilloskope;Gerät, das Schwingungen zeigt
+Ottone;S;n|Ottonen;Kaiser aus dem Haus Ottos
+Outback;S;s|Outbacks;Hinterland Australiens
+Overhead;S;s|Overheads;Gemeinkosten; Folienprojektor
+Packerl;S;s|Packerln;österr.: Päckchen
+Paladin;S;s|Paladine;Gefolgsmann eines Königs
+Palindrom;S;s|Palindrome;Wort, das rückwärts gleich lautet
+Paläarktis;S;|;Tierwelt Europas und Nordasiens
+Paläoneurologie;S;|Paläoneurologien;Lehre von Gehirnen ausgestorbener Tiere
+Pamphletismus;S;|;Neigung zu Schmähschriften
+Panafrikanismus;S;|;Streben nach Einheit Afrikas
+Pandeismus;S;|;Lehre, dass Gott zur Welt wurde
+Pandur;S;en|Panduren;früher: ungarischer Soldat
+Paneel;S;s|Paneele;Holztafel für Wände
+Panther;S;s|Panther;schwarzer Leopard
+Papagallo;S;s|Papagalli,Papagallos;aufdringlicher Südländer
+Paparazzo;S;s|Paparazzi;aufdringlicher Fotograf
+Papula;S;|Papulae;Hautknötchen
+Papyrus;S;|Papyri;Schreibstoff der alten Ägypter
+Paracetamol;S;s|;Schmerzmittel
+Paradoxon;S;s|Paradoxa;scheinbarer Widerspruch
+Paragon;S;s,es|Paragons;veraltet: Vergleich, Muster
+Paralipomenon;S;s|Paralipomena;Nachtrag zu einem Werk
+Parallele;S;|Parallelen;Linie mit gleichem Abstand; Vergleichbares
+Paralexem;S;s|Paralexeme;Wortverbindung mit eigener Bedeutung
+Paramilitär;S;s|Paramilitärs;militärähnliche Truppe
+Parapsychologe;S;n|Parapsychologen;Erforscher übersinnlicher Dinge
+Parapsychologie;S;|;Lehre von übersinnlichen Dingen
+Parasympathikus;S;|;Nerv für Ruhe und Verdauung
+Pareidolie;S;|Pareidolien;Sehen von Gesichtern in Dingen
+Partikularismus;S;|;Streben kleiner Gebiete nach Eigenständigkeit
+Partizip;S;s|Partizipien;Mittelwort
+Partizipium;S;s|Partizipien;Mittelwort
+Passat;S;s,es|Passate;beständiger Wind in den Tropen
+Passivum;S;s|Passiva;Schuld in der Bilanz; Leideform
+Pasticcio;S;s|Pasticci,Pasticcios;Oper aus fremden Stücken
+Patch;S;s,es|Patches,Patchs;Programmkorrektur; Flicken
+Paternalismus;S;|;Bevormundung
+Pater;S;s|Patres,Pater;Ordenspriester
+Patriarchat;S;s,es|Patriarchate;Herrschaft der Väter
+Patronus;S;|Patroni;Schutzherr
+Paulaner;S;s|Paulaner;Mönch eines Ordens
+Pelargonie;S;|Pelargonien;Geranie
+Pelikan;S;s|Pelikane;Wasservogel mit Kehlsack
+Penny;S;s|Pence,Pennys;kleine englische Münze
+Penicillin;S;s|Penicilline;erstes Antibiotikum
+Pendant;S;s|Pendants;Gegenstück
+Peptid;S;s|Peptide;kurze Kette aus Aminosäuren
+Percussion;S;|Percussions;Schlaginstrumente
+Perfektionismus;S;|;übertriebenes Streben nach Fehlerlosigkeit
+Periodikum;S;s|Periodika;regelmäßig erscheinende Zeitschrift
+Periskop;S;s|Periskope;Sehrohr am U-Boot
+Periöke;S;n|Periöken;freier Bewohner ohne Rechte im alten Sparta
+Permittivität;S;|Permittivitäten;Durchlässigkeit für elektrische Felder
+Perseiden;S;|Perseiden;Sternschnuppen im August
+Personifikation;S;|Personifikationen;Darstellung als Person
+Perzentil;S;s|Perzentile;Hundertstel einer geordneten Menge
+Perzentile;S;|Perzentilen;Hundertstel einer geordneten Menge
+Petent;S;en|Petenten;Bittsteller
+Petunie;S;|Petunien;Balkonblume
+Pfaffe;S;n|Pfaffen;abwertend: Geistlicher
+Pfeifchen;S;s|Pfeifchen;kleine Pfeife
+Pflänzlein;S;s|Pflänzlein;kleine Pflanze
+Pfäfflein;S;s|Pfäfflein;abwertend: kleiner Geistlicher
+Pfändler;S;s|Pfändler;süddt.: Pfandleiher
+Phantasma;S;s|Phantasmen;Trugbild
+Pharao;S;s,nen|Pharaonen;König im alten Ägypten
+Pharma;S;|;ugs.: Arzneimittelindustrie
+Pharmakon;S;s|Pharmaka;Arzneimittel
+Pharmazeutikum;S;s|Pharmazeutika;Arzneimittel
+Pharmazeutiker;S;s|Pharmazeutiker;veraltet: Arzneikundiger
+Phenol;S;s|Phenole;Stoff aus Teer zum Desinfizieren
+Pheromon;S;s|Pheromone;Duftstoff als Signal unter Tieren
+Philosemitismus;S;|;Hochschätzung der Juden
+Philosophentum;S;s|;Wesen der Philosophen
+Photolyse;S;|Photolysen;Spaltung durch Licht
+Phthalat;S;s|Phthalate;Weichmacher in Kunststoff
+Physikalismus;S;|;Lehre, dass alles physikalisch ist
+Physiotherapeut;S;en|Physiotherapeuten;Krankengymnast
+Piano;S;s|Pianos;Klavier; leise Stelle
+Piccata;S;|Piccatas;paniertes Schnitzel mit Käse
+Piccolo;S;s|Piccolos;kleine Flasche Sekt; kleine Flöte; Kellnerlehrling
+Pickerl;S;s|Pickerln;österr.: Aufkleber
+Pietist;S;en|Pietisten;streng frommer Protestant
+Piezo;S;s|Piezos;ugs.: Bauteil, das aus Druck Strom macht
+Pikogramm;S;s|Pikogramm;billionstel Gramm
+Pilsener;S;s|Pilsener;helles, herbes Bier
+Pimp;S;s|Pimps;ugs.: Zuhälter
+Pipa;S;|Pipas;chinesische Laute
+Pippi;S;s|Pippis;ugs.: Urin
+Pique;S;s|Piques;Spielkartenfarbe
+Piquet;S;s|Piquets;altes Kartenspiel
+Pistolero;S;s|Pistoleros;Revolverheld
+Piston;S;s|Pistons;Pumpenkolben; Ventil am Blasinstrument
+Pizzicato;S;s|Pizzicati,Pizzicatos;mit den Fingern gezupfte Stelle
+Pläsir;S;s,es|Pläsiers;Vergnügen
+Plaisir;S;s|Plaisirs;Vergnügen
+Planetarium;S;s|Planetarien;Raum mit künstlichem Sternenhimmel
+Plantation;S;|Plantationen;veraltet: Plantage
+Plasmid;S;s|Plasmide;kleiner Ring aus Erbsubstanz in Bakterien
+Plasmodium;S;s|Plasmodien;Malariaerreger
+Platitude;S;|Platituden;abgedroschene Redensart
+Platitüde;S;|Platitüden;abgedroschene Redensart
+Platzerl;S;s|Platzerln;österr.: Plätzchen, kleiner Ort
+Platzl;S;s|Platzln;süddt.: Plätzchen, kleiner Ort
+Plauscherl;S;s|Plauscherln;österr.: kleines Gespräch
+Playmate;S;s|Playmates;Modell in einem Herrenmagazin
+Plaza;S;|Plazas;großer Platz; Einkaufszentrum
+Plebiszit;S;s|Plebiszite;Volksabstimmung
+Plektron;S;s|Plektren,Plektra;Plättchen zum Zupfen von Saiten
+Plektrum;S;s|Plektren,Plektra;Plättchen zum Zupfen von Saiten
+Plopp;S;s|Plopps;ugs.: kurzes, dumpfes Geräusch
+Plural;S;s|Plurale;Mehrzahl
+Pneumokokke;S;n|Pneumokokken;Erreger der Lungenentzündung
+Podium;S;s|Podien;erhöhte Bühne
+Pointierung;S;|Pointierungen;Zuspitzung
+Pokus;S;|Pokus;Teil des Zauberspruchs Hokuspokus
+Polaroid;S;s|Polaroids;Sofortbild
+Polonäse;S;|Polonäsen;feierlicher Tanz im Zug
+Polung;S;|Polungen;Richtung der Pole
+Polyacrylat;S;s|Polyacrylate;Kunststoff
+Polyamory;S;|;Liebe zu mehreren zugleich
+Polycarbonat;S;s|Polycarbonate;klarer, fester Kunststoff
+Polykultur;S;|Polykulturen;Anbau mehrerer Pflanzen
+Polymechaniker;S;s|Polymechaniker;schweiz.: Facharbeiter für Maschinen
+Polymerase;S;|Polymerasen;Enzym, das Erbsubstanz kopiert
+Polypropylen;S;s|;verbreiteter Kunststoff
+Polyurethan;S;s|Polyurethane;Kunststoff für Schaum
+Portrait;S;s|Portraits;Bild einer Person
+Porträt;S;s|Porträts;Bild einer Person
+Postament;S;s,es|Postamente;Sockel
+Postfaschist;S;en|Postfaschisten;Politiker aus der Nachfolge des Faschismus
+Postillion;S;s|Postillione;Fahrer der Postkutsche
+Postillon;S;s|Postillone;Fahrer der Postkutsche
+Postkommunismus;S;|;Zeit nach dem Kommunismus
+Postkommunist;S;en|Postkommunisten;ehemaliger Kommunist
+Postmodernismus;S;|;Kunst nach der Moderne
+Pragmatist;S;en|Pragmatisten;Vertreter einer Lehre vom Nutzen
+Praktikum;S;s|Praktika;Zeit zum Kennenlernen der Arbeit
+Praktikabilität;S;|;Durchführbarkeit
+Praliné;S;s|Pralinés;gefüllte Schokolade
+Pralinee;S;s|Pralinees;gefüllte Schokolade
+Pram;S;s,es|Prame,Pramen;flaches Lastschiff
+Praxis;S;|Praxen;Arztraum; Ausübung
+Prepaid;S;s|;Bezahlung im Voraus
+Pretest;S;s|Pretests;Probe eines Fragebogens
+Pretiosen;S;|Pretiosen;Schmuck, Kostbarkeiten
+Preziosen;S;|Preziosen;Schmuck, Kostbarkeiten
+Preußentum;S;s|;preußisches Wesen
+Prim;S;|Primen;erster Ton; Morgengebet
+Primarius;S;|Primarii;österr.: Chefarzt
+Primitivismus;S;|Primitivismen;Kunst nach dem Vorbild einfacher Völker
+Printe;S;|Printen;harter Lebkuchen
+Prinzip;S;s|Prinzipien;Grundsatz
+Privileg;S;s|Privilegien,Privilege;Vorrecht
+Proband;S;en|Probanden;Versuchsperson
+Professionist;S;en|Professionisten;österr.: Handwerker
+Prognostiker;S;s|Prognostiker;jemand, der Entwicklungen vorhersagt
+Projektant;S;en|Projektanten;Planer
+Proletentum;S;s|;abwertend: ungebildetes Benehmen
+Pronomen;S;s|Pronomen,Pronomina;Fürwort
+Proponent;S;en|Proponenten;Antragsteller, Fürsprecher
+Proselyt;S;en|Proselyten;frisch Bekehrter
+Protoplast;S;en|Protoplasten;Zelle ohne Zellwand
+Provinzialismus;S;|Provinzialismen;landschaftlicher Ausdruck; Engstirnigkeit
+Provinzialität;S;|;Rückständigkeit
+Provisorium;S;s|Provisorien;Notlösung auf Zeit
+Proxy;S;s|Proxys;Vermittler in einem Netz
+Pruzze;S;n|Pruzzen;Angehöriger eines baltischen Volkes
+Präludium;S;s|Präludien;Vorspiel
+Präraffaelit;S;en|Präraffaeliten;englischer Maler im 19. Jahrhundert
+Präsentator;S;s|Präsentatoren;jemand, der etwas vorstellt
+Präsidium;S;s|Präsidien;Leitung; Polizeibehörde
+Prätendent;S;en|Prätendenten;Anwärter auf den Thron
+Präteritum;S;s|Präterita;Vergangenheitsform
+Prävalenz;S;|Prävalenzen;Häufigkeit einer Krankheit
+Prünelle;S;|Prünellen;entsteinte getrocknete Pflaume
+Pseudo;S;s|Pseudos;ugs.: jemand, der nur so tut
+Psychogramm;S;s|Psychogramme;Bild einer Persönlichkeit
+Psycholyse;S;|Psycholysen;Behandlung mit Rauschmitteln
+Pullacher;S;s|Pullacher;Einwohner eines Ortes bei München
+Pulli;S;s|Pullis;ugs.: Pullover
+Pulsar;S;s|Pulsare;kreisender Stern mit Strahlung
+Pustel;S;|Pusteln;Eiterbläschen
+Putto;S;s|Putti,Putten;Figur eines kleinen nackten Engels
+Pyroelektrikum;S;s|Pyroelektrika;Stoff, der bei Wärme Spannung zeigt
+Päckli;S;s|Päckli;schweiz.: Päckchen
+Pott;S;s,es|Pötte;ugs.: Topf; Schiff
+Quadruplex;S;|Quadruplexe;Vierfaches
+Quadrupol;S;s|Quadrupole;Anordnung aus vier Polen
+Quale;S;s|Qualia;persönlicher Gehalt eines Erlebnisses
+Qualifikant;S;en|Qualifikanten;Teilnehmer an der Ausscheidung
+Qualifikator;S;s|Qualifikatoren;nähere Bestimmung
+Quantil;S;s|Quantile;Schwellenwert einer Verteilung
+Quantisierung;S;|Quantisierungen;Einteilung in feste Stufen
+Quantor;S;s|Quantoren;logisches Zeichen für „alle“ oder „einige“
+Quasar;S;s|Quasare;sehr helle, ferne Galaxie
+Quast;S;s,es|Quaste;breiter Pinsel
+Quaste;S;|Quasten;Büschel aus Fäden als Zierde
+Quattro;S;s|Quattros;Auto mit vier angetriebenen Rädern
+Querele;S;|Querelen;Streit
+Quorum;S;s|Quoren;nötige Zahl von Stimmen
+Quote;S;|Quoten;Anteil
+Radiant;S;en|Radianten;Winkelmaß; Ursprung von Sternschnuppen
+Radius;S;|Radien;halber Durchmesser
+Radionuklid;S;s|Radionuklide;strahlendes Atom
+Raffinat;S;s,es|Raffinate;gereinigter Stoff
+Raga;S;s|Ragas;Melodie in der indischen Musik
+Raison;S;|;Vernunft
+Rally;S;|Rallys;starker Anstieg der Kurse; Rallye
+Rassismus;S;|Rassismen;Abwertung nach der Herkunft
+Raudi;S;s|Raudis;Rowdy in eingedeutschter Schreibung
+Reagens;S;|Reagenzien;Stoff zum chemischen Nachweis
+Reagenz;S;es|Reagenzien;Stoff zum chemischen Nachweis
+Rechercheur;S;s|Rechercheure;jemand, der nachforscht
+Refaktorierung;S;|Refaktorierungen;Aufräumen von Programmcode
+Refektorium;S;s|Refektorien;Speisesaal im Kloster
+Referendum;S;s|Referenden,Referenda;Volksabstimmung
+Reformist;S;en|Reformisten;jemand, der Umsturz durch Reform ersetzt
+Refugium;S;s|Refugien;Zufluchtsort
+Regale;S;s|Regalien;früher: Recht des Königs
+Regentenschaft;S;|Regentenschaften;veraltet: Regentschaft
+Regierende;S;adj|;jemand, der herrscht
+Regionalist;S;en|Regionalisten;Verfechter der eigenen Region
+Regisseur;S;s|Regisseure;Leiter eines Films oder Stücks
+Rekordler;S;s|Rekordler;Rekordhalter
+Rekrut;S;en|Rekruten;neuer Soldat
+Rekurrent;S;en|Rekurrenten;schweiz.: jemand, der Einspruch erhebt
+Rekursion;S;|Rekursionen;Rückgriff einer Regel auf sich selbst
+Relay;S;s|Relays;Weiterleitung von Daten
+Reliabilität;S;|Reliabilitäten;Zuverlässigkeit einer Messung
+Repertorium;S;s|Repertorien;Nachschlagewerk
+Replikation;S;|Replikationen;Verdopplung; Wiederholung eines Versuchs
+Reptil;S;s|Reptilien,Reptile;Kriechtier
+Republikanismus;S;|;Eintreten für die Republik
+Reseller;S;s|Reseller;Wiederverkäufer
+Residuum;S;s|Residuen;Rest, Rückstand
+Respektabilität;S;|;Ansehen
+Restaurateur;S;s|Restaurateure;veraltet: Gastwirt
+Resumee;S;s|Resumees;Zusammenfassung
+Resümee;S;s|Resümees;Zusammenfassung
+Retablissement;S;s|Retablissements;veraltet: Wiederherstellung
+Retrovirus;S;|Retroviren;Virus, das sein Erbgut in die Zelle einbaut
+Revenue;S;|Revenuen;Einkommen aus Vermögen
+Revolutionär;S;s|Revolutionäre;Umstürzler
+Rezeptionist;S;en|Rezeptionisten;Angestellter am Empfang
+Rhododendron;S;s|Rhododendren;immergrüner Zierstrauch
+Rhombus;S;|Rhomben;Raute
+Rhythmus;S;|Rhythmen;regelmäßiger Takt
+Ribosom;S;s|Ribosomen;Eiweißfabrik der Zelle
+Risiko;S;s|Risiken,Risikos,Risken;Gefahr
+Ritus;S;|Riten;feierlicher Brauch
+Ritualisierung;S;|Ritualisierungen;Erstarrung zum festen Brauch
+Robotisierung;S;|Robotisierungen;Einsatz von Robotern
+Romantizismus;S;|Romantizismen;Nachahmung der Romantik
+Rotator;S;s|Rotatoren;Drehmuskel; Drehgerät
+Rudiment;S;s,es|Rudimente;Überbleibsel
+Russifizierung;S;|Russifizierungen;Anpassung an Russland
+Ruthene;S;n|Ruthenen;Ukrainer im alten Österreich
+Rank;S;s|Ränke;schweiz.: Kurve; Kniff
+Ränke;S;|Ränke;Intrigen
+Rätoromane;S;n|Rätoromanen;Schweizer mit alter romanischer Sprache
+Rättin;S;|Rättinnen;weibliche Ratte
+Röcklein;S;s|Röcklein;kleiner Rock
+Rückbenennung;S;|Rückbenennungen;Wechsel zum alten Namen
+Rückbeziehung;S;|Rückbeziehungen;Bezug auf Früheres
+Rückbindung;S;|Rückbindungen;Bezug zurück zu einer Grundlage
+Rückerosion;S;|Rückerosionen;Abtragung zur Quelle hin
+Rückgliederung;S;|Rückgliederungen;Wiedereinordnung
+Rückkanal;S;s|Rückkanäle;Leitung für Antworten
+Rückkuvert;S;s|Rückkuverts;österr.: Umschlag für die Antwort
+Rückschnitt;S;s,es|Rückschnitte;Kürzen von Pflanzen
+Rückstufung;S;|Rückstufungen;Einordnung in eine niedrigere Stufe
+Rücksturz;S;es|Rückstürze;schnelle Rückkehr
+Rückwidmung;S;|Rückwidmungen;Umwidmung in den alten Zustand
+Rüganer;S;s|Rüganer;Bewohner einer Ostseeinsel
+Rüsche;S;|Rüschen;gefältelter Besatz
+Sabbat;S;s,es|Sabbate;jüdischer Ruhetag
+Sabinerin;S;|Sabinerinnen;Frau eines altitalischen Volkes
+Sackl;S;s|Sackln;österr.: Tüte
+Sadomasochismus;S;|;Lust an Schmerz
+Safran;S;s|Safrane;gelbes Gewürz
+Saldo;S;s|Salden,Saldi,Saldos;Unterschied der beiden Kontoseiten
+Salmonelle;S;|Salmonellen;Bakterium in verdorbenem Essen
+Samariter;S;s|Samariter;selbstloser Helfer
+Samier;S;s|Samier;Einwohner einer griechischen Insel
+Sandale;S;|Sandalen;offener Schuh
+Sandalette;S;|Sandaletten;leichter offener Damenschuh
+Sandinist;S;en|Sandinisten;Anhänger einer Bewegung in Nicaragua
+Sandung;S;|Sandungen;Bestreuen der Schienen mit Sand
+Sanktus;S;|Sanktus;Lobgesang der Messe
+Sarazene;S;n|Sarazenen;Araber im Mittelalter
+Sarde;S;n|Sarden;Einwohner einer Mittelmeerinsel
+Sarin;S;s|;tödliches Nervengas
+Sassanide;S;n|Sassaniden;Angehöriger eines persischen Herrscherhauses
+Satan;S;s|Satane;Teufel
+Satanist;S;en|Satanisten;Teufelsanbeter
+Satyr;S;s,n|Satyrn,Satyre;lüsterner Waldgeist mit Bocksfüßen
+Savoyarde;S;n|Savoyarden;Einwohner einer Gegend in den Westalpen
+Schachtelung;S;|Schachtelungen;Ineinanderfügen
+Schachtlung;S;|Schachtlungen;Ineinanderfügen
+Schalker;S;s|Schalker;ugs.: Spieler oder Fan eines Fußballvereins
+Schalom;S;s|Schaloms;hebräischer Gruß: Friede
+Schatzi;S;s|Schatzis;ugs.: Kosewort
+Schatzl;S;s|Schatzln;süddt.: Schätzchen
+Schaude;S;n|Schauden;landschaftlich: Narr
+Scherzbold;S;s|Scherzbolde;Spaßvogel
+Schi;S;s|Schier,Schi;Ski
+Schierling;S;s|Schierlinge;giftige Pflanze
+Schikoree;S;|Schikorees;leicht bitterer Salat
+Schleifchen;S;s|Schleifchen;kleine Schleife
+Schlumpf;S;s,es|Schlümpfe;blauer Zwerg aus einem Comic
+Schmankerl;S;s|Schmankerln;süddt.: Leckerbissen
+Schnapserl;S;s|Schnapserln;österr.: Schnäpschen
+Schnatterinchen;S;s|Schnatterinchen;plapperndes Mädchen; Ente
+Schnorchler;S;s|Schnorchler;Schwimmer mit Atemrohr
+Schola;S;|Scholae;Chor für alten Kirchengesang
+Schorf;S;s,es|Schorfe;Kruste auf einer Wunde
+Schrimp;S;s|Schrimps;kleine Garnele
+Schubertiade;S;|Schubertiaden;Fest mit Musik von Schubert
+Schultheiß;S;en|Schultheißen;früher: Gemeindevorsteher
+Schwammerl;S;s|Schwammerln;österr.: Pilz
+Schwang;S;s,es|;nur „im Schwange“: üblich
+Schweinderl;S;s|Schweinderln;österr.: Schweinchen
+Schaden;S;s|Schäden;Beschädigung, Nachteil
+Schäre;S;|Schären;kleine Felseninsel vor Nordeuropa
+Schätzle;S;s|Schätzle;schwäbisch: Schätzchen
+Schürzchen;S;s|Schürzchen;kleine Schürze
+Sechsling;S;s|Sechslinge;eines von sechs zugleich geborenen Kindern
+Sechzehner;S;s|Sechzehner;ugs.: Strafraum beim Fußball
+Seldschuke;S;n|Seldschuken;Angehöriger eines alten Turkvolkes
+Selenid;S;s|Selenide;Verbindung mit Selen
+Selters;S;|Selters;Mineralwasser
+Semifinalist;S;en|Semifinalisten;Teilnehmer am Halbfinale
+Seminarium;S;s|Seminarien;Seminar in alter Form
+Seminar;S;s|Seminare,Seminarien;Lehrveranstaltung
+Sepharde;S;n|Sepharden;spanischer oder orientalischer Jude
+Sephardim;S;|Sephardim;spanische oder orientalische Juden
+Sequenzer;S;s|Sequenzer;Gerät, das Tonfolgen abspielt
+Sequenzierung;S;|Sequenzierungen;Bestimmung der Reihenfolge im Erbgut
+Seraph;S;s|Seraphim,Seraphe;Engel mit sechs Flügeln
+Serife;S;|Serifen;kleiner Endstrich an Buchstaben
+Servo;S;s|Servos;Motor zum Stellen im Modellbau
+Servus;S;|Servus;österr.: Gruß
+Setzling;S;s|Setzlinge;junge Pflanze zum Auspflanzen
+Sezessionist;S;en|Sezessionisten;Verfechter einer Abspaltung
+Sheet;S;s|Sheets;Blatt mit Daten
+Siebenling;S;s|Siebenlinge;eines von sieben zugleich geborenen Kindern
+Siegener;S;s|Siegener;Einwohner einer Stadt im Siegerland
+Signalement;S;s|Signalements;Personenbeschreibung
+Silastik;S;s|;dehnbares Garn der DDR
+Silicat;S;s|Silicate;Salz der Kieselsäure
+Silikat;S;s|Silikate;Salz der Kieselsäure
+Simplifizierung;S;|Simplifizierungen;Vereinfachung
+Sindelfinger;S;s|Sindelfinger;Einwohner einer Stadt bei Stuttgart
+Sinfonik;S;|;Kunst der Sinfonie
+Singhalese;S;n|Singhalesen;Einwohner eines Landes bei Indien
+Sinto;S;s|Sinti;Angehöriger einer Volksgruppe in Deutschland
+Sinusoid;S;s|Sinusoide;gewundene Kurve; feines Blutgefäß
+Situationist;S;en|Situationisten;Künstler einer Bewegung um 1960
+Skandalon;S;s|;gehoben: Ärgernis
+Skandälchen;S;s|Skandälchen;kleiner Skandal
+Sketch;S;es|Sketche,Sketches,Sketchs;kurze komische Szene
+Sketsch;S;es|Sketsche;kurze komische Szene
+Skipetar;S;en|Skipetaren;Albaner
+Skooter;S;s|Skooter;Fahrzeug auf dem Jahrmarkt
+Skythe;S;n|Skythen;Angehöriger eines alten Reitervolkes
+Socket;S;s|Sockets;Sockel für einen Chip; Verbindungspunkt
+Solitaire;S;s|Solitaires;Patience, Kartenspiel für eine Person
+Sottise;S;|Sottisen;Dummheit, Grobheit
+Soufflee;S;s|Soufflees;lockerer Auflauf
+Soufflé;S;s|Soufflés;lockerer Auflauf
+Sowjetisierung;S;|Sowjetisierungen;Umgestaltung nach dem Vorbild der Sowjetunion
+Soziopath;S;en|Soziopathen;Mensch ohne Mitgefühl
+Soziopathie;S;|Soziopathien;Störung ohne Mitgefühl
+Spacing;S;s|Spacings;Abstand
+Spastik;S;|Spastiken;krampfhafte Anspannung der Muskeln
+Spektrometer;S;s|Spektrometer;Gerät zum Zerlegen von Strahlung
+Spezifik;S;|;Besonderheit
+Spieglein;S;s|Spieglein;kleiner Spiegel
+Spirituose;S;|Spirituosen;starkes alkoholisches Getränk
+Spitzelei;S;|Spitzeleien;heimliches Aushorchen
+Spooler;S;s|Spooler;Programm für Druckaufträge
+Spooling;S;s|;Zwischenspeichern von Druckaufträgen
+Sprayerei;S;|Sprayereien;ugs.: Sprühen von Bildern
+Stalagmit;S;s,en|Stalagmiten,Stalagmite;Tropfstein vom Boden aufwärts
+Stalaktit;S;s,en|Stalaktiten,Stalaktite;Tropfstein von der Decke
+Stalinisierung;S;|Stalinisierungen;Umgestaltung nach Stalin
+Staphylokokke;S;n|Staphylokokken;Eiter erregendes Bakterium
+Staphylokokkus;S;|Staphylokokken;Eiter erregendes Bakterium
+Stapo;S;|Stapos;ugs.: Staatspolizei
+Steganografie;S;|Steganografien;Verstecken von Nachrichten
+Steganographie;S;|Steganographien;Verstecken von Nachrichten
+Stenograph;S;en|Stenographen;Kurzschreiber
+Stereobasis;S;|;Abstand der beiden Lautsprecher oder Linsen
+Stiefelette;S;|Stiefeletten;halbhoher Damenstiefel
+Stimulans;S;|Stimulanzien,Stimulantia;anregendes Mittel
+Store;S;s|Stores;Laden; durchsichtiger Vorhang
+Streiferei;S;|Streifereien;Umherstreifen
+Streptokokke;S;n|Streptokokken;kugeliges Bakterium
+Stretta;S;|Stretten,Strettas;schneller Schluss eines Musikstücks
+Strukturalismus;S;|;Lehre von Strukturen in Sprache und Kultur
+Stuckateur;S;s|Stuckateure;Gipser für Zierdecken
+Studentenschaft;S;|Studentenschaften;alle Studenten
+Stupa;S;s|Stupas;buddhistischer Kuppelbau
+Styropor;S;s|;weißer Schaumstoff
+Stäublein;S;s|Stäublein;kleines Staubkorn
+Stöcklein;S;s|Stöcklein;kleiner Stock
+Storch;S;s,es|Störche;weißer Vogel mit langem Schnabel
+Stüblein;S;s|Stüblein;kleine Stube
+Stückerl;S;s|Stückerln;österr.: Stückchen
+Substantivierung;S;|Substantivierungen;Verwandlung in ein Hauptwort
+Subgruppe;S;|Subgruppen;Untergruppe
+Subraum;S;s,es|Subräume;Unterraum
+Subtyp;S;s|Subtypen;Untertyp
+Subway;S;s|Subways;U-Bahn
+Sukkulente;S;|Sukkulenten;Pflanze, die Wasser speichert
+Supercomputing;S;s|;Rechnen mit Großrechnern
+Supergewinn;S;s,es|Supergewinne;riesiger Gewinn
+Superreiche;S;adj|;äußerst reicher Mensch
+Supper;S;s|Supper,Suppers;Abendessen
+Supraleitung;S;|Supraleitungen;Stromfluss ohne Widerstand
+Suszeptibilität;S;|;Empfindlichkeit
+Sutra;S;s|Sutras;Lehrtext im Buddhismus und Hinduismus
+Symphonik;S;|;Kunst der Sinfonie
+Symposion;S;s|Symposien;Fachtagung; Gastmahl
+Symposium;S;s|Symposien;Fachtagung; Gastmahl
+Synchronisation;S;|Synchronisationen;Abstimmung im Takt; Übersetzung eines Films
+Synodale;S;adj|;Mitglied einer Kirchenversammlung
+Szeniker;S;s|Szeniker;Bühnengestalter
+Säcklein;S;s|Säcklein;kleiner Sack
+Sämerei;S;|Sämereien;Saatgut
+Söhnlein;S;s|Söhnlein;kleiner Sohn
+Söldling;S;s|Söldlinge;abwertend: Söldner
+Tabellierung;S;|Tabellierungen;Anordnung in Tabellen
+Tabla;S;s|Tablas;indisches Trommelpaar
+Tabulatur;S;|Tabulaturen;Griffschrift für Zupfinstrumente
+Tacheles;S;|Tacheles;nur „Tacheles reden“: offen sprechen
+Taco;S;s|Tacos;gefüllter mexikanischer Maisfladen
+Taferl;S;s|Taferln;österr.: Täfelchen
+Tambour;S;s|Tamboure;Trommler
+Tambourin;S;s|Tambourine;Handtrommel mit Schellen
+Tapa;S;|Tapas;spanische Kleinigkeit zum Wein
+Tarantula;S;|Tarantulas;große Spinne
+Tattoo;S;s|Tattoos;Tätowierung
+Taxon;S;s|Taxa;Gruppe im System der Lebewesen
+Taylorismus;S;|;Zerlegung der Arbeit in kleine Schritte
+Technicolor;S;s|;frühes Farbfilmverfahren
+Technofan;S;s|Technofans;Liebhaber von Technomusik
+Technopark;S;s|Technoparks;Gelände für technische Firmen
+Technophilie;S;|Technophilien;Begeisterung für Technik
+Technoszene;S;|Technoszenen;Kreis der Technofans
+Telelernen;S;s|;Lernen aus der Ferne
+Telephonat;S;s,es|Telephonate;Telefongespräch
+Telephonie;S;|;Telefonwesen
+Teleportation;S;|Teleportationen;Versetzen an einen anderen Ort
+Telnet;S;s|Telnets;Zugriff auf entfernte Rechner
+Telomer;S;s|Telomere;Ende eines Chromosoms
+Telomerase;S;|Telomerasen;Enzym an den Enden der Chromosomen
+Tensid;S;s|Tenside;waschaktiver Stoff
+Tensor;S;s|Tensoren;mathematische Größe mit mehreren Richtungen
+Terabit;S;s|Terabits,Terabit;Billion Bits
+Terminator;S;s|Terminatoren;Schattengrenze; Ende eines Signals
+Testimonial;S;s|Testimonials;Werbung mit bekannter Person
+Textilien;S;|Textilien;Stoffe, Kleidung
+Tifoso;S;s|Tifosi;italienischer Fußballfan
+Timorese;S;n|Timoresen;Einwohner einer Insel in Südostasien
+Titanium;S;s|;Titan, leichtes Metall
+Titte;S;|Titten;derb: weibliche Brust
+Tomograph;S;en|Tomographen;Gerät für Schichtbilder
+Tomograf;S;en|Tomografen;Gerät für Schichtbilder
+Tortilla;S;|Tortillas;Maisfladen; spanisches Omelett
+Tournier;S;s|Tourniers;Turnier in alter Schreibung
+Toxin;S;s|Toxine;Gift
+Toxoplasmose;S;|Toxoplasmosen;Krankheit, die Katzen übertragen
+Tralala;S;s|Tralalas;ugs.: überflüssiges Drumherum
+Trallala;S;s|Trallalas;ugs.: überflüssiges Drumherum
+Transe;S;|Transen;ugs.: Transvestit
+Transkript;S;s,es|Transkripte;Abschrift
+Transkriptase;S;|Transkriptasen;Enzym, das Erbinformation umschreibt
+Transkription;S;|Transkriptionen;Umschrift
+Transmitter;S;s|Transmitter;Überträgerstoff der Nerven; Sender
+Transportation;S;|Transportationen;Beförderung
+Transrapid;S;s|Transrapids;Magnetschwebebahn
+Trappist;S;en|Trappisten;Mönch eines schweigenden Ordens
+Traverse;S;|Traversen;Querträger; Quergang
+Triangulation;S;|Triangulationen;Vermessung mit Dreiecken
+Trikolore;S;|Trikoloren;Fahne aus drei Farben
+Tricolore;S;|Tricoloren;Fahne aus drei Farben
+Triestiner;S;s|Triestiner;Einwohner einer italienischen Hafenstadt
+Trimenon;S;s|Trimena;Zeitraum von drei Monaten
+Trisomie;S;|Trisomien;dreifaches Chromosom
+Triumphalismus;S;|;übertriebenes Siegesgefühl
+Trivialisierung;S;|Trivialisierungen;Verharmlosung ins Einfache
+Trompe;S;|Trompen;Gewölbebogen in einer Ecke
+Träublein;S;s|Träublein;kleine Traube
+Tröpferl;S;s|Tröpferln;österr.: Tröpfchen
+Tröpflein;S;s|Tröpflein;kleiner Tropfen
+Tschekist;S;en|Tschekisten;Mitarbeiter der sowjetischen Geheimpolizei
+Tscherkesse;S;n|Tscherkessen;Angehöriger eines Volkes im Kaukasus
+Tschuktsche;S;n|Tschuktschen;Angehöriger eines Volkes in Sibirien
+Turkmene;S;n|Turkmenen;Einwohner eines Landes in Zentralasien
+Tutsi;S;s|Tutsi,Tutsis;Angehöriger einer Volksgruppe in Ruanda
+Twin;S;s|Twins;Zwilling
+Täflung;S;|Täflungen;Holzverkleidung
+Täublein;S;s|Täublein;kleine Taube
+Tönchen;S;s|Tönchen;leiser Ton
+Törchen;S;s|Törchen;kleines Tor
+Tüpfchen;S;s|Tüpfchen;kleiner Punkt
+Ufologe;S;n|Ufologen;jemand, der Ufos erforscht
+Ultra;S;s|Ultras;fanatischer Fan oder Extremist
+Umayyade;S;n|Umayyaden;Angehöriger einer Dynastie von Kalifen
+Umesterung;S;|Umesterungen;Umwandlung eines Esters
+Umstrukturierung;S;|Umstrukturierungen;Neuordnung
+Umtata;S;s|Umtatas;ugs.: Blasmusik im Marschtakt
+Umwohnende;S;adj|;jemand aus der Umgebung
+Unglimpf;S;s,es|;veraltet: Schmach
+Unicode;S;s|Unicodes;weltweiter Zeichensatz
+Unifikator;S;s|Unifikatoren;gemeinsame Ersetzung in der Logik
+Unilateralismus;S;|;Alleingang in der Politik
+Unimog;S;s|Unimogs;geländegängiger Lastwagen
+Universalist;S;en|Universalisten;Vertreter allgemeingültiger Regeln
+Unort;S;s,es|Unorte;ungemütlicher Ort
+Untergriff;S;s,es|Untergriffe;Griff von unten; unfairer Angriff
+Unterkühlung;S;|Unterkühlungen;zu niedrige Körpertemperatur
+Untermensch;S;en|Untermenschen;abwertend: Wort der Nazis für Verfolgte
+Untersasse;S;n|Untersassen;früher: Höriger
+Unterstandslose;S;adj|;österr.: Obdachloser
+Unterzeichnung;S;|Unterzeichnungen;Setzen der Unterschrift
+Untote;S;adj|;Vampir, Zombie
+Urbanismus;S;|;Städtebau
+Urbanist;S;en|Urbanisten;Stadtplaner
+Urethan;S;s|Urethane;Ester der Carbaminsäure
+Urokinase;S;|Urokinasen;Enzym, das Blutgerinnsel auflöst
+Urolagnie;S;|Urolagnien;sexuelle Lust an Urin
+Urostoma;S;s|Urostomata;künstlicher Ausgang der Blase
+Urostomie;S;|Urostomien;Anlegen eines künstlichen Blasenausgangs
+Urständ;S;|;nur „fröhliche Urständ feiern“: wiederkehren
+Ursuline;S;|Ursulinen;Nonne eines Schulordens
+Urvolk;S;s,es|Urvölker;ursprüngliches Volk
+Usance;S;|Usancen;Brauch im Handel
+Usbeke;S;n|Usbeken;Einwohner eines Landes in Zentralasien
+Utensil;S;s|Utensilien;Gerät, Zubehör
+Vabanque;S;s|;riskantes Spiel um alles
+Vagant;S;en|Vaganten;fahrender Sänger im Mittelalter
+Valium;S;s|;Beruhigungsmittel
+Vampirismus;S;|;Glaube an Vampire
+Vanitas;S;|;Darstellung der Vergänglichkeit
+Varieté;S;s|Varietés;Theater mit Artisten
+Varietee;S;s|Varietees;Theater mit Artisten
+Varroa;S;|Varroas;Milbe, die Bienen befällt
+Venezianer;S;s|Venezianer;Einwohner der Lagunenstadt
+Venetianer;S;s|Venetianer;Einwohner der Lagunenstadt
+Veraschung;S;|Veraschungen;Verbrennen zu Asche
+Vereinzelung;S;|Vereinzelungen;Trennen in einzelne Teile
+Vereinzlung;S;|Vereinzlungen;Trennen in einzelne Teile
+Verewigte;S;adj|;gehoben: Verstorbener
+Verguss;S;es|Vergüsse;Ausfüllen mit flüssigem Stoff
+Vergärung;S;|Vergärungen;Umwandlung durch Gären
+Verhüterli;S;s|Verhüterli;ugs.: Kondom
+Verismo;S;s|;realistische italienische Oper
+Verkabelung;S;|Verkabelungen;Versehen mit Kabeln
+Verkablung;S;|Verkablungen;Versehen mit Kabeln
+Verlassenschaft;S;|Verlassenschaften;österr.: Erbschaft
+Vermurung;S;|Vermurungen;Verschütten durch Schlammlawinen
+Vernaderung;S;|Vernaderungen;österr.: Verleumdung, Verrat
+Verpolung;S;|Verpolungen;Vertauschen der Pole
+Verrechtlichung;S;|Verrechtlichungen;Regelung durch Gesetze
+Verriss;S;es|Verrisse;vernichtende Kritik
+Versal;S;s|Versalien;Großbuchstabe
+Verschaltung;S;|Verschaltungen;elektrische Verbindung
+Verschlüsselung;S;|Verschlüsselungen;Umwandlung in Geheimschrift
+Verschlüsslung;S;|Verschlüsslungen;Umwandlung in Geheimschrift
+Verunzierung;S;|Verunzierungen;Verschandelung
+Verwachsung;S;|Verwachsungen;Zusammenwachsen, Narbe
+Verweiblichung;S;|Verweiblichungen;Annahme weiblicher Züge
+Verwestlichung;S;|Verwestlichungen;Anpassung an den Westen
+Verzärtlung;S;|Verzärtlungen;übertriebene Schonung
+Verzärtelung;S;|Verzärtelungen;übertriebene Schonung
+Verzeigung;S;|Verzeigungen;schweiz.: Strafanzeige
+Veräußerer;S;s|Veräußerer;Verkäufer
+Verölung;S;|Verölungen;Verschmutzung mit Öl
+Vestalin;S;|Vestalinnen;Priesterin im alten Rom
+Vestale;S;|Vestalen;Priesterin im alten Rom
+Viech;S;s,es|Viecher;ugs.: Tier
+Viecherl;S;s|Viecherln;österr.: kleines Tier
+Viennale;S;|Viennales;Wiener Filmfestspiele
+Vignettierung;S;|Vignettierungen;Abdunklung am Bildrand
+Viktorianer;S;s|Viktorianer;Engländer zur Zeit Königin Viktorias
+Visitator;S;s|Visitatoren;Prüfer in der Kirche
+Viskose;S;|Viskosen;Kunstfaser aus Zellstoff
+Vitalisierung;S;|Vitalisierungen;Belebung
+Vogerl;S;s|Vogerln;österr.: Vögelchen
+Vollachse;S;|Vollachsen;durchgehende Achse
+Vollamt;S;s,es|Vollämter;schweiz.: volle Amtsstelle
+Vollarsch;S;es|Vollärsche;derb: dummer oder gemeiner Mensch
+Vollausbau;S;s,es|;fertiger Ausbau
+Vollauslastung;S;|Vollauslastungen;volle Nutzung
+Vollautomatik;S;|Vollautomatiken;ganz selbstständige Steuerung
+Vollbrand;S;s,es|Vollbrände;Brand des ganzen Gebäudes
+Vollerwerb;S;s,es|;Haupterwerb eines Bauern
+Vollgummi;S;s|Vollgummis;massives Gummi
+Vollholz;S;es|Vollhölzer;massives Holz
+Vollkasko;S;|Vollkaskos;Versicherung auch für eigene Schäden
+Vollkontakt;S;s,es|Vollkontakte;Kampf mit vollem Schlag
+Vollkosten;S;|Vollkosten;alle Kosten zusammen
+Vollsortiment;S;s,es|Vollsortimente;gesamtes Warenangebot
+Vollstudium;S;s|Vollstudien;Studium in voller Zeit
+Volltrottel;S;s|Volltrottel;derb: großer Dummkopf
+Vollverpflegung;S;|Vollverpflegungen;alle Mahlzeiten
+Vollversorgung;S;|Vollversorgungen;volle Betreuung
+Vollwert;S;es|;voller Wert
+Volta;S;|Volten;schneller Tanz der Renaissance
+Volumen;S;s|Volumen,Volumina;Rauminhalt
+Voralpen;S;|Voralpen;Berge vor dem Hochgebirge
+Vorbedacht;S;s,es|;nur „mit Vorbedacht“: absichtlich
+Vorerkrankung;S;|Vorerkrankungen;frühere Krankheit
+Vorgesetzte;S;adj|;Chef
+Vorständler;S;s|Vorständler;ugs.: Mitglied des Vorstands
+Vortragende;S;adj|;Redner
+Votant;S;en|Votanten;jemand, der abstimmt oder sich äußert
+Wackler;S;s|Wackler;Wackelkontakt
+Wadl;S;s|Wadln;österr.: Wade
+Wallone;S;n|Wallonen;Einwohner Südbelgiens
+Watschn;S;|Watschn;süddt.: Ohrfeige
+Watsche;S;|Watschen;süddt.: Ohrfeige
+Welfe;S;n|Welfen;Angehöriger eines alten Fürstenhauses
+Wessi;S;s|Wessis;ugs.: Westdeutscher
+Widerwort;S;s,es|Widerworte;Widerspruch
+Weiterung;S;|Weiterungen;unangenehme Folge
+Wilderer;S;s|Wilderer;Mensch, der verbotenerweise jagt
+Wilhelminismus;S;|;Zeitgeist unter Kaiser Wilhelm II.
+Wollüstling;S;s|Wollüstlinge;abwertend: lüsterner Mensch
+Wurstelei;S;|Wursteleien;ugs.: planloses Arbeiten
+Wäglein;S;s|Wäglein;kleiner Wagen
+Wölklein;S;s|Wölklein;kleine Wolke
+Würstl;S;s|Würstln,Würstl;süddt.: Würstchen
+Xanthan;S;s|;Verdickungsmittel
+Xanthalin;S;s|;Stoff aus Mohn
+Yankee;S;s|Yankees;ugs.: Nordamerikaner
+Yoruba;S;s|Yoruba,Yorubas;Angehöriger eines Volkes in Westafrika
+Zack;S;s|Zacks;nur „auf Zack“: schnell, klug
+Zapatist;S;en|Zapatisten;Anhänger einer Bewegung in Mexiko
+Zelebrität;S;|Zelebritäten;berühmte Person; Feierlichkeit
+Zellulitis;S;|Zellulitiden;Orangenhaut; Entzündung
+Zelot;S;en|Zeloten;Eiferer
+Zentaur;S;en|Zentauren;Wesen, halb Mensch, halb Pferd
+Zentralist;S;en|Zentralisten;Verfechter einer starken Zentrale
+Zentrist;S;en|Zentristen;Vertreter der politischen Mitte
+Zerealien;S;|Zerealien;Getreideflocken; Feldfrüchte
+Zersiedlung;S;|Zersiedlungen;Zerstörung der Landschaft durch Bauten
+Zicklein;S;s|Zicklein;junge Ziege
+Zitz;S;es|Zitze;bunt bedruckter Baumwollstoff
+Zitze;S;|Zitzen;Saugwarze beim Tier
+Zoom;S;s|Zooms;Objektiv mit verstellbarer Brennweite
+Zuckerl;S;s|Zuckerln;österr.: Bonbon
+Zulieferant;S;en|Zulieferanten;Lieferant von Teilen
+Zwanzigstel;S;s|Zwanzigstel;einer von zwanzig gleichen Teilen
+Zwergerl;S;s|Zwergerln;österr.: kleiner Zwerg, kleines Kind
+Zypriote;S;n|Zyprioten;Einwohner einer Mittelmeerinsel
+Zypriot;S;en|Zyprioten;Einwohner einer Mittelmeerinsel
+Zytoskelett;S;s,es|Zytoskelette;Gerüst der Zelle
+Zytostatikum;S;s|Zytostatika;Mittel gegen Krebs
+Zückerchen;S;s|Zückerchen;kleine Süßigkeit
+Zugereiste;S;adj|;jemand, der von anderswo kam
+Zügler;S;s|Zügler;schweiz.: Möbelpacker
+Äginet;S;en|Ägineten;Einwohner einer griechischen Insel
+Äquidistanz;S;|Äquidistanzen;gleicher Abstand
+Ärschlein;S;s|Ärschlein;kleiner Hintern
+Äthiopier;S;s|Äthiopier;Einwohner eines Landes in Ostafrika
+Ödem;S;s|Ödeme;Schwellung durch Wasser
+Ökologisierung;S;|Ökologisierungen;umweltgerechte Umgestaltung
+Ökonomismus;S;|;Sicht, die nur die Wirtschaft sieht
+Übergriff;S;s,es|Übergriffe;unerlaubter Eingriff
+Überkiesung;S;|Überkiesungen;Bedecken mit Kies
+Übername;S;s|Übernamen;Spitzname
+Überweidung;S;|Überweidungen;Abfressen durch zu viele Tiere
+Überblendung;S;|Überblendungen;fließender Bildwechsel
+Nichte;S;|Nichten;Tochter von Bruder oder Schwester
+Benutzerin;S;|Benutzerinnen;Frau, die etwas verwendet
+Karosse;S;|Karossen;prächtige Kutsche; Autoblech
+Lotse;S;n|Lotsen;Helfer, der Schiffe oder Flugzeuge leitet
+Pose;S;|Posen;gekünstelte Haltung
+Posse;S;|Possen;derbes Lustspiel; alberner Streich
+Pansen;S;s|Pansen;erster Magen der Kuh
+Süden;S;s|;Himmelsrichtung, in der mittags die Sonne steht
+Tangens;S;|Tangens;Verhältnis zweier Seiten im Dreieck
+Gelse;S;|Gelsen;österr.: Stechmücke
+Schrecken;S;s|Schrecken;plötzliche Angst
+Schrecke;S;|Schrecken;springendes Insekt
+Mamme;S;|Mammen;ugs.: Mutter, Muttersöhnchen
+Leberkäse;S;s|Leberkäse;gebackene Wurstmasse
+Abschwung;S;s,es|Abschwünge;Niedergang der Wirtschaft; Turnübung zum Schluss
+Absprung;S;s,es|Absprünge;Sprung nach unten
+Aufprall;S;s,es|Aufpralle;heftiger Stoß beim Fallen
+Aufschwung;S;s,es|Aufschwünge;Aufstieg der Wirtschaft; Turnübung nach oben
+Umschwung;S;s,es|Umschwünge;plötzliche Wende
+Vorsprung;S;s,es|Vorsprünge;Abstand vor den anderen; herausragender Teil
+Ursprung;S;s,es|Ursprünge;Anfang, Herkunft
+Übersprung;S;s,es|Übersprünge;Hinüberspringen
+Rücksprung;S;s,es|Rücksprünge;Sprung nach hinten
+Hochsprung;S;s,es|Hochsprünge;Sprung über eine Latte
+Sprung;S;s,es|Sprünge;Hüpfer; Riss
+Schwung;S;s,es|Schwünge;kraftvolle Bewegung
+Abplatzung;S;|Abplatzungen;abgesprungenes Stück
+Abschabung;S;|Abschabungen;Abkratzen
+Aberdutzend;S;s,es|Aberdutzende;mehrere Dutzend
+Affinität;S;|Affinitäten;Neigung, Ähnlichkeit
+Angewöhnung;S;|Angewöhnungen;Annahme einer Gewohnheit
+Ansturz;S;es|Anstürze;gehoben: Heranstürzen
+Begebnis;S;|Begebnisse;veraltet: Vorfall
+Beschwernis;S;|Beschwernisse;gehoben: Mühsal
+Beredsamkeit;S;|;Kunst, gut zu reden
+Dreher;S;s|Dreher;Facharbeiter an der Drehbank
+Dreh;S;s,es|Drehs,Drehe;Trick; Filmaufnahme
+Durcheinander;S;s|Durcheinanders;Unordnung
+Einwanderin;S;|Einwanderinnen;Frau, die aus dem Ausland zuzieht
+Entlehnung;S;|Entlehnungen;übernommenes Wort
+Entzweiung;S;|Entzweiungen;Streit, Trennung
+Entgelt;S;s,es|Entgelte;Bezahlung
+Ergötzung;S;|Ergötzungen;gehoben: Vergnügen
+Etüde;S;|Etüden;Übungsstück in der Musik
+Freier;S;s|Freier;Kunde einer Prostituierten; früher: Brautwerber
+Gebärde;S;|Gebärden;ausdrucksvolle Bewegung
+Gedenken;S;s|Gedenkens;Erinnerung an jemanden
+Gegenüber;S;s|Gegenüber;Person auf der anderen Seite
+Gestein;S;s,es|Gesteine;Masse aus Mineralen
+Gewand;S;s,es|Gewänder,Gewande;gehoben: Kleidung
+Obergewand;S;s,es|Obergewänder;obere Kleidung
+Halteverbot;S;s,es|Halteverbote;Verbot, stehen zu bleiben
+Herr;S;n,en|Herren;Mann; Gebieter
+Hohn;S;s,es|;beißender Spott
+Holde;S;adj|;gehoben: Geliebte
+Klüftung;S;|Klüftungen;Spaltung von Gestein
+Kompanie;S;|Kompanien;Truppe von rund hundert Soldaten
+Kumpanei;S;|Kumpaneien;ugs.: enge Kameradschaft
+Laib;S;s,es|Laibe;geformtes Brot
+Mitschwester;S;|Mitschwestern;Ordensschwester
+Mitgenosse;S;n|Mitgenossen;veraltet: Gefährte
+Nachmessung;S;|Nachmessungen;nochmaliges Messen
+Nebenbau;S;s,es|Nebenbauten;kleineres Gebäude daneben
+Nebenschiff;S;s,es|Nebenschiffe;Seitenraum einer Kirche
+Nebenumstand;S;s,es|Nebenumstände;weniger wichtige Einzelheit
+Nebengemach;S;s,es|Nebengemächer;gehoben: Nebenzimmer
+Nebenwert;S;s,es|Nebenwerte;weniger wichtige Aktie
+Nebengeleise;S;s|Nebengeleise;Seitengleis
+Nebensenke;S;|Nebensenken;kleinere Vertiefung
+Nein;S;s|Neins;Ablehnung
+Reaktionär;S;s|Reaktionäre;Gegner des Fortschritts
+Reichtum;S;s|Reichtümer;großes Vermögen
+Schürfung;S;|Schürfungen;Suche nach Bodenschätzen; leichte Hautwunde
+Schmatz;S;es|Schmatze,Schmätze;lauter Kuss
+Semikolon;S;s|Semikola,Semikolons;Strichpunkt
+Seminarist;S;en|Seminaristen;Teilnehmer eines Seminars
+Seismograph;S;en|Seismographen;Gerät, das Erdbeben aufzeichnet
+Seismograf;S;en|Seismografen;Gerät, das Erdbeben aufzeichnet
+Spott;S;s,es|;Verhöhnung
+Spaghetti;S;|Spaghetti;lange dünne Nudeln
+Strunk;S;s,es|Strünke;dicker Pflanzenstängel
+Stichler;S;s|Stichler;jemand, der spitze Bemerkungen macht
+Stadel;S;s|Stadel,Städel;süddt.: Scheune
+Telegraphist;S;en|Telegraphisten;Bediener eines Telegrafen
+Telegrafist;S;en|Telegrafisten;Bediener eines Telegrafen
+Termin;S;s|Termine;festgelegter Zeitpunkt
+Terrain;S;s|Terrains;Gelände
+Tourist;S;en|Touristen;Urlauber auf Reisen
+Tabu;S;s|Tabus;Sache, über die man nicht spricht
+Turbomaschine;S;|Turbomaschinen;Maschine mit Schaufelrad
+Umflug;S;s,es|Umflüge;Flug um etwas herum
+Umänderung;S;|Umänderungen;Abwandlung
+Undichtigkeit;S;|Undichtigkeiten;Leck
+Unfreiheit;S;|Unfreiheiten;Abhängigkeit, Zwang
+Ungehorsam;S;s|Ungehorsams;Nichtbefolgen von Befehlen
+Unrecht;S;s,es|;Ungerechtigkeit
+Unsauberkeit;S;|Unsauberkeiten;Schmutz; ungenaue Stelle
+Unterbeamte;S;adj|;Beamter im niederen Dienst
+Verband;S;s,es|Verbände;Binde um eine Wunde; Vereinigung
+Verbildung;S;|Verbildungen;falsche Entwicklung
+Verbrühung;S;|Verbrühungen;Verletzung durch heißes Wasser
+Verdeck;S;s,es|Verdecke,Verdecks;Dach am Fahrzeug
+Verfluchung;S;|Verfluchungen;Verwünschung
+Verfolg;S;s,es|;Verlauf, in „im Verfolg“
+Verkehrtheit;S;|Verkehrtheiten;falsche Handlung
+Verlass;S;es|;Zuverlässigkeit
+Versteck;S;s,es|Verstecke;geheimer Ort
+Verständnis;S;ses|Verständnisse;Begreifen, Einfühlung
+Versumpfung;S;|Versumpfungen;Verwandlung in Sumpf
+Vertröstung;S;|Vertröstungen;Hinhalten mit Versprechen
+Vertäflung;S;|Vertäflungen;Verkleidung mit Holz
+Vertäfelung;S;|Vertäfelungen;Verkleidung mit Holz
+Wade;S;|Waden;hinterer Teil des Unterschenkels
+Willkommen;S;s|Willkommen;Begrüßung
+Zerstörerin;S;|Zerstörerinnen;Frau, die etwas vernichtet
+Zubehör;S;s,es|Zubehöre;Ergänzungsteile
+Überschall;S;s,es|;Bereich über der Schallgeschwindigkeit
+Überschnitt;S;s,es|Überschnitte;Überlappung
+Adeptin;S;|Adeptinnen;Schülerin einer Lehre
+Ass;S;es|Asse;höchste Karte; Könner
+As;S;|As;Ton; altes Gewicht
+Atlas;S;|Atlasse,Atlanten;Buch mit Landkarten
+Atlas;S;ses|Atlasse;glänzender Seidenstoff; Buch mit Landkarten
+Crack;S;s|Cracks;Könner; Rauschgift
+Zeder;S;|Zedern;Nadelbaum im Gebirge
+Embryo;S;s|Embryonen,Embryos;ungeborenes Kind am Anfang
+Ersatz;S;es|;Austauschstück
+Erträgnis;S;|Erträgnisse;Gewinn
+Evangelium;S;s|Evangelien;Bericht vom Leben Jesu
+Examen;S;s|Examen,Examina;Abschlussprüfung
+Ekstase;S;|Ekstasen;Verzückung
+Ecstasy;S;|;Partydroge
+First;S;s,es|Firste;oberste Kante des Daches
+Fixer;S;s|Fixer;ugs.: Drogensüchtiger, der spritzt
+Fixerin;S;|Fixerinnen;ugs.: Drogensüchtige, die spritzt
+Geröll;S;s,es|Gerölle;lose, runde Steine
+Graben;S;s|Gräben;lange Vertiefung im Boden
+Hinterhaupt;S;s,es|Hinterhäupter;hinterer Teil des Kopfes
+Installateur;S;s|Installateure;Handwerker für Gas und Wasser
+Internum;S;s|Interna;innere Angelegenheit
+Camcorder;S;s|Camcorder;Videokamera mit Rekorder
+Kapital;S;s|Kapitale,Kapitalien;Vermögen für Geschäfte
+Kartothek;S;|Kartotheken;Kartei
+Konto;S;s|Konten,Kontos,Konti;Guthaben bei der Bank
+Krokus;S;|Krokusse,Krokus;Frühlingsblume
+Leonide;S;n|Leoniden;Sternschnuppe im November
+Latrine;S;|Latrinen;einfache Toilette
+Machiavellist;S;en|Machiavellisten;rücksichtsloser Machtpolitiker
+Patschuli;S;s|Patschulis;asiatische Duftpflanze
+Pizza;S;|Pizzen,Pizzas;belegter Fladen aus Italien
+Porträtist;S;en|Porträtisten;Bildnismaler
+Ruhe;S;|;Stille, Entspannung
+Sex;S;es|;Geschlechtsverkehr
+Sklave;S;n|Sklaven;unfreier Mensch
+Stenografin;S;|Stenografinnen;Frau, die Kurzschrift schreibt
+Stenograf;S;en|Stenografen;Kurzschreiber
+Transvestit;S;en|Transvestiten;Mann in Frauenkleidern
+Vormund;S;s,es|Vormünder,Vormunde;gesetzlicher Vertreter
+Beamte;S;adj|;Staatsdiener
+Beutel;S;s|Beutel;kleiner Sack
+Benzin;S;s|Benzine;Kraftstoff
+Verhältnis;S;ses|Verhältnisse;Beziehung
+Spross;S;es|Sprosse,Sprossen;junger Trieb; Nachkomme
+Terz;S;|Terzen;dritter Ton
+Hinterhalt;S;s,es|Hinterhalte;Versteck für Überfälle
+Anfeuerer;S;s|Anfeuerer;jemand, der andere antreibt
+Fingerl;S;s|Fingerln;österr.: kleiner Finger
+Firnis;S;ses|Firnisse;klarer Schutzanstrich
+Fraktion;S;|Fraktionen;Gruppe im Parlament
+Friktion;S;|Friktionen;Reibung
+Franzose;S;n|Franzosen;Einwohner Frankreichs
+Gouda;S;s|Goudas;holländischer Käse
+Gleis;S;es|Gleise;Schienenweg
+Geleise;S;s|Geleise;Schienenweg
+Haltestelle;S;|Haltestellen;Ort, an dem Bus oder Bahn hält
+Halt;S;s,es|Halte,Halts;Stopp; Stütze
+Handicap;S;s|Handicaps;Nachteil, Behinderung
+Handikap;S;s|Handikaps;Nachteil, Behinderung
+Junge;S;n|Jungen;männliches Kind
+Kamin;S;s|Kamine;offene Feuerstelle
+Kart;S;s|Karts;kleiner Rennwagen
+Kate;S;|Katen;kleines, ärmliches Haus
+Kiwi;S;|Kiwis;behaarte Frucht mit grünem Fleisch
+Korinthe;S;|Korinthen;kleine Rosine
+Medium;S;s|Medien;Zeitung, Funk und Netz; Vermittler
+Media;S;|Mediä,Medien;stimmhafter Verschlusslaut
+Mirabelle;S;|Mirabellen;kleine gelbe Pflaume
+Muße;S;|;freie Zeit
+Migrantin;S;|Migrantinnen;Frau, die ausgewandert ist
+Ministrantin;S;|Ministrantinnen;Messdienerin
+Musikantin;S;|Musikantinnen;Frau, die Musik macht
+Musikologe;S;n|Musikologen;Musikwissenschaftler
+Moldawier;S;s|Moldawier;Einwohner eines Landes in Osteuropa
+Bläserin;S;|Bläserinnen;Frau, die ein Blasinstrument spielt
+Keglerin;S;|Keglerinnen;Frau, die Kegel spielt
+Kickerin;S;|Kickerinnen;ugs.: Fußballerin
+Jasserin;S;|Jasserinnen;schweiz.: Kartenspielerin
+Luzernerin;S;|Luzernerinnen;Einwohnerin einer Schweizer Stadt
+Probandin;S;|Probandinnen;weibliche Versuchsperson
+Rekrutin;S;|Rekrutinnen;neue Soldatin
+Ringerin;S;|Ringerinnen;Sportlerin im Ringkampf
+Samariterin;S;|Samariterinnen;selbstlose Helferin
+Umwohnerin;S;|Umwohnerinnen;Frau aus der Umgebung
+Handball;S;s,es|Handbälle;Ballspiel mit den Händen
+Etablissement;S;s|Etablissements;Lokal, Betrieb; Bordell
+Exposé;S;s|Exposés;kurze Zusammenfassung
+Exposee;S;s|Exposees;kurze Zusammenfassung
+Debüt;S;s|Debüts;erstes Auftreten
+Debut;S;s|Debuts;erstes Auftreten
+Cordon;S;s|Cordons;Absperrung durch Posten
+Cumulus;S;|Cumuli;Haufenwolke
+Cortisol;S;s|;Stresshormon
+Fedora;S;s|Fedoras;weicher Filzhut
+Ordner;S;s|Ordner;Mappe; Aufseher
+Offset;S;s|Offsets;Druckverfahren; Versatz
+Percussionist;S;en|Percussionisten;Schlagzeuger
+Perkussionist;S;en|Perkussionisten;Schlagzeuger
+Pummerin;S;|;große Glocke im Wiener Dom
+Schranze;S;|Schranzen;abwertend: Schmeichler am Hof
+Stammort;S;s,es|Stammorte;Ort der Herkunft
+Kinderchen;S;|Kinderchen;liebevoll: Kinder
+Hallore;S;n|Halloren;Salzarbeiter aus Halle; Schokokugel
+Jupe;S;s|Jupes;schweiz.: Damenrock
+Polle;S;|Pollen;Blütenstaubkorn
+Isorhythmik;S;|;Lehre vom gleichen Rhythmus
+Isobarometer;S;s|Isobarometer;Luftdruckmesser
+Amonit;S;en|Amoniten;Angehöriger eines biblischen Volkes
+Antiallergikum;S;s|Antiallergika;Mittel gegen Allergien
+Außerrhoder;S;s|Außerrhoder;Einwohner eines Schweizer Halbkantons
+Benzodiazepin;S;s|Benzodiazepine;Beruhigungsmittel
+Blastomykose;S;|Blastomykosen;Pilzerkrankung
+Bolschewik;S;en|Bolschewiken,Bolschewiki;russischer Kommunist
+Béchamel;S;|;weiße Soße
+Coma;S;s|Comas;Koma in alter Schreibung
+Desalinierung;S;|Desalinierungen;Entsalzung
+Flaum;S;s,es|;feiner Haarwuchs
+Teraflops;S;|Teraflops;Billion Rechenschritte je Sekunde
+Gigaflops;S;|Gigaflops;Milliarde Rechenschritte je Sekunde
+Vokalise;S;|Vokalisen;Gesangsübung auf Vokalen
+Neuromyelitis;S;|Neuromyelitiden;Entzündung von Nerven und Rückenmark
+Psychopharmakon;S;s|Psychopharmaka;Arznei für die Seele
+Mikrostruktur;S;|Mikrostrukturen;feinster Aufbau
+Mikrosystem;S;s|Mikrosysteme;winziges technisches System
+Mikrowelt;S;|Mikrowelten;Welt des Winzigen
+Nebenfolge;S;|Nebenfolgen;zusätzliche Wirkung
+Nebengebühr;S;|Nebengebühren;zusätzliche Kosten
+Hochrad;S;s,es|Hochräder;altes Fahrrad mit großem Vorderrad
+Hochruf;S;s,es|Hochrufe;Ausruf zu Ehren von jemandem
+Hochalpen;S;|Hochalpen;höchster Teil der Alpen
+Hochwasser;S;s|Hochwasser;zu hoher Wasserstand
+Nebenhöhle;S;|Nebenhöhlen;Hohlraum neben der Nase
+Nebenleistung;S;|Nebenleistungen;zusätzliche Leistung
+Nebenläufigkeit;S;|Nebenläufigkeiten;gleichzeitiges Ablaufen
+Undercoveragent;S;en|Undercoveragenten;verdeckter Ermittler
+Vorberge;S;|Vorberge;niedrige Berge vor dem Gebirge
+Vormensch;S;en|Vormenschen;früher Vorfahr des Menschen
+Vorlieferant;S;en|Vorlieferanten;Lieferant des Lieferanten
+Vorversuch;S;s,es|Vorversuche;Versuch zur Vorbereitung
+Vorverfahren;S;s|Vorverfahren;Verfahren vor dem Prozess
+Vorermittlung;S;|Vorermittlungen;erste Untersuchung
+Vorzeichnung;S;|Vorzeichnungen;Skizze vor dem Malen
+Ökosozialist;S;en|Ökosozialisten;umweltbewusster Sozialist
+Raelianer;S;s|Raelianer;Anhänger einer Ufo-Sekte
+Davidianer;S;s|Davidianer;Anhänger einer amerikanischen Sekte
+Mitstudent;S;en|Mitstudenten;Kommilitone
+Mitpatient;S;en|Mitpatienten;Kranker im selben Haus
+Mitchrist;S;en|Mitchristen;Glaubensbruder
+Mitgeschöpf;S;s,es|Mitgeschöpfe;anderes Lebewesen
+Exkommunist;S;en|Exkommunisten;früherer Kommunist
+Exkollege;S;n|Exkollegen;früherer Kollege
+Neokommunist;S;en|Neokommunisten;heutiger Kommunist
+Card;S;|Cards;Karte aus Plastik
+Clavier;S;s|Claviere;Klavier in alter Schreibung
+Aalener;S;s|Aalener;Einwohner einer Stadt in Württemberg
+Abessinier;S;s|Abessinier;Einwohner Äthiopiens; Katzenrasse
+Grenobler;S;s|Grenobler;Einwohner einer Stadt in den französischen Alpen
+Leobner;S;s|Leobner;Einwohner einer Stadt in der Steiermark
+Melbourner;S;s|Melbourner;Einwohner einer Stadt in Australien
+Kulinarium;S;s|Kulinarien;Ort für feines Essen
+Sirren;S;s|Sirrens;heller, feiner Ton
+Studio;S;s|Studios;Aufnahmeraum; kleine Wohnung
+Nebenblatt;S;s,es|Nebenblätter;kleines Blatt am Stielgrund
+Nebending;S;s,es|Nebendinge;Unwichtiges
+Nebenfjord;S;s,es|Nebenfjorde;Seitenarm eines Meeresarms
+Nebenfunktion;S;|Nebenfunktionen;zusätzliche Aufgabe
+Nebengeschäft;S;s,es|Nebengeschäfte;zusätzliches Geschäft
+Nebenmensch;S;en|Nebenmenschen;Mitmensch
+Nebenpfad;S;s,es|Nebenpfade;Seitenweg
+Nebenrichtung;S;|Nebenrichtungen;weniger wichtige Richtung
+Nebenstimme;S;|Nebenstimmen;begleitende Stimme
+Nebenweg;S;s,es|Nebenwege;Seitenweg
+Nebenarm;S;s,es|Nebenarme;kleinerer Flussarm
+Hochtour;S;|Hochtouren;Bergtour in großer Höhe
+Hochlage;S;|Hochlagen;Gegend weit oben
+Hochgefühl;S;s,es|Hochgefühle;große Freude
+Hochsee;S;|;offenes Meer
+Gegengeschäft;S;s,es|Gegengeschäfte;Tausch von Leistungen
+Gegenanstalt;S;|Gegenanstalten;Gegenmaßnahme
+Rücktransport;S;s,es|Rücktransporte;Beförderung zum Ausgangsort
+Rückleuchte;S;|Rückleuchten;rotes Licht hinten am Fahrzeug
+Superertrag;S;s,es|Supererträge;riesiger Gewinn
+Superrendite;S;|Superrenditen;riesiger Gewinn aus Geldanlage
+Unterbezirk;S;s,es|Unterbezirke;kleinere Verwaltungseinheit
+Verdämmung;S;|Verdämmungen;Abdichten eines Sprenglochs
+Vollantrag;S;s,es|Vollanträge;vollständiger Antrag
+Vorerhebung;S;|Vorerhebungen;erste Befragung
+Vorrückung;S;|Vorrückungen;Vorwärtsbewegen
+Nachpflanzung;S;|Nachpflanzungen;Ersatz für tote Pflanzen
+Phonogerät;S;s,es|Phonogeräte;Gerät zum Musikhören
+Psychogruppe;S;|Psychogruppen;Sekte mit seelischem Druck
+Elektroarbeit;S;|Elektroarbeiten;Arbeit an Stromleitungen
+Rebellentum;S;s|;Haltung von Aufständischen
+Spekulantentum;S;s|;Treiben von Spekulanten
+Spezialistentum;S;s|;Übermaß an Spezialwissen
+Mitangeklagte;S;adj|;gemeinsam vor Gericht Stehender
+Aaler;S;s|Aaler;Aalfänger
+Abwinklung;S;|Abwinklungen;Knick im Winkel
+Allberührung;S;|Allberührungen;Berührung mit dem Ganzen
+Bewegbarkeit;S;|Bewegbarkeiten;Möglichkeit, etwas zu bewegen
+Extralob;S;s,es|Extralobe;besondere Anerkennung
+Extraplatte;S;|Extraplatten;zusätzliche Platte
+Fingerle;S;s|Fingerle;schwäbisch: kleiner Finger
+Futtertenne;S;|Futtertennen;Stallteil zum Füttern
+Gegenruf;S;s,es|Gegenrufe;Antwort auf einen Ruf
+Gehilfenschaft;S;|Gehilfenschaften;schweiz.: Beihilfe
+Gewerkschaftler;S;s|Gewerkschaftler;Mitglied einer Gewerkschaft
+Gewerkschafter;S;s|Gewerkschafter;Mitglied einer Gewerkschaft
+Hochalm;S;|Hochalmen;Bergweide weit oben
+Hochtor;S;s|Hochtore;Felstor im Gebirge
+Häublein;S;s|Häublein;kleine Haube
+Kemptner;S;s|Kemptner;Einwohner einer Stadt im Allgäu
+Managing;S;s|Managings;Leiten eines Betriebs
+Microcomputer;S;s|Microcomputer;kleiner Computer
+Missstaltung;S;|Missstaltungen;veraltet: Fehlbildung
+Mittlung;S;|Mittlungen;Berechnung des Durchschnitts
+Oberamt;S;s,es|Oberämter;früher: Verwaltungsbezirk
+Oberebene;S;|Oberebenen;höhere Ebene
+Oberhirte;S;n|Oberhirten;hoher Geistlicher, Bischof
+Oberzug;S;s,es|Oberzüge;Träger über einer Decke
+Offshore;S;s|;Bereich vor der Küste
+Online;S;s|;Bereich im Netz
+Pludern;S;s|;Bauschen von Stoff
+Posener;S;s|Posener;Einwohner einer Stadt in Polen
+Psychosekte;S;|Psychosekten;Sekte mit seelischem Druck
+Schatzkistlein;S;s|Schatzkistlein;kleine Truhe für Schätze
+Stubaier;S;s|Stubaier;Bewohner eines Tiroler Tals
+Stöckling;S;s|Stöcklinge;Mischpilz auf Holz
+Superhit;S;s|Superhits;ugs.: riesiger Erfolg
+Superski;S;s|Superskis;Skipass für viele Gebiete
+Untersee;S;s|Unterseen;unterer Teil eines Sees
+Vollanzeige;S;|Vollanzeigen;Anzeige des ganzen Inhalts
+Vollrad;S;s,es|Vollräder;Rad aus einem Stück
+Vollsortimenter;S;s|Vollsortimenter;Händler mit breitem Angebot
+Vorebene;S;|Vorebenen;Ebene vor den Bergen
+Rückholung;S;|Rückholungen;Zurückbringen
+Hypnotoxin;S;s|Hypnotoxine;müde machender Stoff
+Hydrobus;S;|Hydrobusse;Bus mit Flüssigkeitsantrieb
+Nabatäer;S;s|Nabatäer;Angehöriger eines antiken arabischen Volkes
+Gmundner;S;s|Gmundner;Einwohner einer Stadt in Oberösterreich
+Undercover;S;s|;verdeckter Einsatz
+Concorde;S;|Concordes;früheres Überschallflugzeug
+Himbeere;S;|Himbeeren;rote Beere aus vielen kleinen Kügelchen
+Zufriedenheit;S;|;Gefühl, dass alles gut ist
+Überzeugung;S;|Überzeugungen;feste Meinung
+Zärtlichkeit;S;|Zärtlichkeiten;liebevolle Berührung, Sanftheit
+Klette;S;|Kletten;Pflanze mit klebenden Früchten
+Sohle;S;|Sohlen;Unterseite von Fuß oder Schuh; Talboden
+Beule;S;|Beulen;Schwellung oder Delle
+Auster;S;|Austern;essbare Muschel
+Ebene;S;|Ebenen;flaches Land; Stufe
+Harmonium;S;s|Harmonien,Harmoniums;Tasteninstrument mit Blasebalg
+Wiederbesetzung;S;|Wiederbesetzungen;erneutes Vergeben einer Stelle
+Nummerierung;S;|Nummerierungen;Versehen mit Zahlen
+Hergabe;S;|;Weggeben
+Hereinnahme;S;|Hereinnahmen;Aufnehmen in etwas
+Kuhle;S;|Kuhlen;flache Grube
+Krätze;S;|Krätzen;juckende Hautkrankheit; Rückentrage
+Lateiner;S;s|Lateiner;Kenner der Sprache der Römer
+Pfarre;S;|Pfarren;Gemeinde eines Geistlichen
+Schmarre;S;|Schmarren;Narbe
+Zacke;S;|Zacken;Spitze an einem Rand
+Hippe;S;|Hippen;gebogenes Messer; Ziege
+Haufe;S;ens|Haufen;veraltet: Menge
+Trapp;S;s|Trappe;dunkles Gestein
+Terze;S;|Terzen;Nebenform zu Terz
+Landmarke;S;|Landmarken;auffälliger Punkt im Gelände
+Druse;S;|Drusen;Hohlraum mit Kristallen; Pferdekrankheit
+Symphoniker;S;s|Symphoniker;Mitglied eines großen Orchesters
+Sinfoniker;S;s|Sinfoniker;Mitglied eines großen Orchesters
+Spastiker;S;s|Spastiker;Mensch mit Muskelkrämpfen
+Limes;S;|;Grenzwall der Römer; Grenzwert
+Ratio;S;|;Vernunft
+Rouge;S;s|Rouges;Schminke für die Wangen
+Sexta;S;|Sextan;früher: erste Klasse im Gymnasium
+Regest;S;s|Regesten;Inhaltsangabe einer Urkunde
+Regularie;S;|Regularien;Geschäftsvorschrift
+Perlmutter;S;|;schimmernde Innenschicht von Muscheln
+Runge;S;|Rungen;Stange am Wagenrand
+Emeritus;S;|;Professor im Ruhestand
+Setting;S;s|Settings;Umgebung, Rahmen
+Petting;S;s|Pettings;Liebesspiel ohne Beischlaf
+Print;S;s|Prints;gedrucktes Medium
+Corpus;S;|Corpora;Textsammlung
+Chorus;S;|Chorusse;Refrain im Jazz
+College;S;s|Colleges;Hochschule in England und Amerika
+Hangen;S;s|;Hängen
+Nachen;S;s|Nachen;kleiner Kahn
+Erstversicherer;S;s|Erstversicherer;Firma, die direkt versichert
+Praktik;S;|Praktiken;Art, etwas zu tun
+Handkäse;S;s|Handkäse;von Hand geformter Sauermilchkäse
+Annale;S;|Annalen;Jahrbuch
+Wahlalternative;S;|Wahlalternativen;andere Möglichkeit bei der Stimmabgabe
+Frühbucher;S;s|Frühbucher;Reisender, der zeitig bestellt
+Bergfried;S;s|Bergfriede;Hauptturm einer Burg
+Gallenstein;S;s|Gallensteine;harter Klumpen in der Galle
+Fassette;S;|Fassetten;geschliffene Fläche
+Bussi;S;s|Bussis;süddeutsch: Kuss
+Schwarzwälder;S;s|Schwarzwälder;Mensch aus einem Mittelgebirge im Südwesten
+Spreewälder;S;s|Spreewälder;Mensch aus einer Landschaft in Brandenburg
+Odenwälder;S;s|Odenwälder;Mensch aus einem Mittelgebirge in Hessen
+Danziger;S;s|Danziger;Mensch aus einer Stadt an der Ostsee
+Belgrader;S;s|Belgrader;Mensch aus der Hauptstadt Serbiens
+Bozener;S;s|Bozener;Mensch aus einer Stadt in Südtirol
+Fernsehreporter;S;s|Fernsehreporter;Berichterstatter für den Bildschirm
+Übersee;S;s|;Länder jenseits des Ozeans
+Nonplusultra;S;s|Nonplusultras;das Beste, was es gibt
+Date;S;s|Dates;Verabredung zu zweit
+Ahlener;S;s|Ahlener;Einwohner einer Stadt in Westfalen
+Binary;S;|Binarys;ausführbare Programmdatei
+Gurker;S;s|Gurker;Einwohner eines Orts in Kärnten
+Herder;S;s|Herder;Hirte großer Tierherden
+Nebenessen;S;s|;Essen nebenher
+Piper;S;s|Piper;Pfeifer, der Dudelsack spielt
+Radioskop;S;s|Radioskope;veraltetes Gerät zum Nachweis von Strahlen
+Stelligkeit;S;|Stelligkeiten;Zahl der Stellen
+Vorländer;S;s|Vorländer;Einwohner des Vorlands
+Wiederabreise;S;|Wiederabreisen;erneutes Wegfahren
+Wiederanfahren;S;s|;erneutes Losfahren
+Wiedereinfahren;S;s|;erneutes Hineinfahren
+Wiedereinreise;S;|Wiedereinreisen;erneutes Betreten eines Landes
+Wiedererreichen;S;s|;erneutes Gelangen an ein Ziel
+Wiederlesen;S;s|;erneutes Lesen
+Wiederlösen;S;s|;erneutes Lockern
+Überwälder;S;s|Überwälder;Mensch aus einer Landschaft im Odenwald
+Fairplay;S;s|Fairplays;ehrliches, faires Verhalten

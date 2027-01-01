@@ -1,0 +1,316 @@
+# Verben mit ganz eigener Beugung: Infinitiv, Bestimmung, Formen
+sein	ich Präsens	bin
+sein	du Präsens	bist
+sein	er Präsens	ist
+sein	wir/sie Präsens	sind
+sein	ihr Präsens	seid
+sein	ich/er Konjunktiv I, Imperativ	sei
+sein	du Konjunktiv I	seist seiest
+sein	wir/sie Konjunktiv I	seien
+sein	ihr Konjunktiv I	seiet
+sein	ich/er Präteritum	war
+sein	du Präteritum	warst
+sein	wir/sie Präteritum	waren
+sein	ihr Präteritum	wart
+sein	ich/er Konjunktiv II	wäre wär
+sein	du Konjunktiv II	wärst wärest
+sein	wir/sie Konjunktiv II	wären
+sein	ihr Konjunktiv II	wärt wäret
+sein	Partizip II	gewesen
+haben	ich Präsens	habe hab
+haben	du Präsens	hast
+haben	er Präsens	hat
+haben	wir/sie Präsens	haben
+haben	ihr Präsens	habt
+haben	du Konjunktiv I	habest
+haben	ihr Konjunktiv I	habet
+haben	ich/er Präteritum	hatte hatt
+haben	du Präteritum	hattest
+haben	wir/sie Präteritum	hatten
+haben	ihr Präteritum	hattet
+haben	ich/er Konjunktiv II	hätte hätt
+haben	du Konjunktiv II	hättest hättst
+haben	wir/sie Konjunktiv II	hätten
+haben	ihr Konjunktiv II	hättet
+haben	Partizip II	gehabt
+werden	ich Präsens	werde werd
+werden	du Präsens	wirst
+werden	er Präsens	wird
+werden	wir/sie Präsens	werden
+werden	ihr Präsens	werdet
+werden	du Konjunktiv I	werdest
+werden	ich/er Präteritum	wurde wurd ward
+werden	du Präteritum	wurdest wardst
+werden	wir/sie Präteritum	wurden
+werden	ihr Präteritum	wurdet
+werden	ich/er Konjunktiv II	würde würd
+werden	du Konjunktiv II	würdest
+werden	wir/sie Konjunktiv II	würden
+werden	ihr Konjunktiv II	würdet
+werden	Partizip II	geworden
+können	ich/er Präsens	kann
+können	du Präsens	kannst
+können	wir/sie Präsens	können
+können	ihr Präsens	könnt
+können	ich/er Konjunktiv I	könne
+können	du Konjunktiv I	könnest
+können	ihr Konjunktiv I	könnet
+können	ich/er Präteritum	konnte konnt
+können	du Präteritum	konntest
+können	wir/sie Präteritum	konnten
+können	ihr Präteritum	konntet
+können	ich/er Konjunktiv II	könnte könnt
+können	du Konjunktiv II	könntest
+können	wir/sie Konjunktiv II	könnten
+können	ihr Konjunktiv II	könntet
+können	Partizip II	gekonnt
+müssen	ich/er Präsens	muss
+müssen	du Präsens	musst
+müssen	wir/sie Präsens	müssen
+müssen	ihr Präsens	müsst
+müssen	ich/er Konjunktiv I	müsse
+müssen	du Konjunktiv I	müssest
+müssen	ihr Konjunktiv I	müsset
+müssen	ich/er Präteritum	musste musst
+müssen	du Präteritum	musstest
+müssen	wir/sie Präteritum	mussten
+müssen	ihr Präteritum	musstet
+müssen	ich/er Konjunktiv II	müsste müsst
+müssen	du Konjunktiv II	müsstest
+müssen	wir/sie Konjunktiv II	müssten
+müssen	ihr Konjunktiv II	müsstet
+müssen	Partizip II	gemusst
+dürfen	ich/er Präsens	darf
+dürfen	du Präsens	darfst
+dürfen	wir/sie Präsens	dürfen
+dürfen	ihr Präsens	dürft
+dürfen	ich/er Konjunktiv I	dürfe
+dürfen	du Konjunktiv I	dürfest
+dürfen	ihr Konjunktiv I	dürfet
+dürfen	ich/er Präteritum	durfte durft
+dürfen	du Präteritum	durftest
+dürfen	wir/sie Präteritum	durften
+dürfen	ihr Präteritum	durftet
+dürfen	ich/er Konjunktiv II	dürfte dürft
+dürfen	du Konjunktiv II	dürftest
+dürfen	wir/sie Konjunktiv II	dürften
+dürfen	ihr Konjunktiv II	dürftet
+dürfen	Partizip II	gedurft
+mögen	ich/er Präsens	mag
+mögen	du Präsens	magst
+mögen	wir/sie Präsens	mögen
+mögen	ihr Präsens	mögt
+mögen	ich/er Konjunktiv I	möge
+mögen	du Konjunktiv I	mögest
+mögen	ihr Konjunktiv I	möget
+mögen	ich/er Präteritum	mochte mocht
+mögen	du Präteritum	mochtest
+mögen	wir/sie Präteritum	mochten
+mögen	ihr Präteritum	mochtet
+mögen	ich/er Konjunktiv II	möchte möcht
+mögen	du Konjunktiv II	möchtest
+mögen	wir/sie Konjunktiv II	möchten
+mögen	ihr Konjunktiv II	möchtet
+mögen	Partizip II	gemocht
+wollen	ich/er Präsens	will
+wollen	du Präsens	willst
+wollen	wir/sie Präsens	wollen
+wollen	ihr Präsens	wollt
+wollen	ich/er Konjunktiv I	wolle
+wollen	du Konjunktiv I	wollest
+wollen	ihr Konjunktiv I	wollet
+wollen	ich/er Präteritum	wollte wollt
+wollen	du Präteritum	wolltest
+wollen	wir/sie Präteritum	wollten
+wollen	ihr Präteritum	wolltet
+wollen	ich/er Konjunktiv II	wollte wollt
+wollen	du Konjunktiv II	wolltest
+wollen	wir/sie Konjunktiv II	wollten
+wollen	ihr Konjunktiv II	wolltet
+wollen	Partizip II	gewollt
+sollen	ich/er Präsens	soll
+sollen	du Präsens	sollst
+sollen	wir/sie Präsens	sollen
+sollen	ihr Präsens	sollt
+sollen	ich/er Konjunktiv I	solle
+sollen	du Konjunktiv I	sollest
+sollen	ihr Konjunktiv I	sollet
+sollen	ich/er Präteritum	sollte sollt
+sollen	du Präteritum	solltest
+sollen	wir/sie Präteritum	sollten
+sollen	ihr Präteritum	solltet
+sollen	ich/er Konjunktiv II	sollte sollt
+sollen	du Konjunktiv II	solltest
+sollen	wir/sie Konjunktiv II	sollten
+sollen	ihr Konjunktiv II	solltet
+sollen	Partizip II	gesollt
+wissen	ich/er Präsens	weiß
+wissen	du Präsens	weißt
+wissen	wir/sie Präsens	wissen
+wissen	ihr Präsens	wisst
+wissen	ich/er Konjunktiv I	wisse
+wissen	du Konjunktiv I	wissest
+wissen	ihr Konjunktiv I	wisset
+wissen	ich/er Präteritum	wusste wusst
+wissen	du Präteritum	wusstest
+wissen	wir/sie Präteritum	wussten
+wissen	ihr Präteritum	wusstet
+wissen	ich/er Konjunktiv II	wüsste wüsst
+wissen	du Konjunktiv II	wüsstest
+wissen	wir/sie Konjunktiv II	wüssten
+wissen	ihr Konjunktiv II	wüsstet
+wissen	Partizip II	gewusst
+tun	ich Präsens	tue
+tun	ich Präsens, Imperativ	tu
+tun	du Präsens	tust
+tun	er/ihr Präsens	tut
+tun	wir/sie Präsens	tun
+tun	du Konjunktiv I	tuest
+tun	ihr Konjunktiv I	tuet
+tun	ich/er Präteritum	tat
+tun	du Präteritum	tatst tatest
+tun	wir/sie Präteritum	taten
+tun	ihr Präteritum	tatet
+tun	ich/er Konjunktiv II	täte tät
+tun	du Konjunktiv II	tätst tätest
+tun	wir/sie Konjunktiv II	täten
+tun	ihr Konjunktiv II	tätet
+tun	Partizip II	getan
+bringen	ich Präsens, Imperativ	bringe
+bringen	ich Präsens, Imperativ (verkürzt)	bring
+bringen	wir/sie Präsens	bringen
+bringen	du Präsens, Konjunktiv I	bringest
+bringen	er/ihr Präsens, Konjunktiv I	bringet
+bringen	du Präsens	bringst
+bringen	er/ihr Präsens	bringt
+bringen	ich/er Präteritum	brachte bracht
+bringen	du Präteritum	brachtest
+bringen	wir/sie Präteritum	brachten
+bringen	ihr Präteritum	brachtet
+bringen	ich/er Konjunktiv II	brächte brächt
+bringen	du Konjunktiv II	brächtest
+bringen	wir/sie Konjunktiv II	brächten
+bringen	ihr Konjunktiv II	brächtet
+bringen	Partizip II	gebracht
+denken	ich Präsens, Imperativ	denke
+denken	ich Präsens, Imperativ (verkürzt)	denk
+denken	wir/sie Präsens	denken
+denken	du Präsens, Konjunktiv I	denkest
+denken	er/ihr Präsens, Konjunktiv I	denket
+denken	du Präsens	denkst
+denken	er/ihr Präsens	denkt
+denken	ich/er Präteritum	dachte dacht
+denken	du Präteritum	dachtest
+denken	wir/sie Präteritum	dachten
+denken	ihr Präteritum	dachtet
+denken	ich/er Konjunktiv II	dächte dächt
+denken	du Konjunktiv II	dächtest
+denken	wir/sie Konjunktiv II	dächten
+denken	ihr Konjunktiv II	dächtet
+denken	Partizip II	gedacht
+brennen	ich Präsens, Imperativ	brenne
+brennen	ich Präsens, Imperativ (verkürzt)	brenn
+brennen	wir/sie Präsens	brennen
+brennen	du Präsens, Konjunktiv I	brennest
+brennen	er/ihr Präsens, Konjunktiv I	brennet
+brennen	du Präsens	brennst
+brennen	er/ihr Präsens	brennt
+brennen	ich/er Präteritum	brannte brannt
+brennen	du Präteritum	branntest
+brennen	wir/sie Präteritum	brannten
+brennen	ihr Präteritum	branntet
+brennen	ich/er Konjunktiv II	brennte brennt
+brennen	du Konjunktiv II	brenntest
+brennen	wir/sie Konjunktiv II	brennten
+brennen	ihr Konjunktiv II	brenntet
+brennen	Partizip II	gebrannt
+kennen	ich Präsens, Imperativ	kenne
+kennen	ich Präsens, Imperativ (verkürzt)	kenn
+kennen	wir/sie Präsens	kennen
+kennen	du Präsens, Konjunktiv I	kennest
+kennen	er/ihr Präsens, Konjunktiv I	kennet
+kennen	du Präsens	kennst
+kennen	er/ihr Präsens	kennt
+kennen	ich/er Präteritum	kannte kannt
+kennen	du Präteritum	kanntest
+kennen	wir/sie Präteritum	kannten
+kennen	ihr Präteritum	kanntet
+kennen	ich/er Konjunktiv II	kennte kennt
+kennen	du Konjunktiv II	kenntest
+kennen	wir/sie Konjunktiv II	kennten
+kennen	ihr Konjunktiv II	kenntet
+kennen	Partizip II	gekannt
+nennen	ich Präsens, Imperativ	nenne
+nennen	ich Präsens, Imperativ (verkürzt)	nenn
+nennen	wir/sie Präsens	nennen
+nennen	du Präsens, Konjunktiv I	nennest
+nennen	er/ihr Präsens, Konjunktiv I	nennet
+nennen	du Präsens	nennst
+nennen	er/ihr Präsens	nennt
+nennen	ich/er Präteritum	nannte nannt
+nennen	du Präteritum	nanntest
+nennen	wir/sie Präteritum	nannten
+nennen	ihr Präteritum	nanntet
+nennen	ich/er Konjunktiv II	nennte nennt
+nennen	du Konjunktiv II	nenntest
+nennen	wir/sie Konjunktiv II	nennten
+nennen	ihr Konjunktiv II	nenntet
+nennen	Partizip II	genannt
+rennen	ich Präsens, Imperativ	renne
+rennen	ich Präsens, Imperativ (verkürzt)	renn
+rennen	wir/sie Präsens	rennen
+rennen	du Präsens, Konjunktiv I	rennest
+rennen	er/ihr Präsens, Konjunktiv I	rennet
+rennen	du Präsens	rennst
+rennen	er/ihr Präsens	rennt
+rennen	ich/er Präteritum	rannte rannt
+rennen	du Präteritum	ranntest
+rennen	wir/sie Präteritum	rannten
+rennen	ihr Präteritum	ranntet
+rennen	ich/er Konjunktiv II	rennte rennt
+rennen	du Konjunktiv II	renntest
+rennen	wir/sie Konjunktiv II	rennten
+rennen	ihr Konjunktiv II	renntet
+rennen	Partizip II	gerannt
+senden	ich Präsens, Imperativ	sende
+senden	ich Präsens, Imperativ (verkürzt)	send
+senden	wir/sie Präsens	senden
+senden	du Präsens, Konjunktiv I	sendest
+senden	er/ihr Präsens, Konjunktiv I	sendet
+senden	ich/er Präteritum	sandte
+senden	du Präteritum	sandtest
+senden	wir/sie Präteritum	sandten
+senden	ihr Präteritum	sandtet
+senden	ich/er Präteritum, Konjunktiv II	sendete sendet
+senden	du Präteritum, Konjunktiv II	sendetest
+senden	wir/sie Präteritum, Konjunktiv II	sendeten
+senden	ihr Präteritum, Konjunktiv II	sendetet
+senden	Partizip II	gesandt gesendet
+wenden	ich Präsens, Imperativ	wende
+wenden	ich Präsens, Imperativ (verkürzt)	wend
+wenden	wir/sie Präsens	wenden
+wenden	du Präsens, Konjunktiv I	wendest
+wenden	er/ihr Präsens, Konjunktiv I	wendet
+wenden	ich/er Präteritum	wandte
+wenden	du Präteritum	wandtest
+wenden	wir/sie Präteritum	wandten
+wenden	ihr Präteritum	wandtet
+wenden	ich/er Präteritum, Konjunktiv II	wendete wendet
+wenden	du Präteritum, Konjunktiv II	wendetest
+wenden	wir/sie Präteritum, Konjunktiv II	wendeten
+wenden	ihr Präteritum, Konjunktiv II	wendetet
+wenden	Partizip II	gewandt gewendet
+dünken	ich Präsens, Imperativ	dünke
+dünken	ich Präsens, Imperativ (verkürzt)	dünk
+dünken	wir/sie Präsens	dünken
+dünken	du Präsens, Konjunktiv I	dünkest
+dünken	er/ihr Präsens, Konjunktiv I	dünket
+dünken	du Präsens	dünkst
+dünken	er/ihr Präsens	dünkt
+dünken	ich/er Präteritum	dünkte dünkt
+dünken	du Präteritum	dünktest
+dünken	wir/sie Präteritum	dünkten
+dünken	ihr Präteritum	dünktet
+dünken	er Präsens (veraltet)	deucht
+dünken	er Präteritum (veraltet)	deuchte
+dünken	Partizip II	gedünkt

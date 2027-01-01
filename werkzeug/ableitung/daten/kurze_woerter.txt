@@ -1,0 +1,684 @@
+# Kurze Wörter und Wörter mit seltenen Buchstaben, einzeln geprüft von Claude Opus 5.6 (REGELN.md, Abschnitt Kurze Wörter)
+# Wort; Art (S Substantiv, V Verb, A Adjektiv, U unveränderlich); Beugung (S: Genitivendungen|Mehrzahl; V: p = Partizip beugbar, s = ohne ge-, x+ = trennbarer Teil, x_ = feste Vorsilbe; A: k/u = Steigerung, - = keine, i = ungebeugt); Definition
+ad;U;;lateinisch: zu
+bi;U;;ugs.: zu Männern und Frauen hingezogen
+et;U;;lateinisch: und, in Firmennamen
+ey;U;;ugs.: Ausruf, um jemanden anzusprechen
+hä;U;;ugs.: Ausruf bei Unverständnis
+Id;S;s|Ids;das Unbewusste in der Psychoanalyse
+ixen;V;p;mit dem Buchstaben x übertippen
+jo;U;;ugs.: ja
+Od;S;s|Ods;angebliche Lebenskraft in der Esoterik
+Ode;S;|Oden;feierliches Gedicht
+on;U;;gerade auf Sendung
+On;S;s|Ons;sichtbarer Bereich im Bild
+Os;S;|Oser;schmaler Hügel aus der Eiszeit
+Tö;S;s|Tös;ugs.: Toilette
+Ud;S;s|Uds;arabische Laute
+Ul;S;|Ulen;norddeutsch: Eule; Handbesen
+äh;U;;Laut beim Zögern
+Aba;S;|Abas;weites Obergewand in arabischen Ländern
+Act;S;s|Acts;Künstler oder Gruppe bei einem Auftritt
+adden;V;p;ugs.: im Netz als Kontakt hinzufügen
+Aga;S;s|Agas;früherer türkischer Titel
+Ah;S;s|Ahs;Ausruf des Staunens
+aja;U;;Ausruf beim Erinnern oder Verstehen
+Aki;S;s|Akis;früheres Kino mit laufendem Programm
+Ale;S;s|Ales;helles englisches Bier
+Ani;S;s|Anis;schwarzer Kuckuck in Amerika
+App;S;s|Apps;Programm für das Handy
+Ase;S;n|Asen;Gott der nordischen Sage
+atzen;V;p;Junge füttern, von Greifvögeln
+ave;U;;lateinischer Gruß
+Ave;S;s|Aves;katholisches Gebet
+Aye;S;s|Ayes;Jastimme im britischen Parlament
+Bake;S;|Baken;festes Zeichen für die Schifffahrt
+bam;U;;Ausruf für einen Knall oder Schlag
+Ban;S;s|Bani;kleine rumänische Münze
+bannen;V;p;ausschließen oder festhalten
+Beg;S;s|Begs;höherer türkischer Titel
+Bel;S;s|Bel;Maß für das Verhältnis zweier Pegel
+Bey;S;s|Beys;früherer türkischer Titel
+Bio;S;s|;Schulfach Biologie; Ware aus Ökoanbau
+Bio;S;|Bios;kurzer Lebenslauf
+Bola;S;|Bolas;Wurfleine mit Kugeln
+Bolus;S;|Boli;großer Bissen; große Pille
+Bol;S;s|;fetter roter Ton
+bst;U;;Ausruf: sei leise
+bye;U;;ugs.: tschüss
+Bye;S;s|Byes;Rennen oder Runde ohne Gegner
+Büx;S;|Büxen;norddeutsch: Hose
+Cab;S;s|Cabs;einspännige englische Kutsche
+Cap;S;s|Caps;Kappe mit Schirm
+Car;S;s|Cars;schweiz.: Reisebus
+Cer;S;s|;weiches Metall
+Zer;S;s|;weiches Metall
+Dad;S;s|Dads;ugs.: Vater
+Dao;S;s|;Weg und Weltgesetz in der chinesischen Lehre
+dar;U;;gehoben: hin zu jemandem
+Dau;S;|Dauen;arabisches Segelschiff
+Dhau;S;|Dhauen;arabisches Segelschiff
+Dax;S;es|;deutscher Aktienindex
+Dez;S;es|Deze;ugs.: Kopf
+Dol;S;s|Dol;Maß für die Stärke von Schmerz
+Dosis;S;|Dosen;zugemessene Menge
+Dos;S;|Dotes;Mitgift im alten Recht
+dry;U;;herb, bei Wein und Sekt
+Duc;S;s|Ducs;französischer Herzog
+dun;A;-;norddeutsch: betrunken
+Dur;S;|;Tonart mit großer Terz
+Dyn;S;s|Dyn;altes Maß der Kraft
+ebben;V;;langsam weniger werden
+Ebbe;S;|Ebben;Niedrigwasser am Meer
+eggen;V;p;Ackerboden mit einem Gerät lockern
+Emd;S;s,es|;schweiz.: zweiter Heuschnitt
+Emo;S;s|Emos;Anhänger einer gefühlsbetonten Rockmusik
+Emo;S;|;gefühlsbetonte Rockmusik
+Eren;S;|Eren;süddt.: Hausflur
+Ern;S;s,es|Erne;süddt.: Hausflur
+Er;S;|Ers;ugs.: männliches Wesen
+Ewe;S;|Ewe;Angehöriger eines Volkes in Westafrika
+Ewer;S;s|Ewer;flaches Segelschiff
+exen;V;p;ugs.: in einem Zug austrinken
+fasen;V;p;eine Kante abschrägen
+Fed;S;|;amerikanische Zentralbank
+Feh;S;s,es|Fehe;Fell eines sibirischen Eichhörnchens
+Fei;S;|Feien;gehoben: Fee
+fei;U;;süddt.: wirklich, ja
+Fon;S;s|Fon;Maß der Lautstärke
+Fox;S;es|Foxe;kurz für Foxterrier und Foxtrott
+fra;U;;Klosterbruder, vor italienischen Namen
+Gat;S;s|Gats;Öffnung im Heck eines Schiffes
+Gatt;S;s,es|Gatten,Gats;Öffnung im Heck eines Schiffes
+geien;V;p;Segel zusammenholen
+aufgeien;V;pauf+;Segel hochziehen und zusammenholen
+Geo;S;|;Schulfach Erdkunde
+Ger;S;s,es|Gere;germanischer Wurfspieß
+Gig;S;s|Gigs;leichtes Ruderboot; Auftritt einer Band
+Gig;S;|Gigs;leichter offener Wagen
+Gof;S;s|Gofen;schweiz.: freches Kind
+Goi;S;|Gojim;Nichtjude aus jüdischer Sicht
+Gon;S;s|Gone;hundertster Teil eines rechten Winkels
+Gur;S;|;poröse Erde aus Kieselalgen
+Gäu;S;s,es|Gäue;süddt.: Landschaft, Bezirk
+Göd;S;en|Göden;österr.: Taufpate
+har;U;;Ruf an Zugtiere: nach links
+hip;A;k;ugs.: modern
+hem;U;;Laut beim Räuspern
+hoi;U;;schweiz.: Gruß
+hot;A;k;ugs.: aufregend, heiß begehrt
+Hot;S;s|Hots;schneller, scharf betonter Jazz
+häm;U;;ugs.: spöttischer Ausruf
+höhen;V;p;Stellen in einer Zeichnung aufhellen
+Hög;S;s|;norddeutsch: Freude
+iahen;V;;schreien wie ein Esel
+ick;U;;berlinerisch: ich
+Ido;S;s|;Kunstsprache nach dem Vorbild von Esperanto
+Imp;S;s,es|Impe;süddt.: Biene, Bienenvolk
+Iod;S;s,es|;chemischer Grundstoff, violetter Dampf
+Jab;S;s|Jabs;kurzer gerader Boxschlag
+Jam;S;s|Jams;englische Marmelade
+Ja;S;s|Jas;Zustimmung
+Jeu;S;s|Jeus;Kartenspiel
+joa;U;;Ausruf: na ja, schon
+jup;U;;ugs.: ja
+Jus;S;|;österr.: Rechtswissenschaft; Fleischsaft
+Kai;S;s|Kais;befestigtes Ufer zum Anlegen
+Kaki;S;s|Kakis;süße orange Frucht
+Kak;S;s,es|Kake;Pranger
+Ken;S;|Ken;japanischer Verwaltungsbezirk
+Kir;S;s|Kirs;Weißwein mit Johannisbeerlikör
+koken;V;p;Kohle zu Koks machen
+kosen;V;p;zärtlich sein
+käsen;V;p;Käse herstellen
+käuen;V;p;landschaftlich: kauen
+Köm;S;s|Köms;norddeutsch: Kümmelschnaps
+Lar;S;s|Laren;Langarmaffe; römischer Hausgott
+Lew;S;s|Lewa;Währung in Bulgarien
+Lex;S;|Leges;Gesetz
+lohen;V;p;hell brennen; Leder gerben
+lol;U;;Ausruf im Netz: sehr lustig
+Luk;S;s,es|Luke;Öffnung im Schiffsdeck
+lusen;V;;süddt.: horchen
+Luv;S;s|;dem Wind zugewandte Seite
+mau;A;-;ugs.: schlecht, flau
+mauen;V;;landschaftlich: miauen
+Mem;S;s|Meme;kleinste Einheit kulturellen Wissens
+mmh;U;;Ausruf: das schmeckt
+Moa;S;s|Moas;ausgestorbener Laufvogel
+Mom;S;|Moms;ugs.: Mutter
+Mop;S;s|Mops;frühere Schreibung von Mopp
+Mox;S;|;Brennstoff aus zwei Metalloxiden
+Mud;S;s,es|;norddeutsch: Schlamm
+Mum;S;|Mums;ugs.: Mutter
+muren;V;p;ein Schiff mit zwei Ankern festmachen
+Mur;S;|Muren;Lawine aus Schlamm und Geröll
+Mär;S;|Mären;alte Geschichte
+net;U;;süddt.: nicht
+Nid;S;s|;schweiz.: Rahm
+Non;S;|Nonen;Gebetszeit am Nachmittag
+Nus;S;|;Geist, Vernunft in der griechischen Lehre
+nölen;V;;norddeutsch: trödeln, nörgeln
+Nöler;S;s|Nöler;norddeutsch: jemand, der trödelt
+nölig;A;k;norddeutsch: nörgelnd
+Nör;S;s,es|Nöre;Nerz, kleiner Marder
+Obi;S;s|Obis;breiter Gürtel zum Kimono
+Off;S;s|;unsichtbarer Bereich neben dem Bild
+off;U;;außerhalb des Bildes, nicht auf Sendung
+Oie;S;|Oien;kleine Insel in der Ostsee
+oll;A;-;norddeutsch: alt
+Ork;S;s|Orks;böses Wesen in Fantasygeschichten
+pah;U;;Ausruf der Verachtung
+Pak;S;|Paks;Geschütz gegen Panzer
+palen;V;p;norddeutsch: Erbsen aus der Schote lösen
+Par;S;s|Pars;vorgegebene Zahl der Schläge beim Golf
+Pax;S;|;Friede; Friedenskuss
+pesen;V;;ugs.: rennen
+Piz;S;es|Pize;Bergspitze
+Pli;S;s|;landschaftlich: Schliff im Benehmen
+pofen;V;;ugs.: schlafen
+Pot;S;s|;ugs.: Marihuana; Einsatz beim Poker
+Prä;S;s|;Vorrang
+pulen;V;p;norddeutsch: mit den Fingern herauslösen
+Pup;S;s,es|Pupe;ugs.: abgehender Wind
+pupen;V;;ugs.: Winde ablassen
+Pya;S;s|Pyas;kleine Münze in Myanmar
+Rai;S;s|;arabische Popmusik aus Algerien
+ree;U;;Seglerkommando beim Wenden
+Res;S;|Res;Sache, im Recht und in der Philosophie
+rasen;V;;sehr schnell fahren; toben
+reuen;V;p;bei jemandem Bedauern auslösen
+Rex;S;|Reges;König im alten Rom
+Rex;S;es|;ugs.: Leiter einer Schule
+Rhe;S;|;altes Maß für die Fließfähigkeit
+rojen;V;p;Seemannssprache: rudern
+roien;V;p;Seemannssprache: rudern
+Rom;S;s|Roma;Angehöriger eines europäischen Volkes
+Rus;S;|;mittelalterliches Reich um Kiew
+Rye;S;|;amerikanischer Whiskey aus Roggen
+Räf;S;s,es|Räfe;schweiz.: Traggestell für den Rücken
+rüd;A;k;grob, rücksichtslos
+rüde;A;k;grob, rücksichtslos
+Sax;S;es|Saxe;germanisches kurzes Schwert
+sec;U;;trocken, bei Wein und Sekt
+Sem;S;s|Seme;kleinster Teil einer Wortbedeutung
+sic;U;;so steht es wirklich da
+Ska;S;s|;tanzbare Musik aus Jamaika
+Sou;S;|Sous;alte französische Münze
+suren;V;p;österr.: Fleisch einpökeln
+Tab;S;s|Tabs;Reiter auf Karteikarten und in Programmen; Tablette
+Tai;S;|Tai;Angehöriger einer Völkergruppe in Südostasien
+Tex;S;|Tex;Maß für die Feinheit von Garn
+tosen;V;;laut brausen
+tüten;V;p;in Tüten füllen
+tuten;V;;Signal mit einem Horn geben
+Ulme;S;|Ulmen;Laubbaum
+Ulm;S;s,es|Ulme;seitliche Wand im Bergwerk
+unken;V;;ugs.: Schlechtes voraussagen
+ups;U;;Ausruf bei einem kleinen Fehler
+Uso;S;s|;Handelsbrauch
+uzen;V;p;ugs.: necken
+vif;A;k;aufgeweckt, lebhaft
+Wad;S;s|Wads;norddeutsch: Zugnetz
+Zea;S;|;botanisch: Mais
+zig;U;;ugs.: sehr viele
+zonen;V;p;in Zonen einteilen
+zoten;V;;derbe Witze erzählen
+ähm;U;;Laut beim Zögern
+äks;U;;ugs.: Ausruf bei Ekel
+Äon;S;s|Äonen;unendlich langer Zeitraum
+öhm;U;;Laut beim Zögern
+Öko;S;s|Ökos;ugs.: Anhänger der Umweltbewegung
+Öre;S;s|Öre;kleine Münze in Nordeuropa
+Ülk;S;s,es|Ülke;norddeutsch: Iltis
+Acai;S;|Acais;Frucht einer Palme aus Brasilien
+Acid;S;s|;ugs.: LSD
+Ackja;S;s|Ackjas;Rettungsschlitten im Schnee
+Acre;S;s|Acres;englisches Flächenmaß
+Ainu;S;|Ainus;Ureinwohner im Norden Japans
+Alexin;S;s|Alexine;Abwehrstoff im Blut
+Ally;S;|Allys;Unterstützer einer benachteiligten Gruppe
+anfaxen;V;pan+;ein Fax an jemanden schicken
+anfixen;V;pan+;zu Drogen verleiten; neugierig machen
+anluven;V;pan+;das Schiff näher an den Wind drehen
+ansäen;V;pan+;Samen auf eine Fläche streuen
+einsäen;V;pein+;Samen in den Boden bringen
+übersäen;V;püber_;ganz mit etwas bedecken
+Apex;S;|Apizes;Zielpunkt einer Bewegung am Himmel; Spitze
+Arawak;S;|Arawaks;Indianer in Südamerika
+Audi;S;s|Audis;deutsches Auto
+Aulos;S;|Auloi;altgriechische Doppelflöte
+Aura;S;|Auren,Aurae;besondere Ausstrahlung
+Aurum;S;s|;lateinisch: Gold
+ausixen;V;paus+;mit dem Buchstaben x überschreiben
+austun;V;paus+;ugs.: ausziehen, ausschalten
+auwei;U;;Ausruf bei etwas Schlimmem
+auweia;U;;Ausruf bei etwas Schlimmem
+Auxin;S;s|Auxine;Wuchsstoff in Pflanzen
+aware;U;;ugs.: sich eines Problems bewusst
+Axel;S;s|Axel;Sprung beim Eiskunstlauf
+Bahöl;S;s|;österr.: Lärm, Tumult
+behumsen;V;pbe_;landschaftlich: übers Ohr hauen
+benamsen;V;pbe_;scherzhaft: einen Namen geben
+beuchen;V;p;Baumwolle in Lauge kochen
+Bijou;S;s|Bijous;schweiz.: Schmuckstück
+bodigen;V;p;schweiz.: besiegen, bewältigen
+Body;S;s|Bodys;enges einteiliges Kleidungsstück
+Budo;S;s|;Sammelname für japanische Kampfsportarten
+Bufdi;S;s|Bufdis;ugs.: Helfer im Bundesfreiwilligendienst
+Bufdi;S;|Bufdis;ugs.: Helferin im Bundesfreiwilligendienst
+Bunny;S;s|Bunnys;Kellnerin im Hasenkostüm
+busy;U;;ugs.: beschäftigt
+Büsi;S;s|Büsi;schweiz.: Katze
+Cameo;S;s|Cameos;kurzer Gastauftritt eines Bekannten im Film
+carven;V;;auf der Kante der Ski Kurven fahren
+Cervix;S;|Cervices;Hals der Gebärmutter
+Cheque;S;s|Cheques;Schreibung von Scheck in anderen Ländern
+ciao;U;;Gruß beim Abschied
+Ciao;S;s|Ciaos;Gruß beim Abschied
+Cidre;S;s|;französischer Apfelwein
+Civet;S;s|Civets;Ragout aus Wild
+Claim;S;s|Claims;Anspruch; Anteil an einem Goldfeld; Werbespruch
+Clog;S;s|Clogs;Schuh mit Holzsohle
+Cloud;S;|Clouds;Speicherplatz im Netz
+Coca;S;s|;Strauch aus Südamerika
+Coeur;S;s|Coeur;Herz im Kartenspiel
+Coir;S;|;Faser der Kokosnuss
+Conte;S;s|Conti;italienischer Graf
+Corgi;S;s|Corgis;kleiner britischer Hütehund
+Crawl;S;s|;Kraulschwimmen
+Cream;S;|Creams;englisch: Creme, Sahne
+Cree;S;|Cree;Indianer in Kanada
+Crema;S;|;Schaum auf dem Espresso
+cringe;U;;ugs.: peinlich
+Cruise;S;|Cruises;Kreuzfahrt
+Crux;S;|;Last, Schwierigkeit
+Cure;S;|;medizinisch: Heilung
+Curium;S;s|;künstliches radioaktives Metall
+Curl;S;s|Curls;Rotation eines Feldes; Übung für den Bizeps
+curvy;U;;mit weiblichen Rundungen
+cutten;V;p;Film oder Ton schneiden
+Cuvee;S;|Cuvees;Verschnitt verschiedener Weine
+Cyan;S;s|;grünblaue Farbe; giftiges Gas
+Daily;S;s|Dailys;kurze tägliche Besprechung
+Devon;S;s|;Zeitabschnitt der Erdgeschichte
+Digit;S;s|Digits;Ziffer einer Anzeige
+Direx;S;|Direxe;ugs.: Leiter einer Schule
+dissen;V;p;ugs.: beschimpfen
+Djuma;S;|;Freitagsgebet im Islam
+Douane;S;|Douanen;französisches Zollamt
+Duenja;S;|Duenjas;Anstandsdame
+Duvet;S;s|Duvets;schweiz.: Bettdecke
+Dyas;S;|;älterer Name für Perm, einen Zeitabschnitt der Erdgeschichte
+easy;U;;ugs.: leicht
+ecce;U;;lateinisch: siehe da
+eindolen;V;pein+;einen Bach in Rohre verlegen
+eindosen;V;pein+;in Dosen füllen
+einsagen;V;pein+;landschaftlich: vorsagen
+endigen;V;;veraltend: enden
+Erve;S;|Erven;Wicke, Hülsenfrucht
+Etymon;S;s|Etyma;Wurzel eines Wortes
+exempt;A;-;von einer Pflicht befreit
+exemt;A;-;von einer Pflicht befreit
+Exuvie;S;|Exuvien;abgestreifte Haut eines Tieres
+Eyrir;S;|Aurar;kleine Münze in Island
+Fado;S;s|Fados;wehmütiges portugiesisches Lied
+Fact;S;s|Facts;ugs.: Tatsache
+fancy;U;;ugs.: schick, ausgefallen
+Favus;S;|Favi,Faven;Pilzkrankheit der Kopfhaut
+fecit;U;;lateinisch: hat es gemacht
+ferggen;V;p;schweiz.: abfertigen
+feurio;U;;alter Ruf bei Feuer
+fürio;U;;alter Ruf bei Feuer
+fickerig;A;k;landschaftlich: unruhig
+Ficus;S;|Fici;Feigenbaum, Zimmerpflanze
+Fiduz;S;es|;ugs.: Zutrauen, Lust
+figln;V;;österr.: mit kurzen Skiern gleiten
+Filius;S;|Filii,Filiusse;scherzhaft: Sohn
+Firth;S;|Firthes;tiefe Bucht in Schottland
+Fjeld;S;s|Fjelds;baumlose Hochfläche in Nordeuropa
+flehmen;V;;mit hochgezogener Oberlippe riechen, von Tieren
+Flex;S;|Flex;Trennschleifer
+flexen;V;p;mit einem Trennschleifer schneiden
+Flic;S;s|Flics;ugs.: französischer Polizist
+Fluh;S;|Flühe;schweiz.: Felswand
+fudit;U;;lateinisch: hat es gegossen
+funky;U;;mitreißend im Rhythmus
+funny;U;;ugs.: lustig
+funzen;V;;ugs.: funktionieren
+Fähe;S;|Fähen;weiblicher Fuchs
+Gentry;S;|;niederer Adel in England
+ghosten;V;p;den Kontakt ohne Erklärung abbrechen
+Glace;S;|Glacen;schweiz.: Speiseeis
+Gleve;S;|Gleven;Waffe mit langer Klinge
+Glefe;S;|Glefen;Waffe mit langer Klinge
+gluren;V;;norddeutsch: lauernd blicken
+Gray;S;s|Gray;Maß für aufgenommene Strahlung
+Guave;S;|Guaven;tropische Frucht
+Hakim;S;s|Hakime;Arzt oder Richter im Orient
+Haxl;S;s|Haxln;österr.: Bein, Haxe
+Henry;S;|Henry;Maß für die Induktivität
+Hilus;S;|Hili;Stelle, wo Gefäße in ein Organ treten
+Hirni;S;s|Hirnis;ugs.: Dummkopf
+Hoax;S;|Hoaxes;Falschmeldung im Netz
+Hugo;S;s|Hugos;Getränk aus Sekt mit Holunder
+Hygge;S;|;gemütliche Lebensart aus Dänemark
+Hyle;S;|;Stoff, Materie in der griechischen Lehre
+Hyphe;S;|Hyphen;Faden eines Pilzes
+Icing;S;s|Icings;verbotener Weitschuss beim Eishockey
+Icon;S;s|Icons;Bildsymbol am Bildschirm
+Idus;S;|;Monatsmitte im römischen Kalender
+ihrzen;V;p;mit Ihr anreden
+Ilex;S;|Ilex;Stechpalme
+Inti;S;s|Intis;frühere Währung in Peru
+Inuk;S;s|Inuit;Bewohner der Arktis
+Jabo;S;s|Jabos;Kampfflugzeug
+Jako;S;s|Jakos;Graupapagei
+Jass;S;es|;schweiz.: Kartenspiel
+jausen;V;;österr.: eine Zwischenmahlzeit essen
+jausnen;V;;österr.: eine Zwischenmahlzeit essen
+Jean;S;|Jeans;feste Baumwollhose
+jein;U;;ugs.: ja und nein
+jemine;U;;Ausruf des Schreckens
+ojemine;U;;Ausruf des Schreckens
+jerum;U;;alter Ausruf des Klagens
+ojerum;U;;alter Ausruf des Klagens
+Jerez;S;|;spanischer Wein, Sherry
+Jeside;S;n|Jesiden;Anhänger einer Religion im Nahen Osten
+Jieper;S;s|;norddeutsch: Gier, Appetit
+Jivaro;S;|Jivaros;Indianer in Ecuador und Peru
+Jodit;S;s|Jodite;Mineral mit Jod und Silber
+Josefi;S;|;österr.: Josefstag
+Jour;S;s|Jours;fester Tag für Besuch oder Dienst
+Judas;S;|Judasse;treuloser Verräter
+Juice;S;|Juices;Saft
+Jump;S;s|Jumps;dritter Teil des Dreisprungs
+Juso;S;s|Jusos;junges Mitglied der SPD
+Jodel;S;s|Jodel,Jödel;gejodelter Gesang
+Jüte;S;n|Jüten;Bewohner von Jütland
+kahmen;V;;eine Schimmelhaut bilden
+Kaje;S;|Kajen;norddeutsch: befestigtes Ufer
+Kanna;S;|Kannas;Zierpflanze mit großen Blüten
+Kilim;S;s|Kilims;gewebter Teppich
+klengen;V;p;Samen aus Zapfen von Nadelbäumen lösen
+knuten;V;p;mit der Peitsche schlagen, unterdrücken
+krengen;V;;sich seitlich neigen, von Schiffen
+Kudu;S;s|Kudus;afrikanische Antilope
+Kyat;S;|Kyat;Währung in Myanmar
+Kymre;S;n|Kymren;keltischer Bewohner von Wales
+Koog;S;s,es|Köge;durch Deiche geschütztes Land
+Kümo;S;s|Kümos;kleines Schiff für die Küste
+lormen;V;p;mit Handzeichen für Taubblinde sprechen
+Lunte;S;|Lunten;Zündschnur; Schwanz des Fuchses
+Mahd;S;|Mahden;das Mähen; gemähtes Gras
+Mahd;S;s,es|Mähder;österr.: Bergwiese
+Mahdi;S;s|Mahdis;erwarteter Erlöser im Islam
+mauve;U;;blasslila
+Media;S;|Mediä,Medien;stimmhafter Verschlusslaut
+Medoc;S;s|Medocs;französischer Rotwein
+metzgen;V;p;schweiz.: schlachten
+Mikwe;S;|Mikwen;jüdisches Tauchbad
+minnen;V;p;alt: lieben
+Miso;S;s|Misos;Paste aus Sojabohnen
+Mixed;S;s|Mixed;Doppel aus Mann und Frau beim Tennis
+Moai;S;s|Moais;Steinfigur auf der Osterinsel
+Moly;S;s|Molys;Zauberkraut bei Homer
+Move;S;s|Moves;Tanzbewegung, Schritt
+Moxa;S;|Moxen;Beifuß zum Abbrennen auf der Haut
+Mudir;S;s|Mudire;Leiter eines Bezirks in Ägypten
+mukös;A;-;schleimig
+Mungo;S;s|Mungos;kleines Raubtier, das Schlangen jagt
+Muni;S;s|Muni;schweiz.: Zuchtbulle
+Muta;S;|Mutä;Verschlusslaut
+Myom;S;s|Myome;gutartige Geschwulst aus Muskelgewebe
+Myon;S;s|Myonen;schweres Elementarteilchen
+myop;A;-;kurzsichtig
+Mänade;S;|Mänaden;rasende Begleiterin des Weingottes
+Männe;S;s|;ugs.: Koseform für Mann
+nativ;A;-;natürlich, unverändert
+nice;U;;ugs.: schön, nett
+Nicänum;S;s|;Glaubensbekenntnis von Nicäa
+Nicäum;S;s|;Glaubensbekenntnis von Nicäa
+nippen;V;;in kleinen Schlucken trinken
+Nipf;S;|;österr.: Mut
+Niqab;S;s|Niqabs;Schleier, der nur die Augen frei lässt
+Nova;S;|Novä;plötzlich hell werdender Stern
+Nubuk;S;s,es|;samtiges Leder
+Nänie;S;|Nänien;altrömische Totenklage
+Odds;S;|Odds;Gewinnquoten beim Wetten
+odiös;A;k;widerwärtig
+Okuli;S;|;dritter Sonntag der Fastenzeit
+Oleum;S;s|Olea;Öl; rauchende Schwefelsäure
+Panje;S;s|Panjes;polnischer oder russischer Bauer
+Patty;S;s|Pattys;flache Scheibe aus Hackfleisch
+Pilaw;S;s|;Reisgericht mit Fleisch
+Prix;S;|Prix;Preis, in Namen von Wettbewerben
+Punze;S;|Punzen;Stempel für Metall
+punzen;V;p;Muster oder Zeichen in Metall schlagen
+Päan;S;s|Päane;feierlicher altgriechischer Gesang
+Pünt;S;|Pünten;schweiz.: kleiner Garten
+Qindar;S;s|Qindarka;kleine Münze in Albanien
+Quad;S;s|Quads;offenes Fahrzeug mit vier dicken Rädern
+Quade;S;n|Quaden;Angehöriger eines germanischen Volkes
+Quadro;S;s|Quadros;Wiedergabe über vier Kanäle
+Quarre;S;|Quarren;norddeutsch: weinerliches Kind
+quarren;V;;norddeutsch: quäken
+quasen;V;;landschaftlich: schlemmen
+queck;A;-;landschaftlich: lebendig
+Quecke;S;|Quecken;zähes Gras, Unkraut
+Queen;S;|Queens;englische Königin
+Queene;S;|Queenen;norddeutsch: junge Kuh
+Quent;S;s|Quents;altes kleines Gewicht
+Query;S;|Querys;Abfrage an eine Datenbank
+Quese;S;|Quesen;norddeutsch: Blase an der Hand
+quesig;A;-;norddeutsch: voller Schwielen
+quick;A;k;landschaftlich: lebhaft
+Quidam;S;|;ein gewisser Jemand
+quieken;V;;hohe Laute ausstoßen
+quinär;A;-;aus fünf Teilen
+Quinar;S;s|Quinare;altrömische Münze
+Quipu;S;s|Quipus;Knotenschrift der Inka
+quorren;V;;balzen, von der Schnepfe
+raven;V;;auf einer Technoparty tanzen
+rayé;U;;gestreift, bei Stoffen
+Reyon;S;s|;Kunstseide
+Rioja;S;s|Riojas;spanischer Wein
+Ruwer;S;s|Ruwer;deutscher Wein von der Mosel
+Ruländer;S;s|Ruländer;Rebsorte, grauer Burgunder
+Saline;S;|Salinen;Anlage zur Gewinnung von Salz
+Säli;S;s|Säli;schweiz.: kleiner Saal
+Salü;S;s|Salüs;schweiz.: Gruß
+salü;U;;schweiz.: Gruß
+Scene;S;|Scenes;Milieu, besonders der Drogen
+Scrum;S;|Scrums;Gedränge beim Rugby; Arbeitsweise in Projekten
+Scudo;S;|Scudi;alte italienische Münze
+Seier;S;s|;landschaftlich: Eiter
+seiern;V;;ugs.: langweilig reden
+Sejm;S;s|;Parlament in Polen
+Sequel;S;s|Sequels;Fortsetzung eines Films
+Slice;S;|Slices;angeschnittener Schlag beim Tennis und Golf
+smoken;V;p;Stoff in Fältchen nähen
+Squaw;S;|Squaws;abwertend: Indianerin
+Squire;S;s|Squires;englischer Gutsherr
+Esquire;S;s|Esquires;englischer Höflichkeitstitel
+Suebe;S;n|Sueben;Angehöriger eines germanischen Volkes
+Sueve;S;n|Sueven;Angehöriger eines germanischen Volkes
+Suomi;S;s|;Finnland in der Landessprache
+Sutur;S;|Suturen;Naht an Knochen oder Wunden
+swipen;V;p;mit dem Finger über den Bildschirm wischen
+Syrte;S;|Syrten;Untiefe, Sandbank
+Tenü;S;s|Tenüs;schweiz.: Kleidung
+teufen;V;p;einen Schacht in die Tiefe bauen
+Thuja;S;|Thujen;Lebensbaum
+Thymus;S;|Thymi;Drüse hinter dem Brustbein
+Tic;S;s|Tics;nervöses Zucken
+Tixo;S;|;österr.: Klebeband
+Tjost;S;|Tjosten;Zweikampf im Turnier der Ritter
+Toque;S;|Toques;kleiner Hut ohne Krempe
+Torus;S;|Tori;Ring in der Geometrie
+Trax;S;|Traxe;schweiz.: Bagger
+trendy;U;;ugs.: modern
+Tyche;S;|;Schicksal, Zufall in der griechischen Lehre
+Typo;S;s|Typos;ugs.: Tippfehler
+Typo;S;|;ugs.: Gestaltung mit Schrift
+Uigure;S;n|Uiguren;Angehöriger eines Turkvolkes in China
+umnehmen;V;pum+;sich eine Decke oder Jacke umlegen
+umnähen;V;pum+;den Rand mit einer Naht befestigen
+umwehen;V;pum_;um etwas herum wehen
+umwehen;V;pum+;durch Wind umwerfen
+umwogen;V;pum_;um etwas herum wogen
+Unau;S;s|Unaus;Faultier mit zwei Fingern
+unsexy;U;;ohne erotischen Reiz
+Uvula;S;|Uvulae;Zäpfchen im Hals
+Vacat;S;|;leere Seite
+vacat;U;;es fehlt, ist leer
+Vagus;S;|;wichtiger Nerv vom Hirn zum Bauch
+Varix;S;|Varizen;Krampfader
+Veda;S;s|Vedas;heilige Schrift der Hindus
+Weda;S;s|Wedas;heilige Schrift der Hindus
+Velum;S;s|Vela;Segel; Vorhang; weicher Gaumen
+venös;A;-;die Venen betreffend
+Verum;S;s|Vera;echtes Medikament im Gegensatz zum Placebo
+Veste;S;|Vesten;alte Burg
+Vibe;S;s|Vibes;ugs.: Stimmung
+vidi;U;;lateinisch: ich habe es gesehen
+virös;A;-;durch Viren verursacht
+Vitium;S;s|Vitia;medizinisch: Fehler, besonders des Herzens
+Vlog;S;s|Vlogs;Tagebuch im Netz mit Videos
+Voute;S;|Vouten;gewölbter Übergang von Wand und Decke
+vulgo;U;;gewöhnlich so genannt
+Walm;S;s,es|Walme;schräge Dachfläche an der Giebelseite
+Wedge;S;s|Wedges;Golfschläger; Schuh mit Keilabsatz
+Weft;S;s,es|Wefte;hartes Kammgarn
+Weife;S;|Weifen;Gerät zum Aufwickeln von Garn
+weifen;V;p;Garn aufwickeln
+Wenzel;S;s|Wenzel;Bube im Kartenspiel
+Wenz;S;es|Wenzen;süddt.: Bube; Spiel beim Schafkopf
+Whig;S;s|Whigs;Mitglied einer früheren britischen Partei
+Widah;S;|;Vogel aus Afrika mit langem Schwanz
+Widum;S;s|Widume;österr.: Pfarrhof
+Wifi;S;s|;drahtloses Netz
+wimmen;V;p;schweiz.: Trauben ernten
+Wodu;S;|;religiöser Kult auf Haiti
+woke;U;;aufmerksam für Benachteiligung
+Wune;S;|Wunen;ins Eis geschlagenes Loch
+Wuhne;S;|Wuhnen;ins Eis geschlagenes Loch
+Wädli;S;s|Wädli;schweiz.: Eisbein
+Wähe;S;|Wähen;schweiz.: flacher Kuchen mit Belag
+Xenie;S;|Xenien;kurzes Sinngedicht
+Xeres;S;|;spanischer Wein, Sherry
+Yang;S;|;männliches Prinzip in China
+Yawl;S;|Yawle,Yawls;Segelboot mit zwei Masten
+Yogi;S;s|Yogis;Mensch, der Yoga ausübt
+Ysop;S;s|Ysope;Heilpflanze und Gewürz
+Yuan;S;s|Yuan;Währung in China
+zergen;V;p;landschaftlich: necken
+Zloty;S;s|Zloty,Zlotys;Währung in Polen
+Znüni;S;s|Znüni;schweiz.: zweites Frühstück
+Znacht;S;s|Znacht;schweiz.: Abendessen
+zwäg;U;;schweiz.: wohlauf
+Ädil;S;s|Ädilen;Beamter im alten Rom
+Ärar;S;s|Ärare;österr.: Staatsvermögen
+Äsung;S;|Äsungen;Futter des Wildes
+Äser;S;s|Äser;Maul von Reh und Hirsch
+Ätti;S;s|;schweiz.: Vater
+Öffi;S;s|Öffis;ugs.: Bus oder Bahn
+Öhmd;S;s,es|;süddt.: zweiter Heuschnitt
+öhmden;V;p;süddt.: zum zweiten Mal mähen
+Ötzi;S;s|;Gletschermumie aus den Alpen
+Voip;S;s|;Telefonieren über das Internet
+Agon;S;s|Agone;Wettkampf im alten Griechenland
+Agone;S;|Agonen;Linie ohne Abweichung der Kompassnadel
+Aja;S;|Ajas;Erzieherin fürstlicher Kinder
+akonto;U;;auf Rechnung, als Anzahlung
+ausm;U;;ugs.: aus dem
+Avers;S;es|Averse;Vorderseite einer Münze
+Azur;S;s|;blaue Farbe des Himmels
+Dweil;S;s,es|Dweile;norddeutsch: Schiffsmopp
+Ebit;S;s|Ebits;Gewinn vor Zinsen und Steuern
+Gout;S;s|Gouts;Geschmack
+hatzi;U;;Laut beim Niesen
+Heia;S;|Heia,Heias;Kindersprache: Bett
+idem;U;;lateinisch: derselbe
+Iman;S;s|;Glaube im Islam
+Jakute;S;n|Jakuten;Angehöriger eines Turkvolkes in Sibirien
+Lego;S;s|Legos;Spielzeug aus Bausteinen
+Odem;S;s|;gehoben: Atem
+Perso;S;s|Persos;ugs.: Personalausweis
+Phage;S;n|Phagen;Virus, das Bakterien befällt
+Phyle;S;|Phylen;Stamm im alten Griechenland
+Shag;S;s|Shags;fein geschnittener Tabak
+Sech;S;s,es|Seche;Messer am Pflug
+Spelz;S;es|Spelze;Dinkel
+Squalen;S;s|;öliger Stoff in der Leber von Haien
+Swebe;S;n|Sweben;Angehöriger eines germanischen Volkes
+Thing;S;s,es|Thinge;germanische Versammlung
+twerken;V;;beim Tanzen den Hintern schütteln
+Umami;S;|;herzhafter Geschmack
+umami;U;;herzhaft im Geschmack
+umso;U;;in höherem Maß
+Azulejo;S;s|Azulejos;bemalte Fliese in Spanien und Portugal
+Beeftea;S;s|Beefteas;kräftige Fleischbrühe
+Beerpong;S;s|;Trinkspiel mit Tischtennisball und Bechern
+Buddleia;S;|Buddleias;Zierstrauch, der Schmetterlinge anlockt
+Böögg;S;s|Bööggen;schweiz.: vermummte Gestalt, Schneemannpuppe
+Chopsuey;S;|Chopsueys;gebratenes Gemüse mit Fleisch
+Cicisbeo;S;s|Cicisbeos;Hausfreund einer verheirateten Frau
+clownesk;A;-;wie ein Clown
+dideldum;U;;Ausruf der Freude beim Singen
+Dumdum;S;s|Dumdums;Geschoss, das große Wunden reißt
+Egghead;S;s|Eggheads;scherzhaft: Gelehrter
+eiapopeia;U;;beruhigendes Wort für kleine Kinder
+elefantös;A;k;scherzhaft: großartig
+Estomihi;S;|;letzter Sonntag vor der Fastenzeit
+Evonymus;S;|;Pfaffenhütchen, ein Strauch
+Exvoto;S;s|Exvotos;Weihegabe
+Flysch;S;es|;Gestein der Alpen aus Sand und Ton
+Frambösie;S;|Frambösien;tropische Hautkrankheit
+Grosz;S;|Grosze,Groszy;kleine Münze in Polen
+Göttibub;S;en|Göttibuben;schweiz.: Patensohn
+Haruspex;S;|Haruspexe,Haruspizes;Priester, der aus Eingeweiden liest
+Hirnholz;S;es|Hirnhölzer;quer zur Faser geschnittenes Holz
+Hrywnja;S;|Hrywnjas;Währung in der Ukraine
+Karnöffel;S;s|;altes Kartenspiel
+Kikuyu;S;|Kikuyu;Angehöriger eines Volkes in Kenia
+kuhwarm;A;-;frisch gemolken
+Kumquat;S;|Kumquats;winzige Orange
+Lumpazius;S;|Lumpaziusse;scherzhaft: Lump
+Muhkuh;S;|Muhkühe;Kindersprache: Kuh
+Mäeutik;S;|;Kunst, durch Fragen Erkenntnis zu wecken
+nitschewo;U;;scherzhaft: macht nichts
+Nymphäa;S;|Nymphäen;Seerose
+ogival;A;-;spitzbogig
+Oxhoft;S;s,es|Oxhofte;altes Maß für Wein und Bier
+Pomuchel;S;s|Pomuchel;landschaftlich: Dorsch
+Powidl;S;s|Powidl;österr.: Pflaumenmus
+razemös;A;-;in Form einer Traube
+Rüböl;S;s,es|Rüböle;Öl aus Raps und Rübsen
+Sbrinz;S;|;harter Schweizer Käse
+Sexperte;S;n|Sexperten;scherzhaft: Fachmann für Sexualität
+shocking;U;;schockierend
+Suburbia;S;|;Leben in den Vororten
+Syrjäne;S;n|Syrjänen;Angehöriger eines finnischen Volkes
+Toyboy;S;s|Toyboys;ugs.: junger Liebhaber
+Traumtänzer;S;s|Traumtänzer;Mensch ohne Sinn für die Wirklichkeit
+Trauminet;S;s|Trauminets;österr.: Feigling
+Ufologie;S;|;Beschäftigung mit Ufos
+Ungustl;S;s|Ungustln;österr.: unsympathischer Mensch
+Vaquero;S;s|Vaqueros;Cowboy in Mexiko
+Vikunja;S;s|Vikunjas;wildes Lama
+Wampum;S;s|Wampume;Gürtel aus Muscheln bei Indianern
+xerophil;A;-;Trockenheit liebend
+Yohimbin;S;s|;Wirkstoff aus der Rinde eines Baumes
+Zaponlack;S;s,es|Zaponlacke;farbloser Schutzlack für Metall
+zaponieren;V;ps;mit farblosem Lack schützen
+Zopfstil;S;s,es|;Kunststil im späten 18. Jahrhundert
+Hochrad;S;s,es|Hochräder;altes Fahrrad mit großem Vorderrad
+Zölom;S;s|Zölome;Leibeshöhle bei Tieren
+Dotcom;S;|Dotcoms;Firma im Internet
+Yakuza;S;|Yakuza;Verbrecherbande in Japan
+ran;U;;ugs.: heran
+Mopp;S;s|Mopps;Gerät zum feuchten Wischen des Bodens
+ausbaken;V;paus+;ein Fahrwasser mit festen Zeichen markieren
+samen;V;;Samen bilden, aussäen
+hüf;U;;Zuruf an Zugtiere: rückwärts gehen

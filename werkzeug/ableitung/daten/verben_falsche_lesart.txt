@@ -1,0 +1,8 @@
+# Lesarten, die es nicht gibt: Teil "fest" = nur trennbar üblich (rechnete um, nicht umrechnete), "ohne" = Zeile ohne Vorsilbe, "lose" = trennbare Zeile entfällt. Eingeschätzt von Claude Opus 5.6.
+fest: umadressieren umarbeiten umbiegen umbilden umblättern umbringen umbuchen umdefinieren umdirigieren umdisponieren umdrehen umdrucken umformulieren umfunktionieren umfüllen umgestalten umgruppieren umhacken umkehren umkippen umklappen umknicken umkommen umkonstruieren umlernen umlenken umorganisieren umpacken umpflügen umprogrammieren umrechnen umrühren umrüsten umsatteln umschalten umschichten umschnallen umschulen umschwenken umschütteln umschütten umsehen umsiedeln umsinken umsorten umsortieren umspringen umspulen umsteuern umstimmen umstürzen umtaufen umtauschen umwechseln umwenden umwerfen umwerten umwälzen umwühlen umändern umleiten umbetten umordnen
+fest: untergehen unterordnen unterreden unterbringen unterkriegen
+fest: durchfragen durchfrieren durchführen durchfüttern durchgreifen durchhalten durchkommen durchrechnen durchrutschen durchsagen durchsacken durchstarten durchwählen durchzechen durchkneten durchprobieren
+fest: wiederbringen wiederfinden wiedergeben wiederhaben wiederkehren wiederkommen wiederkriegen wiedertreffen wiederwählen wiedergewinnen wiedergenesen
+fest: vollkommen vollaufen volllaufen volllügen fahrbereiten
+ohne: anberaumen aufklaren lauen abknappen anbelangen anpinnen anrennen aufplätten ausapern ausufern einrennen nachrennen vorprellen zuprosten
+lose: anzuhängen auszuschicken fertigzustellen fortzuschicken herzustürzen hochzujubeln nachzufügen nachzuhören nachzureichen nachzuschauen offenzulegen preismäßigen punktgleichen blauweißen dienstbereitwilligen anzuzuhängen
