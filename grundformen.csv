@@ -2542,7 +2542,6 @@ Acetylenbrenner;Substantiv;WD:L829792;;100;5
 Acetylenlampe;Substantiv;WD:L829790,ND:4273318-2;;165;7
 Acetylierung;Substantiv;GW,WA:Q796604,WB:Q796604,ND:4221286-8;;4561;11
 Ach;Substantiv;GW,WB:Q2633843;;586223;12
-ach;Unveränderlich;WD:L7889,GW;;345349;15
 Achaier;Substantiv;RG;Volk;5328;8
 Achalasie;Substantiv;GW,WA:Q661015,WB:Q661015,ND:4141269-2;;2947;12
 Achat;Substantiv;TM,WD:L867331,GW,WA:Q123314,WB:Q123314,ND:4206226-3;;15127;17
@@ -2606,8 +2605,6 @@ Achsstand;Substantiv;WD:L867270,WB:Q1128004;;602;8
 Achswelle;Substantiv;WD:L921517,ND:4606715-2;;378;8
 Achszapfen;Substantiv;WD:L867292,WB:Q188209;;426;8
 Acht;Substantiv;WD:L297139,GW,WA:Q23355,WB:Q3142887,ND:4134519-8;;577560;17
-Acht;Zahl;RG,GW;geschlossene Wortart;577560;12
-acht;Unveränderlich;WD:L347808;;1102654;12
 acht;Zahl;RG,WD:L347808,GW;geschlossene Wortart;1102654;16
 achtbar;Adjektiv;TM,WD:L343117,GW;;10152;15
 Achtbarkeit;Substantiv;TM,WD:L867261,GW;;3770;12
@@ -2926,7 +2923,6 @@ addizieren;Verb;WD:L452063,GW;;48;12
 Adduktion;Substantiv;WD:L934910,GW,WA:Q353399,WB:Q353399;;6657;14
 Adduktor;Substantiv;TM,WD:L778623,GW,WA:Q353402;;1252;14
 Ade;Substantiv;WD:L932305,GW;;32257;13
-ade;Unveränderlich;WD:L584949,GW;;37668;14
 Adebar;Substantiv;TM,WD:L821321,GW,WB:Q28507;;3056;14
 Adel;Substantiv;TM,WD:L821308,GW,WA:Q134737,WB:Q51280089,ND:4000464-8;;321932;18
 Adeliepinguin;Substantiv;GW;;127;7
@@ -3564,7 +3560,6 @@ Agroökologie;Substantiv;GW,WB:Q396338;;83;7
 Agrumen;Substantiv;GW,WB:Q81513;;1345;10
 Aguti;Substantiv;WD:L1423292,GW,ND:4141659-4;;830;12
 Ah;Substantiv;GW;;277022;11
-ah;Unveränderlich;WD:L488952,GW;;116022;15
 Aha;Substantiv;WB:Q867269;;236764;7
 aha;Unveränderlich;WD:L498875,GW,ND:4554795-6;;39275;15
 Ahaerlebnis;Substantiv;GW;;77;6
@@ -4327,7 +4322,6 @@ Alkyl;Substantiv;WD:L913344,GW;;6176;12
 Alkylgruppe;Substantiv;WD:L913340,WA:Q335268,ND:4346214-5;;1534;9
 alkäisch;Adjektiv;WD:L913213,GW;;112;12
 All;Substantiv;TM,WD:L303132,GW,WB:Q4169,ND:4079154-3;;820216;17
-all;Unveränderlich;WD:L248782;;1263272;12
 alla;Unveränderlich;TM,WD:L498359,ND:114897914X;;80111;12
 Allaaf;Substantiv;WD:L933129;;;5
 allabendlich;Adjektiv;TM,WD:L830204,GW;;48513;14
@@ -4347,7 +4341,6 @@ allda;Unveränderlich;TM,WD:L498296,GW;;24386;15
 alldem;Unveränderlich;TM,GW;;108992;13
 alldeutsch;Adjektiv;WD:L779983;;3361;9
 alldieweil;Unveränderlich;TM,WD:L409339,GW;;4773;14
-alle;Adjektiv;TM,GW,ND:4374559-3;;1741967;15
 alle;Pronomen;RG,WD:L248782,GW,ND:4374559-3;geschlossene Wortart;1741967;17
 alle;Unveränderlich;WD:L494509;;1741967;12
 alledem;Unveränderlich;TM,GW;;287568;13
@@ -5421,7 +5414,6 @@ Amelie;Substantiv;WD:L943095,WB:Q23900578,ND:4501824-8;;20177;11
 Amelioration;Substantiv;WD:L1423556,ND:4038544-9;;1409;8
 ameliorieren;Verb;WD:L452088,GW;;80;11
 Amen;Substantiv;WD:L862976,GW,ND:4212343-4;;142886;15
-amen;Unveränderlich;TM,WD:L487319,GW;;29730;15
 Amendement;Substantiv;WD:L761706,GW;;3737;12
 amendieren;Verb;WD:L487289,GW;;223;13
 Amendierung;Substantiv;RG;-ung: amendieren;353;6
@@ -9522,7 +9514,6 @@ Arztzeugnis;Substantiv;WD:L1423879;;816;6
 Arztzimmer;Substantiv;TM,GW;;6942;10
 Aräometer;Substantiv;GW,WA:Q184846,WB:Q184846;;2396;11
 As;Substantiv;GW,WB:Q376895,ND:1214308481;;190654;13
-As;Ton- und Buchstabenname;RG,ND:4235883-8;geschlossene Wortart;190654;12
 Asant;Substantiv;GW,WA:Q111185,WB:Q16530385;;606;10
 Asante;Substantiv;GW,WB:Q19261685;;2086;10
 Asas;Ton- und Buchstabenname;RG;geschlossene Wortart;1050;9
@@ -14155,7 +14146,6 @@ Badzimmer;Substantiv;WD:L1424410,GW;;1077;12
 Baedeker;Substantiv;GW;;20953;10
 Bafel;Substantiv;WD:L757578,GW;;1816;12
 baff;Adjektiv;WD:L839967,GW;;33108;14
-baff;Unveränderlich;TM,GW;;33108;12
 Bafög;Substantiv;TM,WD:L310800;;8162;9
 Bagage;Substantiv;TM,WD:L936110,GW;;20828;14
 Bagagewagen;Substantiv;WD:L1424412,GW;;2588;11
@@ -15032,7 +15022,6 @@ Baptistin;Substantiv;GW,ND:4454468-6;;924;9
 baptistisch;Adjektiv;WD:L840657;;765;7
 Bar;Substantiv;TM,WD:L683595,GW,WB:Q1497280,ND:4056679-1;;324986;17
 bar;Adjektiv;TM,WD:L343652,GW,ND:4800329-3;;348200;17
-bar;Unveränderlich;WD:L595149;;348200;11
 Baraber;Substantiv;WD:L915129,GW,WA:Q2658766;;297;12
 barabern;Verb;WD:L1445081,GW;;106;13
 Barabfindung;Substantiv;TM,WD:L839775;;3009;8
@@ -19233,7 +19222,6 @@ besäuseln;Verb;WD:L752815,GW;;158;13
 besäuselt;Adjektiv;WD:L814344,GW;;877;12
 besömmern;Verb;WD:L752502,GW;;117;13
 Beta;Substantiv;TM,GW,WA:Q14382,ND:4416518-3;;70295;13
-Beta;Ton- und Buchstabenname;RG;geschlossene Wortart;70295;10
 Betablocker;Substantiv;TM,WD:L792337,GW,WA:Q816759,WB:Q816759;;9529;14
 betagt;Adjektiv;TM,WD:L343802,GW;;14023;15
 Betagte;Substantiv;WD:L782113,ND:7511935-3;;4691;9
@@ -20180,7 +20168,6 @@ Bhutanerin;Substantiv;WD:L589401,GW;;;9
 bhutanisch;Adjektiv;GW;;68;8
 Bi;Substantiv;WB:Q942;;89272;6
 bi;Adjektiv;WD:L498378;;121017;11
-bi;Unveränderlich;GW,WB:Q35452,ND:4551903-1;;121017;14
 Bias;Substantiv;WD:L762746,GW,WB:Q11264527,ND:4133271-4;;34292;15
 Biathlet;Substantiv;TM,WD:L616558,GW,WA:Q16029547,WB:Q16029547,ND:1314016032;;429;15
 Biathletin;Substantiv;TM,WD:L616559,GW,WB:Q16029547,ND:1314016547;;339;14
@@ -25366,7 +25353,6 @@ Bugspriet;Substantiv;WD:L817833,GW,WA:Q523831,WB:Q523831;;6466;14
 Bugstrahlruder;Substantiv;WD:L1469597,WB:Q1510756;;810;7
 Bugwelle;Substantiv;TM,WD:L817458,GW,WA:Q1413252,WB:Q1413252,ND:4382333-6;;10092;17
 Buh;Substantiv;TM,WD:L934954,GW;;15501;14
-buh;Unveränderlich;WD:L496587;;2125;9
 Buhei;Substantiv;WD:L753125,GW,WB:Q92251;;466;12
 buhen;Verb;TM,WD:L753069,GW;;1722;15
 Buhfrau;Substantiv;WD:L798655,GW;;250;11
@@ -25441,7 +25427,6 @@ bullös;Adjektiv;WD:L910128,GW;;560;12
 Bulte;Substantiv;WD:L905926,WB:Q54050;;915;8
 Bultsack;Substantiv;WD:L910048,GW;;;9
 Bum;Substantiv;WB:Q35058;;13403;6
-bum;Unveränderlich;WD:L496549,GW;;13873;14
 Bumbass;Substantiv;WD:L1425483,GW,WB:Q109321598,ND:4308991-4;;58;12
 Bumboot;Substantiv;WD:L753075,GW,WA:Q1004764,WB:Q1004764;;115;13
 Bumbum;Substantiv;GW;;1876;9
@@ -25473,8 +25458,6 @@ bummlig;Adjektiv;WD:L817360,GW;;255;12
 Bummligkeit;Substantiv;WD:L817652;;32;5
 bummvoll;Adjektiv;GW;;519;9
 Bums;Substantiv;TM,GW;;17131;11
-bums;Adjektiv;GW;;7073;10
-bums;Unveränderlich;WD:L496550,GW;;7073;13
 Bumse;Substantiv;GW;;165;8
 bumsen;Verb;TM,WD:L753122,GW;;13351;16
 Bumserei;Substantiv;WD:L910064;;751;7
@@ -25913,7 +25896,6 @@ Busunterstand;Substantiv;WD:L1425591;;66;5
 Busverbindung;Substantiv;TM,WD:L770906;;7532;8
 Busverkehr;Substantiv;TM,WD:L774107,ND:4043541-6;;7445;10
 busy;Adjektiv;WD:L587712;;11118;10
-busy;Unveränderlich;GW;;11118;11
 Butadien;Substantiv;GW,WB:Q76387920,ND:4147052-7;;5918;11
 Butan;Substantiv;TM,WD:L614613,GW,WA:Q134192,WB:Q5130692,ND:4009224-0;;8004;16
 Butangas;Substantiv;TM,WD:L910046,GW,WB:Q134192;;1093;14
@@ -26822,7 +26804,6 @@ Caduceus;Substantiv;GW,ND:1191856569;;2912;10
 Caesarenwahn;Substantiv;TM,WB:Q1150040;;279;4
 Caesarianer;Substantiv;GW;;1321;8
 Caesium;Substantiv;WD:L500437,GW,WA:Q1108,WB:Q1108;;4436;14
-Cafe;Substantiv;TM,GW;;111479;12
 Café;Substantiv;TM,WD:L295857,GW,WA:Q30022,WB:Q3058833;;;12
 Cafébar;Substantiv;WD:L802719;;;5
 Cafehaus;Substantiv;TM,GW;;5679;10
@@ -27020,7 +27001,6 @@ Carvingski;Substantiv;TM,WD:L1469631,ND:4434894-0;;211;9
 Casanova;Substantiv;WD:L1557583,GW;;44101;13
 Casehistory;Substantiv;WD:L760398;;;4
 Cash;Substantiv;TM,WD:L760429,WB:Q693464,ND:7561481-9;;67974;12
-cash;Unveränderlich;WD:L591619,GW;;28848;14
 Cashcow;Substantiv;WD:L905332,GW,WA:Q618760,WB:Q618760;;573;13
 Cashew;Substantiv;WD:L1425754;;3432;8
 Cashewbaum;Substantiv;WD:L1469632,GW,ND:4240091-0;;101;12
@@ -27134,7 +27114,6 @@ Cervelat;Substantiv;GW,WA:Q673154,WB:Q673154,ND:1088347622;;1120;12
 Cervelatwurst;Substantiv;TM,GW,WB:Q196774;;1341;10
 Cervix;Substantiv;GW,ND:4156124-7;;6924;10
 Ces;Substantiv;WD:L854012,GW;;23926;13
-Ces;Ton- und Buchstabenname;RG,WD:L854012;geschlossene Wortart;23926;10
 Ceses;Ton- und Buchstabenname;RG;geschlossene Wortart;117;8
 Cetanzahl;Substantiv;GW,WA:Q726627,ND:4147513-6;;664;10
 Cevapcici;Substantiv;TM,WD:L777307,GW,WB:Q945096;;1849;14
@@ -27547,7 +27526,6 @@ Chevron;Substantiv;GW,WB:Q1348031;;5369;10
 Chewa;Substantiv;GW;;378;8
 Cheyenne;Substantiv;GW,WB:Q322951;;8136;10
 Chi;Substantiv;WD:L912208,GW,WA:Q14425,WB:Q5953170,ND:4147653-0;;84753;16
-Chi;Ton- und Buchstabenname;RG,WD:L912208;geschlossene Wortart;84753;10
 Chia;Substantiv;WD:L933925,WB:Q1071585,ND:7527015-8;;9075;10
 Chianti;Substantiv;TM,WD:L825135,GW,WB:Q1071629,ND:4555677-5;;12463;16
 Chiantiflasche;Substantiv;WD:L912196,GW;;530;10
@@ -27967,7 +27945,6 @@ chüschtig;Adjektiv;GW;;;7
 chüstig;Unveränderlich;GW;;;7
 Ciabatta;Substantiv;WD:L790101,GW,WA:Q246703;;3974;13
 Ciao;Substantiv;TM;;24479;6
-ciao;Unveränderlich;WD:L496932,GW,ND:1163053147;;7057;14
 Ciborium;Substantiv;GW,ND:4190775-9;;3080;10
 Cicerone;Substantiv;WD:L825336,GW,WA:Q689469;;21822;14
 Ciceronianer;Substantiv;WD:L912241;;1543;7
@@ -27998,7 +27975,6 @@ Circus;Substantiv;WD:L499478,GW,WB:Q477396,ND:4067878-7;;34612;15
 Circusdirektor;Substantiv;WD:L901989,GW,WB:Q21061372,ND:1270770462;;113;12
 Cirrus;Substantiv;TM,WB:Q1093125,ND:4261527-6;;3743;7
 Cis;Substantiv;GW;;15239;10
-Cis;Ton- und Buchstabenname;RG;geschlossene Wortart;15239;10
 cis;Adjektiv;WD:L587606;;26951;10
 cisalpin;Adjektiv;GW;;161;9
 Cisgender;Substantiv;WD:L310629,WB:Q1093205;;126;8
@@ -29484,7 +29460,6 @@ darübermachen;Verb;WD:L886674;;351;8
 darüberstehen;Verb;WD:L886497;;1030;9
 darüberziehen;Verb;BU;da+rüberziehen;974;4
 das;Pronomen;RG,WD:L59500,GW,ND:4691636-2;geschlossene Wortart;1815207;17
-das;Unveränderlich;WD:L59500;;1815207;12
 Dasein;Substantiv;TM,WD:L886617,GW,WA:Q404130,WB:Q404130,ND:4126396-0;;488637;18
 dasein;Unveränderlich;TM;;33027;7
 Daseinsanalyse;Substantiv;TM,WD:L793969,WA:Q737959,WB:Q737959,ND:4148859-3;;5854;11
@@ -29508,7 +29483,6 @@ dasig;Adjektiv;GW;;671;9
 dasitzen;Verb;TM,WD:L886596,GW;;46426;16
 dasjenige;Pronomen;RG,GW;geschlossene Wortart;296915;12
 dass;Unveränderlich;TM,GW,ND:4319884-3;;1239642;15
-daß;Unveränderlich;WD:L248793,DU;;911764;11
 dasselbe;Pronomen;RG,GW;geschlossene Wortart;828321;12
 Dasselbeule;Substantiv;WD:L766106;;96;5
 Dasselfliege;Substantiv;WD:L886657,ND:4262899-4;;783;7
@@ -30268,7 +30242,6 @@ Deichwesen;Substantiv;WD:L908997,ND:4011313-9;;829;8
 deifizieren;Verb;WD:L497296,GW;;198;12
 deiktisch;Adjektiv;WD:L344094,GW;;6905;13
 dein;Pronomen;RG,WD:L304139,GW;geschlossene Wortart;689743;15
-dein;Unveränderlich;WD:L411089;;689743;11
 deiner;Pronomen;RG,WD:L304139,GW;geschlossene Wortart;545639;15
 deinerseits;Unveränderlich;TM,WD:L497300,GW;;8824;13
 deinesgleichen;Unveränderlich;TM,GW;;17429;11
@@ -30841,7 +30814,6 @@ Deputatkohle;Substantiv;WD:L812003;;769;6
 deputieren;Verb;TM,WD:L812015,GW;;691;14
 Deputierte;Substantiv;WD:L812202,WB:Q1055894;;18363;10
 der;Pronomen;RG,WD:L411096,GW,ND:4691640-4;geschlossene Wortart;1846772;17
-der;Unveränderlich;WD:L411096;;1846772;12
 Derangement;Substantiv;WD:L1426294,WB:Q1207920;;1154;8
 derangieren;Verb;TM,WD:L452141,GW;;899;13
 derart;Unveränderlich;TM,WD:L488866,GW;;780293;16
@@ -30901,7 +30873,6 @@ Dermatose;Substantiv;WD:L752236,GW,WB:Q949302,ND:4023852-0;;3020;14
 Dermographismus;Substantiv;WD:L806575,WA:Q1200268,WB:Q1200268,ND:4239867-8;;2050;9
 Dermoplastik;Substantiv;WD:L1426306,WB:Q243237,ND:4159302-9;;426;8
 Derniere;Substantiv;TM,GW,WA:Q1200301,WB:Q1200301;;1390;12
-Dero;Substantiv;GW,WB:Q5803607;;20821;11
 dero;Unveränderlich;GW;;30458;11
 Derogation;Substantiv;TM,WA:Q1200314,WB:Q1200314,ND:4303775-6;;3984;8
 derogativ;Adjektiv;TM,WD:L909071,GW;;200;13
@@ -30922,7 +30893,6 @@ derzeit;Unveränderlich;TM,WD:L450637,GW;;580907;16
 derzeitig;Adjektiv;TM,WD:L344126,GW;;40618;15
 derzufolge;Unveränderlich;TM,GW;;99172;12
 Des;Substantiv;GW,WB:Q85887133;;758423;12
-Des;Ton- und Buchstabenname;RG,GW,WB:Q85887133,ND:4667460-3;geschlossene Wortart;758423;14
 des;Pronomen;RG,WD:L59500,GW,WB:Q85887133,ND:4667460-3;geschlossene Wortart;1827850;18
 desaktivieren;Verb;WD:L497022;;2142;9
 desarmieren;Verb;WD:L497023,GW;;179;12
@@ -32138,7 +32108,6 @@ Dipteren;Substantiv;TM,GW,DU;;4177;10
 Dipteros;Substantiv;GW,WA:Q905973,WB:Q905973,ND:7532730-2;;723;11
 Diptychon;Substantiv;TM,WD:L1426456,GW,WA:Q475476,WB:Q475476,ND:4210817-2;;10579;17
 Dipylonvase;Substantiv;WD:L925120,ND:4150111-1;;87;6
-Dir;Substantiv;WB:Q1227367;;520753;7
 dir;Pronomen;RG,WD:L304139,GW;geschlossene Wortart;843427;15
 Directoire;Substantiv;WD:L1426458,ND:4150120-2;;5061;9
 direkt;Adjektiv;TM,WD:L344204,GW;;1359424;17
@@ -32216,7 +32185,6 @@ Dirnenhaus;Substantiv;WD:L925166;;492;7
 Dirnenmilieu;Substantiv;WD:L930897;;440;6
 Dirnlein;Substantiv;WD:L883129;;1561;8
 Dis;Substantiv;WD:L1426474,GW,WA:Q1228667,WB:Q1228667;;85730;15
-Dis;Ton- und Buchstabenname;RG,WD:L1426474;geschlossene Wortart;85730;10
 Disaccharid;Substantiv;WD:L765450,GW,WA:Q173600,WB:Q173600,ND:4150144-5;;3549;14
 Disagio;Substantiv;TM,WD:L765442,GW,WA:Q1228335,ND:4198652-0;;9040;15
 disambiguieren;Verb;WD:L495792,GW;;1235;13
@@ -32555,7 +32523,6 @@ Djihadist;Substantiv;WD:L1426524;;40;6
 Djihadistin;Substantiv;RG;weiblich: Djihadist;;4
 djihadistisch;Adjektiv;WD:L1445323;;;5
 Do;Substantiv;WB:Q129;;195830;7
-do;Ton- und Buchstabenname;RG,GW,WB:Q718570,ND:4126553-1;geschlossene Wortart;351415;14
 do;Unveränderlich;WD:L411021;;351415;11
 Dobel;Substantiv;WD:L906029,GW,WB:Q2042028,ND:1099962811;;2428;14
 Dobermann;Substantiv;TM,WD:L1457598,GW,WA:Q38358,WB:Q38358,ND:4135432-1;;8289;16
@@ -33345,7 +33312,6 @@ Douglasie;Substantiv;TM,WD:L617003,GW,WA:Q158771,WB:Q156687,ND:4012845-3;;4679;1
 Douglasraum;Substantiv;WD:L909816,WB:Q1251960;;440;7
 Douglastanne;Substantiv;WD:L816009,WB:Q156687,ND:4012845-3;;581;8
 down;Adjektiv;WD:L584958;;152598;11
-down;Unveränderlich;WD:L1445327,GW;;152598;15
 Downbeat;Substantiv;TM,WA:Q251192,WB:Q251192;;912;6
 Downcycling;Substantiv;WD:L935452,WB:Q132580;;725;7
 Downer;Substantiv;WD:L1426592,GW,WB:Q1976211;;1996;13
@@ -33723,9 +33689,6 @@ Drehzahlbereich;Substantiv;TM,WD:L786779;;6100;7
 Drehzahlmesser;Substantiv;TM,WD:L780863,GW,WA:Q206976,WB:Q206976;;3642;14
 Drehzeit;Substantiv;TM;;3812;5
 Drei;Substantiv;WD:L227433,GW,WA:Q201,WB:Q3539925,ND:4150627-3;;989387;17
-Drei;Zahl;RG,GW;geschlossene Wortart;989387;12
-drei;Adjektiv;GW;;1634646;13
-drei;Unveränderlich;WD:L347805;;1634646;12
 drei;Zahl;RG,WD:L347805,GW;geschlossene Wortart;1634646;16
 Dreiachser;Substantiv;WD:L782016;;912;7
 dreiachsig;Adjektiv;WD:L855710;;1626;9
@@ -34456,7 +34419,6 @@ drusig;Adjektiv;WD:L918714,GW;;358;12
 Drusin;Substantiv;GW,ND:4462773-7;;157;9
 drusisch;Adjektiv;GW;;213;9
 dry;Adjektiv;WD:L1445343;;24872;10
-dry;Unveränderlich;GW;;24872;11
 Dryade;Substantiv;WD:L855617,GW,WA:Q202474,WB:Q202474;;3684;14
 Drähtchen;Substantiv;GW;;1740;9
 Drämli;Substantiv;WD:L932589;;;5
@@ -34528,9 +34490,7 @@ Dschungelkrieg;Substantiv;WD:L886721,WA:Q1190467,WB:Q1190467,ND:4250697-9;;1978;
 Dschungelkönig;Substantiv;WD:L937540;;346;6
 Dschungelpfad;Substantiv;TM,WD:L886723,GW;;1191;12
 Dschunke;Substantiv;TM,WD:L886724,GW,WA:Q205011,ND:4197757-9;;3982;15
-Du;Substantiv;WD:L1426691,GW,WB:Q22583168;;988004;15
 du;Pronomen;RG,WD:L304139,GW,WB:Q67199503;geschlossene Wortart;1171046;17
-du;Unveränderlich;WD:L304139;;1171046;12
 Dual;Substantiv;WD:L2291,GW,ND:4206916-6;;43849;14
 dual;Adjektiv;TM,WD:L344279,GW;;33424;15
 Duala;Substantiv;GW;;3230;9
@@ -35687,7 +35647,6 @@ Eagle;Substantiv;WD:L1469724,GW,WB:Q29251,ND:4141431-7;;22007;15
 Earl;Substantiv;TM,GW,WA:Q1128240,ND:4021778-4;;63125;13
 Easteregg;Substantiv;GW;;61;7
 easy;Adjektiv;WD:L587704;;50395;10
-easy;Unveränderlich;GW;;50395;11
 Ebbe;Substantiv;TM,WD:L6786,GW,WA:Q30219,WB:Q30219;;88852;16
 Ebbelwoi;Substantiv;GW,WB:Q618389;;421;9
 ebben;Verb;TM,WD:L1445391,GW;;3246;15
@@ -35695,7 +35654,6 @@ ebbes;Unveränderlich;WD:L594387;;2501;9
 Ebbestrom;Substantiv;WD:L829813,GW;;519;11
 Ebbstrom;Substantiv;GW;;1362;9
 eben;Adjektiv;WD:L344329,GW;;1332079;16
-eben;Unveränderlich;TM,WD:L411004,GW,ND:4131480-3;;1332079;18
 Ebenbild;Substantiv;TM,WD:L829814,GW;;112559;15
 ebenbildlich;Adjektiv;WD:L801635;;1263;8
 ebenbürtig;Adjektiv;TM,WD:L344330,GW;;142277;16
@@ -36030,7 +35988,6 @@ Effusion;Substantiv;GW,WB:Q2398806,ND:7533376-4;;1529;11
 effusiv;Adjektiv;WD:L728677,GW;;574;12
 Effusivgestein;Substantiv;WD:L728680,WB:Q108689,ND:4152764-1;;155;8
 egal;Adjektiv;WD:L344344,GW;;602216;15
-egal;Unveränderlich;TM,WD:L584832,GW;;602216;16
 egalisieren;Verb;TM,WD:L451406,GW;;7398;14
 Egalisierung;Substantiv;TM,WD:L786696,GW;;17480;13
 Egalitarismus;Substantiv;TM,WD:L761447,GW,WA:Q188958,ND:4151082-3;;13189;15
@@ -36849,7 +36806,6 @@ Eimerspritze;Substantiv;WD:L931935;;39;5
 eimerweise;Adjektiv;TM,GW;;9348;11
 eimerweise;Unveränderlich;TM,WD:L407825,GW;;9348;14
 ein;Pronomen;RG,WD:L409194,GW,ND:4496651-9;geschlossene Wortart;1807333;17
-ein;Unveränderlich;WD:L409202;;1807333;12
 Einachser;Substantiv;WD:L1427038,GW;;758;11
 einachsig;Adjektiv;TM,WD:L1445404,GW;;3696;14
 einadrig;Adjektiv;WD:L756504;;209;8
@@ -37898,9 +37854,6 @@ einrühren;Verb;TM,WD:L833982,GW;;11103;16
 einrüsten;Verb;TM,WD:L833558,GW;;337;14
 Einrüstung;Substantiv;RG;-ung: einrüsten;1560;8
 Eins;Substantiv;TM,WD:L347768,GW,WA:Q199,ND:7724620-2;;401712;17
-Eins;Zahl;RG,GW;geschlossene Wortart;401712;12
-eins;Pronomen;RG,WD:L7880,GW;geschlossene Wortart;876614;15
-eins;Unveränderlich;WD:L7880;;876614;11
 eins;Zahl;RG,WD:L7880,GW;geschlossene Wortart;876614;15
 Einsaat;Substantiv;WD:L834940,GW,ND:4488234-8;;4854;13
 einsacken;Verb;TM,WD:L834207,GW;;6005;15
@@ -39418,8 +39371,6 @@ Elevator;Substantiv;WD:L882592,GW,WB:Q813603,ND:7529875-2;;5422;14
 Eleve;Substantiv;TM,WD:L882629,GW,WA:Q1328361,WB:Q31837168;;7517;15
 Elevin;Substantiv;TM,WD:L882464,GW,WB:Q1328361;;2908;14
 Elf;Substantiv;TM,WD:L305143,GW,WA:Q37136,WB:Q203904,ND:4278074-3;;135250;18
-Elf;Zahl;RG,GW;geschlossene Wortart;135250;12
-elf;Unveränderlich;WD:L468412;;585175;11
 elf;Zahl;RG,WD:L468412,GW;geschlossene Wortart;585175;15
 Elfchen;Substantiv;GW,WA:Q1328435,WB:Q1328435;;2803;11
 Elfe;Substantiv;TM,WD:L608892,GW,WA:Q174396,WB:Q174396,ND:4278074-3;;27374;17
@@ -41272,7 +41223,6 @@ Equipierung;Substantiv;WD:L822330;;1939;7
 Equipment;Substantiv;TM,WD:L754075,GW;;59157;14
 Er;Substantiv;GW;;1614843;12
 er;Pronomen;RG,WD:L41654,GW,WB:Q51929447,ND:4137413-7;geschlossene Wortart;1734297;18
-er;Unveränderlich;WD:L41654;;1734297;12
 erachten;Verb;TM,WD:L900404,GW;;161118;17
 Eradikation;Substantiv;GW,WA:Q1347969,WB:Q1347969;;3146;10
 erahnbar;Adjektiv;TM;;8509;6
@@ -43196,9 +43146,7 @@ Erörterung;Substantiv;TM,WD:L900244,GW,WA:Q1366376,WB:Q1366376;;351244;17
 erübrigen;Verb;TM,WD:L899946,GW;;96597;16
 Erübrigung;Substantiv;RG,DU;-ung: erübrigen;685;7
 Es;Substantiv;WD:L1553938,GW;;1749056;15
-Es;Ton- und Buchstabenname;RG,WD:L1553938,GW,WB:Q6091500,ND:4124860-0;geschlossene Wortart;1749056;18
 es;Pronomen;RG,WD:L248776,GW,WB:Q6091500,ND:4124860-0;geschlossene Wortart;1790037;18
-es;Unveränderlich;WD:L248776;;1790037;12
 Escapetaste;Substantiv;GW;;66;6
 Esch;Substantiv;WD:L905287,GW;;36547;13
 Eschatologie;Substantiv;TM,WD:L865701,GW,WA:Q170337,WB:Q170337,ND:4015508-0;;46614;16
@@ -43426,7 +43374,6 @@ Eszett;Substantiv;WD:L495821,GW,ND:7565725-9;;654;12
 Eszett;Ton- und Buchstabenname;RG,WD:L495821;geschlossene Wortart;654;8
 et;Unveränderlich;WD:L492942,GW,ND:4124864-8;;847582;16
 Eta;Substantiv;WD:L923133,GW,WA:Q14396;;11252;14
-Eta;Ton- und Buchstabenname;RG,WD:L923133;geschlossene Wortart;11252;10
 etablieren;Verb;TM,WD:L451189,GW;;328998;17
 etabliert;Adjektiv;TM,WD:L1445501,GW;;411018;16
 Etablierung;Substantiv;TM,WD:L872718,GW;;266963;14
@@ -43583,9 +43530,7 @@ Eudiometer;Substantiv;GW,WA:Q902448,ND:4521406-2,DU;;737;10
 Eudämonie;Substantiv;TM,GW;;4013;10
 eudämonisch;Adjektiv;RG;-isch: Eudämonie;184;7
 eudämonistisch;Adjektiv;WD:L795727;;2310;8
-euer;Adjektiv;GW;;314177;12
 euer;Pronomen;RG,WD:L411093,GW;geschlossene Wortart;314177;15
-euer;Unveränderlich;WD:L411093;;314177;11
 euerm;Pronomen;RG,GW;geschlossene Wortart;14339;11
 euern;Pronomen;RG,GW;geschlossene Wortart;28915;11
 euers;Pronomen;RG;geschlossene Wortart;2516;9
@@ -44420,8 +44365,6 @@ Eyeliner;Substantiv;TM,WD:L763838,GW,WB:Q1342346;;7867;14
 Eyrir;Substantiv;GW;;36;7
 Ezzes;Substantiv;GW;;550;8
 Fa;Substantiv;WB:Q222849;;70042;6
-fa;Ton- und Buchstabenname;RG,GW;geschlossene Wortart;62615;11
-fa;Unveränderlich;WD:L411022;;62615;10
 Fabel;Substantiv;TM,WD:L504070,GW,WA:Q693,WB:Q693,ND:4016112-2;;155287;18
 Fabelbuch;Substantiv;WD:L818828,GW,ND:4153446-3;;2447;13
 Fabeldichter;Substantiv;WD:L753319,WB:Q3064032;;6860;8
@@ -45892,7 +45835,6 @@ Fasnächtlerin;Substantiv;WD:L936395;;;4
 fasnächtlich;Adjektiv;TM,WD:L1445546;;106;8
 fasrig;Adjektiv;TM,GW;;1104;11
 Fass;Substantiv;TM,GW,WA:Q10289,WB:Q134700206,ND:4217828-9;;126218;15
-Faß;Substantiv;WD:L48437,WB:Q10289;;82938;10
 Fassade;Substantiv;TM,WD:L447514,GW,WA:Q183061,WB:Q428170,ND:4016507-3;;310001;18
 Fassadenbau;Substantiv;TM,ND:4153765-8;;2112;5
 Fassadendämmung;Substantiv;WD:L1427910,WB:Q918306;;716;6
@@ -46262,7 +46204,6 @@ Fehdehandschuh;Substantiv;TM,WD:L858088,GW,WA:Q20180847;;16593;14
 Fehdewesen;Substantiv;BU;fehde+wesen;3403;4
 Fehe;Substantiv;WD:L819015;;324;7
 Fehl;Substantiv;WD:L857787,GW;;81387;13
-fehl;Adjektiv;WD:L1445551;;294003;11
 fehl;Unveränderlich;TM,WD:L613922,GW;;294003;16
 Fehlalarm;Substantiv;TM,WD:L796657,GW,WB:Q1364844,ND:4153829-8;;9496;15
 Fehlallokation;Substantiv;WD:L777995;;7800;7
@@ -47166,7 +47107,6 @@ Fermentierung;Substantiv;WD:L857576,WB:Q41760,ND:4129537-7;;3791;9
 Fermion;Substantiv;TM,GW,WA:Q44363,ND:4121256-3;;1283;12
 Fermium;Substantiv;WD:L500509,GW,WA:Q1896,WB:Q1896,ND:4490995-0;;486;14
 fern;Adjektiv;TM,WD:L344829,GW,WB:Q125417821;;673214;17
-fern;Unveränderlich;TM,WD:L409507,GW,WB:Q125417821;;673214;17
 fernab;Unveränderlich;TM,WD:L410431,GW;;110344;16
 Fernabsatz;Substantiv;WD:L787868,WB:Q126972057;;4833;9
 Fernamt;Substantiv;TM,WD:L858146,GW;;2110;13
@@ -48976,7 +48916,6 @@ Firstlinie;Substantiv;BU;first+linie;2050;4
 Firstpfette;Substantiv;WD:L926343;;1288;7
 Firstziegel;Substantiv;WD:L888385;;869;6
 Fis;Substantiv;WD:L1428246,GW,WB:Q2652945;;15651;14
-Fis;Ton- und Buchstabenname;RG,WD:L1428246;geschlossene Wortart;15651;10
 Fisch;Substantiv;TM,WD:L34152,GW,WA:Q152,WB:Q600396,ND:4017269-7;;424398;18
 Fischadler;Substantiv;TM,WD:L888511,GW,WA:Q25332,WB:Q25332,ND:4275389-2;;5743;16
 Fischangel;Substantiv;WD:L888486;;417;7
@@ -49183,7 +49122,6 @@ Fistfucking;Substantiv;WD:L1428267,WB:Q235757;;87;6
 Fisting;Substantiv;WD:L1428268,WA:Q235757,WB:Q235757;;978;9
 fistulieren;Verb;WD:L766560;;89;7
 fit;Adjektiv;WD:L344894;;248648;11
-fit;Unveränderlich;GW,WB:Q12166713;;248648;13
 Fitis;Substantiv;WD:L1428269,GW,ND:4154488-2;;1164;13
 Fitmacher;Substantiv;TM;;1274;5
 Fitness;Substantiv;TM,WD:L766522,GW,WA:Q309252,WB:Q309252,ND:4071235-7;;98568;17
@@ -49216,7 +49154,6 @@ Fiumara;Substantiv;WD:L766480,GW,WB:Q911608;;433;12
 Fiumare;Substantiv;WD:L799797,GW;;100;11
 Fix;Substantiv;WD:L926457,WB:Q208218;;39629;10
 fix;Adjektiv;TM,WD:L344895,GW;;142668;16
-fix;Unveränderlich;WD:L498677;;142668;11
 Fixage;Substantiv;WD:L926382,ND:4154492-4;;237;8
 fixangestellt;Adjektiv;WD:L344896;;;5
 Fixangestellte;Substantiv;WD:L766546;;112;6
@@ -51849,7 +51786,6 @@ Fregatte;Substantiv;TM,WD:L903797,GW,WA:Q161705,WB:Q12012855,ND:4193514-7;;22372
 Fregattenvogel;Substantiv;TM,GW;;109;8
 Fregattvogel;Substantiv;WD:L930553,WB:Q15631713;;878;7
 frei;Adjektiv;TM,WD:L344981,GW,ND:4155267-2;;1376330;18
-frei;Unveränderlich;WD:L1141741;;1376330;12
 Freiabonnement;Substantiv;TM,GW;;163;8
 Freiaktie;Substantiv;WD:L1428620;;61;6
 Freianlage;Substantiv;WD:L933036,WA:Q1453794,ND:4155268-4;;1025;10
@@ -52992,7 +52928,6 @@ Früchtekorb;Substantiv;TM,GW,WB:Q65546963;;2670;10
 Früchtequark;Substantiv;GW;;457;7
 Früchtetee;Substantiv;TM,WD:L932172,GW,WA:Q744457,WB:Q744457;;7098;15
 früh;Adjektiv;TM,WD:L345053,GW;;1061930;17
-früh;Unveränderlich;WD:L492259;;1061930;12
 Frühabort;Substantiv;TM,WA:Q1471893,WB:Q1471893;;1046;7
 Frühapfel;Substantiv;WD:L930547;;222;7
 Frühaufklärung;Substantiv;WD:L770755,WA:Q1471898;;26623;9
@@ -53538,7 +53473,6 @@ Fusionspartner;Substantiv;TM,WD:L774165;;2114;8
 Fusionsreaktor;Substantiv;TM,WD:L909394,GW,WB:Q11536219,ND:4155733-5;;3655;14
 Fusionsvertrag;Substantiv;TM,WD:L782204,GW,ND:4121305-1;;3072;13
 Fusionswelle;Substantiv;TM,WD:L793122;;3029;8
-Fuss;Substantiv;WD:L409474,WB:Q54804276,DU;;56726;10
 Fuß;Substantiv;TM,GW,WA:Q15807,WB:Q54804276,ND:4018967-3;;847970;15
 Fußabdruck;Substantiv;TM,WD:L494469,GW,WB:Q2562511,ND:4390999-1;;18427;15
 Fußablage;Substantiv;GW;;431;8
@@ -54209,8 +54143,6 @@ fündig;Adjektiv;TM,WD:L492376,GW;;132858;16
 Fündigkeit;Substantiv;WD:L813495;;1156;8
 Fündlein;Substantiv;RG;-lein: Fund;1148;8
 Fünf;Substantiv;WD:L347770,GW,WA:Q203,WB:Q2972841;;572403;16
-Fünf;Zahl;RG,GW;geschlossene Wortart;572403;12
-fünf;Unveränderlich;WD:L347806;;1337015;12
 fünf;Zahl;RG,WD:L347806,GW;geschlossene Wortart;1337015;16
 Fünfachtel;Substantiv;TM;;240;4
 Fünfakter;Substantiv;WD:L752428,WB:Q421744;;1143;9
@@ -54538,7 +54470,6 @@ Gafferei;Substantiv;GW;;517;8
 Gafferin;Substantiv;GW;;201;8
 Gag;Substantiv;TM,WD:L585031,GW,ND:4204199-5;;37147;15
 gaga;Adjektiv;WD:L496660;;6302;9
-gaga;Unveränderlich;WD:L496649,GW;;6302;13
 Gagaku;Substantiv;GW,WA:Q718540,WB:Q718540,ND:4155806-6;;943;11
 Gagat;Substantiv;WD:L493045,GW,WA:Q543694,WB:Q543694,ND:4571609-2;;2807;15
 Gagausisch;Substantiv;GW;;394;8
@@ -58517,7 +58448,6 @@ germinativ;Adjektiv;WD:L928637;;90;7
 Germknödel;Substantiv;TM,WD:L615635,GW,WA:Q701327,WB:Q701327;;1295;15
 Germkrapfen;Substantiv;WD:L1429431;;31;5
 Germteig;Substantiv;TM,WD:L928599,GW,WB:Q1593684,ND:4402654-7;;915;14
-gern;Adjektiv;GW;;959138;12
 gern;Unveränderlich;TM,WD:L484279,GW;;959138;16
 gerne;Unveränderlich;TM,WD:L489451,GW;;963063;16
 Gernegroß;Substantiv;WD:L897177,GW;;4913;12
@@ -58659,7 +58589,6 @@ Gerüster;Substantiv;WD:L928447,GW;;240;11
 Gerüttel;Substantiv;WD:L896345,GW;;2921;12
 gerüttelt;Adjektiv;WD:L895720;;68240;10
 Ges;Substantiv;WD:L896381,GW;;52664;13
-Ges;Ton- und Buchstabenname;RG,WD:L896381,WB:Q1498866;geschlossene Wortart;52664;11
 Gesabbel;Substantiv;GW;;1513;9
 Gesabber;Substantiv;GW;;1657;9
 Gesagte;Substantiv;GW;;228910;11
@@ -60460,7 +60389,6 @@ Giroverkehr;Substantiv;WD:L904844,ND:4021088-1;;2360;8
 Girozentrale;Substantiv;TM,WD:L776131,GW,WA:Q1527105,WB:Q1527105,ND:4274065-4;;10119;16
 girren;Verb;WD:L904739,GW;;3407;14
 Gis;Substantiv;WD:L904851,GW;;6390;12
-Gis;Ton- und Buchstabenname;RG,WD:L904851;geschlossene Wortart;6390;9
 gischen;Verb;GW;;34225;12
 Gischt;Substantiv;TM,WD:L904833,GW,WA:Q249020,WB:Q249020;;57255;16
 gischten;Verb;GW;;414;10
@@ -64643,7 +64571,6 @@ gütigst;Adjektiv;TM,GW;;28705;12
 Gütlein;Substantiv;RG;-lein: Gut;2074;8
 gütlich;Adjektiv;TM,WD:L820640,GW;;61979;15
 Gütlichkeit;Substantiv;WD:L820624;;258;6
-Ha;Substantiv;WB:Q294219;;230164;7
 ha;Unveränderlich;WD:L488524,GW;;316395;15
 Haager;Substantiv;TM,GW;;50004;11
 Haar;Substantiv;TM,WD:L7645,GW,WA:Q28472,WB:Q28472,ND:4128008-8;;611519;18
@@ -65164,7 +65091,6 @@ halachisch;Adjektiv;WD:L795257;;1313;9
 halal;Adjektiv;WD:L587699,GW;;2389;13
 Halali;Substantiv;TM,WD:L824565,GW;;8585;13
 halb;Adjektiv;TM,WD:L1445804,GW,ND:7526025-6;;837029;17
-halb;Unveränderlich;TM,WD:L493271,GW,ND:7526025-6;;837029;17
 Halbaffe;Substantiv;TM,WD:L823777,GW,ND:4158777-7;;1192;14
 halbamtlich;Adjektiv;TM,WD:L754564,GW;;1698;13
 Halbautomat;Substantiv;WD:L824076,WB:Q637982,ND:4158778-9;;1169;9
@@ -66539,7 +66465,6 @@ haspeln;Verb;WD:L679943,GW;;1948;14
 Haspen;Substantiv;WD:L907229,GW;;1181;12
 hasplig;Adjektiv;WD:L823521;;;6
 Hass;Substantiv;TM,GW,WA:Q160232,ND:4023606-7;;297761;14
-Haß;Substantiv;WD:L498698,DU;;284088;10
 Hassausbruch;Substantiv;TM,WD:L911837;;499;7
 Hassbotschaft;Substantiv;WD:L906202;;127;6
 Hassbrief;Substantiv;WD:L938893;;166;7
@@ -67741,7 +67666,6 @@ hehr;Adjektiv;WD:L827529,GW;;14470;14
 Hehrheit;Substantiv;GW;;732;8
 hei;Unveränderlich;WD:L496610,GW;;84697;14
 Heia;Substantiv;WD:L828595,GW;;7967;12
-heia;Unveränderlich;WD:L496514;;2179;9
 Heiabett;Substantiv;WD:L828926,GW;;158;11
 heiapopeia;Unveränderlich;WD:L584948;;;6
 heida;Unveränderlich;WD:L584943;;745;8
@@ -71556,7 +71480,6 @@ Hirtenwort;Substantiv;TM,WD:L788284,GW,WB:Q557648,ND:4136527-6;;4495;15
 Hirtin;Substantiv;TM,WD:L858434,GW,WB:Q12059906,ND:4456670-0;;10307;16
 Hirudin;Substantiv;WD:L919298,WA:Q386715,WB:Q386715,ND:4268966-1;;2573;11
 His;Substantiv;GW;;111514;11
-His;Ton- und Buchstabenname;RG;geschlossene Wortart;111514;11
 Hisis;Ton- und Buchstabenname;RG;geschlossene Wortart;40;7
 Hispanier;Substantiv;BU;his+panier;2078;4
 hispanisch;Adjektiv;TM,WD:L795827;;1733;10
@@ -71718,7 +71641,6 @@ Hobo;Substantiv;WD:L1430775,GW,WA:Q843281,WB:Q1621610,ND:4312831-2;;2189;15
 Hoboe;Substantiv;WD:L804556;;1704;8
 Hoch;Substantiv;TM,WD:L893488,GW,ND:4160100-2;;424620;16
 hoch;Adjektiv;TM,WD:L227434,GW;;1364029;17
-hoch;Unveränderlich;TM,WD:L613854,GW;;1364029;17
 hochabstrakt;Adjektiv;TM;;725;4
 Hochachse;Substantiv;GW;;2590;9
 hochachtbar;Adjektiv;WD:L894302;;368;7
@@ -72550,7 +72472,6 @@ hohnvoll;Adjektiv;WD:L893307;;2845;9
 hoho;Unveränderlich;WD:L488527,GW;;4500;13
 Hohrücken;Substantiv;GW;;52;7
 Hoi;Substantiv;WB:Q1995139;;7137;5
-hoi;Unveränderlich;WD:L496612,GW,WB:Q13136160;;4491;14
 hoia;Unveränderlich;WD:L1460826;;130;8
 Hoketus;Substantiv;WD:L767791,ND:1076112773;;241;8
 Hokkaido;Substantiv;TM,GW,WB:Q23853,ND:7651671-4;;10398;13
@@ -73498,7 +73419,6 @@ Hugo;Substantiv;TM,WD:L1430992,GW,WB:Q1634763,ND:4335784-2;;341442;17
 Huhn;Substantiv;TM,WD:L34707,GW,WB:Q2201314,ND:4026126-8;;164266;17
 huhu;Unveränderlich;WD:L488528,GW;;2596;13
 Hui;Substantiv;WD:L905190,WB:Q5934865;;32989;10
-hui;Unveränderlich;WD:L496665,GW;;20041;14
 Huka;Substantiv;GW,WB:Q105397;;665;9
 Hukboot;Substantiv;GW;;;6
 Huke;Substantiv;GW;;869;8
@@ -75047,7 +74967,6 @@ Ibizenker;Substantiv;GW;;110;8
 ibizenkisch;Adjektiv;RG;zu Ibizenkisch;37;6
 Ich;Substantiv;TM,WD:L832288,GW,ND:4026453-1;;1369894;17
 ich;Pronomen;RG,WD:L7877,GW,WB:Q51929218;geschlossene Wortart;1531118;17
-ich;Unveränderlich;WD:L7877;;1531118;12
 ichbesessen;Adjektiv;WD:L832287;;201;7
 Ichbewusstsein;Substantiv;TM,WD:L832284,GW,WA:Q1656361;;2696;13
 ichbezogen;Adjektiv;TM,WD:L832282,GW;;6805;14
@@ -75077,7 +74996,6 @@ Ichthyose;Substantiv;WD:L1431225,GW,WA:Q523893,WB:Q523893,ND:4161192-5;;780;14
 Ichthyosis;Substantiv;WD:L807050,GW,ND:4161192-5;;2431;13
 Icing;Substantiv;GW,WA:Q287831;;428;9
 Ick;Substantiv;WB:Q18258522;;25289;6
-ick;Unveränderlich;WD:L1216989,GW;;46347;14
 icke;Unveränderlich;WD:L1216990,GW;;7640;13
 Icon;Substantiv;TM,WD:L785298,GW,WB:Q138754,ND:4326215-6;;22509;16
 Id;Substantiv;GW,WB:Q14905636;;31911;11
@@ -75254,7 +75172,6 @@ ihn;Pronomen;RG,WD:L41654,GW;geschlossene Wortart;1537325;16
 ihnen;Pronomen;RG,WD:L304142,GW;geschlossene Wortart;1553433;16
 Ihr;Substantiv;GW;;1367966;12
 ihr;Pronomen;RG,WD:L411091,GW,WB:Q51929403;geschlossene Wortart;1648028;17
-ihr;Unveränderlich;WD:L304141;;1648028;12
 ihrer;Pronomen;RG,WD:L41653,GW;geschlossene Wortart;1689492;16
 ihrerseits;Unveränderlich;TM,WD:L588461,GW;;659165;16
 ihrerzeit;Unveränderlich;WD:L1446019;;2586;9
@@ -77360,7 +77277,6 @@ Ionisierung;Substantiv;WD:L821598,GW,WB:Q190382,ND:4135379-1;;7827;13
 Ionosphäre;Substantiv;TM,WD:L821596,GW,WA:Q162219,WB:Q36956983;;6386;15
 Iontophorese;Substantiv;WD:L753746,WA:Q1528394,WB:Q1528394,ND:4193075-7;;2432;10
 Iota;Substantiv;WD:L821592,GW,WA:Q14399,WB:Q3154139;;4984;14
-Iota;Ton- und Buchstabenname;RG,WD:L821592,GW;geschlossene Wortart;4984;13
 Ippon;Substantiv;TM,GW,WA:Q751522;;345;10
 Ipsation;Substantiv;GW;;232;8
 ipsilateral;Adjektiv;GW;;4052;9
@@ -77740,7 +77656,6 @@ Iwrit;Substantiv;GW;;988;8
 Iwrith;Substantiv;GW;;992;8
 ixen;Verb;WD:L310472,GW;;484;13
 Ja;Substantiv;WD:L918495,GW,WA:Q6452715;;1017132;16
-ja;Unveränderlich;WD:L31779,GW,WB:Q6452715,ND:4162639-4;;1409387;18
 Jab;Substantiv;GW;;2060;9
 Jabo;Substantiv;GW,ND:4307842-4;;1749;10
 Jabot;Substantiv;WD:L854743,GW,WA:Q1552387,WB:Q1552387;;4401;14
@@ -78280,7 +78195,6 @@ jeglich;Adjektiv;TM,GW;;4827;11
 jeglicher;Pronomen;RG,GW;geschlossene Wortart;543030;12
 jeher;Unveränderlich;TM,WD:L492568,GW;;436938;16
 Jein;Substantiv;WD:L775686,GW,WA:Q1686587;;9612;13
-jein;Unveränderlich;TM,WD:L407048,GW;;3253;14
 jemals;Unveränderlich;TM,WD:L491301,GW;;714587;16
 jemand;Pronomen;RG,GW;geschlossene Wortart;1010927;13
 jemandem;Pronomen;RG,GW;geschlossene Wortart;450075;12
@@ -78541,9 +78455,7 @@ Josefstag;Substantiv;GW,WA:Q1038328;;735;9
 Josephsehe;Substantiv;WD:L921499,GW,ND:4393047-5;;892;12
 Jostabeere;Substantiv;WD:L473528,ND:4843736-0;;191;8
 Jot;Substantiv;WD:L937882,GW,WB:Q210053;;1903;13
-Jot;Ton- und Buchstabenname;RG,WD:L937882;geschlossene Wortart;1903;9
 Jota;Substantiv;TM,WD:L821591,GW,WB:Q1136304,ND:7593374-3;;23617;16
-Jota;Ton- und Buchstabenname;RG,WD:L821591;geschlossene Wortart;23617;10
 jotwede;Unveränderlich;WD:L913388;;;6
 Joule;Substantiv;TM,WD:L469017,GW,WA:Q25269,ND:1205815244;;17387;16
 Jour;Substantiv;WD:L867235,GW;;24989;13
@@ -79243,7 +79155,6 @@ Jägertracht;Substantiv;WD:L854697;;1466;7
 Jägervolk;Substantiv;WD:L854779;;1290;8
 Jägerzaun;Substantiv;TM,WD:L760039,GW,WA:Q681792;;3864;14
 jäh;Adjektiv;TM,WD:L854863,GW;;183672;16
-jäh;Unveränderlich;GW;;183672;12
 Jähe;Substantiv;WD:L918513,GW;;4941;12
 Jähheit;Substantiv;GW;;443;8
 jählings;Unveränderlich;TM,WD:L491272,GW;;23706;15
@@ -79699,7 +79610,6 @@ Kakerlak;Substantiv;TM,WD:L810037,GW,WB:Q1661828,ND:4165862-0;;4075;15
 Kakerlake;Substantiv;WD:L587818,WB:Q1661828;;9716;9
 Kaki;Substantiv;TM,WD:L587819,GW,WB:Q650770;;3681;14
 kaki;Adjektiv;WD:L587816;;995;8
-kaki;Unveränderlich;GW;;995;9
 Kakibaum;Substantiv;WD:L729388,GW,ND:4333470-2;;211;12
 kakifarben;Adjektiv;WD:L810019,GW;;104;12
 kakofon;Adjektiv;GW;;;7
@@ -82234,9 +82144,7 @@ Keimzahl;Substantiv;GW,ND:4197465-7;;8204;10
 Keimzeit;Substantiv;TM;;981;4
 Keimzelle;Substantiv;TM,WD:L876550,GW,WB:Q211050,ND:4157017-0;;90518;16
 Keimöl;Substantiv;WD:L31567,GW,WB:Q1922338;;568;12
-kein;Adjektiv;GW;;1626864;13
 kein;Pronomen;RG,WD:L409187,GW;geschlossene Wortart;1626864;16
-kein;Unveränderlich;WD:L409187;;1626864;12
 keinerlei;Unveränderlich;TM,WD:L1446225,GW;;891344;16
 keinerseits;Unveränderlich;WD:L493418,DU;;203;7
 keinesfalls;Unveränderlich;TM,WD:L488915,GW;;598328;15
@@ -83946,7 +83854,6 @@ Klapsmann;Substantiv;WD:L822633;;59;6
 Klapsmühle;Substantiv;TM,WD:L754110,GW,WA:Q1744395;;11465;15
 Klar;Substantiv;WD:L822875,ND:4030938-1;;386014;11
 klar;Adjektiv;TM,WD:L1413698,GW;;1388166;17
-klar;Unveränderlich;TM,WD:L492944,GW;;1388166;17
 Klarapfel;Substantiv;WD:L822746,GW,WB:Q1759796;;588;12
 Klarblick;Substantiv;WD:L822341,GW;;1359;12
 klarblickend;Adjektiv;WD:L822752;;612;7
@@ -90635,7 +90542,6 @@ Kumys;Substantiv;WD:L852656,GW,WA:Q61081,WB:Q61081,ND:4404720-4;;1323;15
 Kumyss;Substantiv;WD:L852655,GW,ND:4404720-4;;133;12
 Kumükisch;Substantiv;GW;;88;7
 Kuna;Substantiv;GW,ND:1292914947;;4294;10
-kund;Adjektiv;WD:L1446380;;148939;11
 kund;Unveränderlich;TM,GW;;148939;13
 kundbar;Adjektiv;BU;kund+bar;2942;5
 Kunde;Substantiv;TM,WD:L1187984,GW,WA:Q852835,WB:Q1454125,ND:4114330-9;;447654;18
@@ -91350,7 +91256,6 @@ kurvig;Adjektiv;TM,WD:L852241,GW;;10458;15
 Kurwesen;Substantiv;TM;;1287;5
 Kurwürde;Substantiv;WD:L852465,GW,WB:Q22722;;12036;14
 kurz;Adjektiv;TM,WD:L1098850,GW,WB:Q16042695,ND:7501708-8;;1474213;19
-kurz;Unveränderlich;TM,GW,WB:Q16042695,ND:7501708-8;;1474213;16
 Kurzanleitung;Substantiv;TM,GW;;2806;9
 Kurzarbeit;Substantiv;TM,WD:L806100,GW,WA:Q316025,WB:Q316025,ND:4166231-3;;33505;17
 kurzarbeiten;Verb;TM;;1295;6
@@ -91527,7 +91432,6 @@ kuschlig;Adjektiv;WD:L917917,GW;;1846;13
 Kusine;Substantiv;TM,WD:L400228,GW,WB:Q12051531,ND:4447203-1;;28691;16
 Kuskus;Substantiv;GW,ND:4700971-8;;1348;10
 Kuss;Substantiv;TM,GW,WA:Q7307,ND:4114340-1;;240840;14
-Kuß;Substantiv;WD:L226874,DU;;118487;10
 kussecht;Adjektiv;TM,WD:L852457,GW;;358;13
 Kussel;Substantiv;GW;;1049;9
 kussfest;Adjektiv;WD:L852747;;55;7
@@ -92410,8 +92314,6 @@ Küsterin;Substantiv;TM,WD:L773475,GW,WB:Q7921264;;3078;14
 küvelieren;Verb;GW;;;8
 Küvette;Substantiv;WD:L1433468,GW,WA:Q427601,WB:Q427601;;5614;14
 La;Substantiv;WB:Q37276728;;561891;7
-la;Ton- und Buchstabenname;RG,GW,WB:Q66725596,ND:1155559576;geschlossene Wortart;714262;14
-la;Unveränderlich;WD:L411025;;714262;11
 Lab;Substantiv;WD:L876186,GW,WA:Q326900,WB:Q326900,ND:4166327-5;;35862;16
 Laban;Substantiv;GW,WB:Q1147190;;12720;11
 Labarum;Substantiv;GW,WA:Q118117,WB:Q118117,ND:4166323-8;;1897;12
@@ -96866,7 +96768,6 @@ Likörservice;Substantiv;WD:L868268;;280;6
 Likörwein;Substantiv;WD:L921846,GW,WA:Q722338,WB:Q722338;;1764;14
 Lila;Substantiv;WD:L905044,GW,WB:Q12894641,ND:4717515-1;;46872;15
 lila;Adjektiv;WD:L1446459;;102016;11
-lila;Unveränderlich;TM,GW,WB:Q27790873;;102016;14
 lilablau;Adjektiv;BU;lila+blau;360;4
 lilafarben;Adjektiv;TM,WD:L868260;;1650;10
 Lilak;Substantiv;GW;;71;7
@@ -97287,7 +97188,6 @@ Lituus;Substantiv;GW,WB:Q1554099,ND:7595348-1;;907;10
 Litze;Substantiv;TM,WD:L868562,GW,WB:Q17506007;;4941;14
 Liutizen;Substantiv;GW,WB:Q14652273;;1760;10
 live;Adjektiv;WD:L587680;;163647;11
-live;Unveränderlich;TM,GW;;163647;13
 Liveact;Substantiv;GW,WA:Q1838272,WB:Q1838272;;200;10
 Livealbum;Substantiv;WD:L592978,WA:Q209939,WB:Q209939;;603;9
 Liveauftritt;Substantiv;WD:L787192;;772;6
@@ -97533,7 +97433,6 @@ logizistisch;Adjektiv;WD:L917725;;756;7
 Logleine;Substantiv;WD:L917733,GW;;614;11
 Logo;Substantiv;TM,WD:L31364,GW,WB:Q598686,ND:4124979-3;;107881;17
 logo;Adjektiv;WD:L587683;;11507;10
-logo;Unveränderlich;GW;;11507;11
 Logograf;Substantiv;WD:L759466,ND:4323328-4;;;6
 logografisch;Adjektiv;GW;;72;7
 Logogramm;Substantiv;WD:L1434141,GW,WA:Q138659,WB:Q138659,ND:4280200-3;;1256;15
@@ -98945,7 +98844,6 @@ Löser;Substantiv;WD:L805814;;16520;9
 löslich;Adjektiv;TM,WD:L851906,GW;;25674;15
 Löslichkeit;Substantiv;TM,WD:L500208,GW,WA:Q170731,WB:Q170731;;31231;15
 Löss;Substantiv;TM,WD:L852011,GW,WA:Q22723;;4007;14
-Löß;Substantiv;TM,WD:L852012,GW;;12999;14
 Lössboden;Substantiv;TM,WD:L851716,GW;;826;12
 Lößboden;Substantiv;TM,WD:L851717,GW;;2968;13
 Lössbörde;Substantiv;TM;;112;4
@@ -99991,7 +99889,6 @@ Mamsell;Substantiv;TM,WD:L807954,GW,WA:Q388670;;16194;15
 Mamsellchen;Substantiv;TM;;1215;4
 Man;Substantiv;WD:L1434338,GW,WB:Q10809118,ND:4280008-0;;1461727;17
 man;Pronomen;RG,WD:L304144,GW,ND:4193397-7;geschlossene Wortart;1717293;17
-man;Unveränderlich;WD:L409400;;1717293;12
 Mana;Substantiv;WD:L643844,WB:Q1888593,ND:4313900-0;;18107;11
 Management;Substantiv;TM,WD:L494856,GW,WA:Q2920921,WB:Q2920921,ND:4037278-9;;346727;18
 Managementebene;Substantiv;TM,WD:L793769;;14155;8
@@ -100975,7 +100872,6 @@ Masoret;Substantiv;GW,WA:Q756227,WB:Q756227;;191;10
 masoretisch;Adjektiv;RG;-isch: Masoret;389;7
 Masowier;Substantiv;RG;Volk;479;7
 masowisch;Adjektiv;RG;zu Masowisch;96;7
-Mass;Substantiv;WD:L932878;;215380;10
 Maß;Substantiv;TM,WD:L305358,GW,WB:Q192276,ND:4037865-2;;928152;17
 Massage;Substantiv;TM,WD:L808134,GW,WA:Q179415,WB:Q179415,ND:4037859-7;;78890;17
 Massageball;Substantiv;WD:L37558;;256;6
@@ -102094,7 +101990,6 @@ Mehltüte;Substantiv;WD:L783153;;568;7
 Mehlwurm;Substantiv;WD:L862099,GW;;1885;12
 Mehndi;Substantiv;WD:L1434588,GW,ND:7509828-3;;159;12
 Mehr;Substantiv;WD:L862065,GW,WB:Q17428947;;991309;15
-mehr;Adjektiv;GW;;1748391;13
 mehr;Unveränderlich;TM,WD:L408508,GW,WB:Q54418095;;1748391;18
 mehrachsig;Adjektiv;BU;mehr+achsig;1041;5
 mehraderig;Adjektiv;TM,WD:L862352,GW;;;11
@@ -102248,7 +102143,6 @@ Meilenstein;Substantiv;TM,WD:L409913,GW,WA:Q10145,WB:Q2143762,ND:4038439-1;;1196
 meilenweit;Adjektiv;TM,WD:L862179,GW;;80444;15
 Meiler;Substantiv;TM,WD:L861816,GW,WB:Q675407,ND:4169343-7;;13476;16
 mein;Pronomen;RG,WD:L411088,GW,ND:4590254-9;geschlossene Wortart;1119255;17
-mein;Unveränderlich;WD:L411088;;1119255;12
 Meineid;Substantiv;TM,WD:L800973,GW,WB:Q310229,ND:4169344-9;;35787;16
 meineidig;Adjektiv;TM,WD:L862034,GW;;6511;14
 Meineidige;Substantiv;WD:L761565;;3595;8
@@ -103292,12 +103186,9 @@ Mezzosopran;Substantiv;TM,WD:L499461,WA:Q186506,WB:Q186506,ND:4425470-2;;8362;11
 Mezzosopranist;Substantiv;WD:L934945,WB:Q108404711;;32;6
 Mezzotinto;Substantiv;WD:L1434799,WB:Q731980,ND:4179272-5;;1461;10
 Mi;Substantiv;WB:Q128;;144207;7
-mi;Ton- und Buchstabenname;RG,GW,ND:1272566188;geschlossene Wortart;160491;13
-mi;Unveränderlich;WD:L411026;;160491;11
 Miasma;Substantiv;GW,WA:Q607329,ND:4197879-1;;5107;11
 miasmatisch;Adjektiv;RG;-isch: Miasma;560;7
 Miau;Substantiv;GW,WA:Q3307942,WB:Q3307942;;10308;12
-miau;Unveränderlich;TM,WD:L496541,GW,WB:Q3307942;;3507;15
 miauen;Verb;TM,WD:L21308,GW,WB:Q3307942;;6667;16
 mich;Pronomen;RG,WD:L7877,GW;geschlossene Wortart;1323970;16
 Michaeli;Substantiv;WD:L898680,GW,ND:4744740-0;;10682;14
@@ -104079,7 +103970,6 @@ Mingrelier;Substantiv;RG;Volk;438;7
 Mingrelisch;Substantiv;GW,WB:Q13359;;260;8
 Mini;Substantiv;TM,WD:L776647,GW,WB:Q11781425;;157139;16
 mini;Adjektiv;WD:L587870;;22118;10
-mini;Unveränderlich;GW;;22118;11
 Miniator;Substantiv;WD:L929317,WB:Q998628,ND:4146822-3;;2408;10
 Miniatur;Substantiv;TM,WD:L898657,GW,WB:Q23524,ND:4170041-7;;79430;16
 Miniaturausgabe;Substantiv;TM,WD:L898751;;11693;8
@@ -105786,8 +105676,6 @@ Monitor;Substantiv;TM,WD:L622863,GW,WB:Q137823,ND:4170456-3;;139355;17
 Monitoring;Substantiv;TM,WD:L783266,WA:Q2143522,WB:Q2143522,ND:4209015-5;;77192;13
 Monitum;Substantiv;WD:L797576,GW;;6469;12
 Mono;Substantiv;WD:L1435169,GW,WB:Q1436472;;46776;14
-mono;Adjektiv;WD:L1446681,GW;;32532;14
-mono;Unveränderlich;TM,GW;;32532;12
 Monobraue;Substantiv;GW;;247;8
 Monochord;Substantiv;WD:L1435171,GW,WA:Q1136653,WB:Q1136653,ND:4343588-9;;4079;15
 monochrom;Adjektiv;TM,WD:L780838,GW;;9537;14
@@ -107392,7 +107280,6 @@ mutzen;Verb;WD:L801946,GW;;1016;14
 Muzak;Substantiv;GW,WB:Q1432201,ND:4392663-0;;1797;11
 Muzin;Substantiv;WD:L924418,GW,ND:4291070-5;;1768;13
 My;Substantiv;WD:L923109,GW,WA:Q9902;;128200;15
-My;Ton- und Buchstabenname;RG,WD:L923109;geschlossene Wortart;128200;11
 Myalgie;Substantiv;WD:L1435380,GW,WA:Q474959,WB:Q474959,ND:4040908-9;;3147;15
 Myanmare;Substantiv;WD:L640802,GW;;59;10
 Myanmarin;Substantiv;WD:L640803,GW;;;9
@@ -109065,7 +108952,6 @@ Nager;Substantiv;TM,WD:L591045,GW,ND:4171111-7;;24865;15
 Nagetier;Substantiv;TM,WD:L590886,GW,WA:Q10850,WB:Q10850,ND:4171111-7;;9485;16
 Nagezahn;Substantiv;WD:L903106,WA:Q1963561;;2314;9
 nah;Adjektiv;TM,WD:L1141756,GW;;572984;16
-nah;Unveränderlich;WD:L1141749;;572984;11
 Nahansicht;Substantiv;BU;nah+ansicht;1114;4
 Nahaufnahme;Substantiv;TM,WD:L591224,GW,WB:Q296001,ND:4171112-9;;26901;15
 nahbar;Adjektiv;TM,WD:L806627,GW;;2582;14
@@ -109073,7 +108959,6 @@ Nahbereich;Substantiv;TM,WD:L785723,GW,ND:4137546-4;;38690;15
 Nahbrille;Substantiv;WD:L591220,GW;;398;11
 Nahdistanz;Substantiv;TM;;1363;5
 nahe;Adjektiv;TM,WD:L1141755,GW;;1261844;17
-nahe;Unveränderlich;TM,WD:L410397,GW;;1261844;17
 nahebei;Unveränderlich;TM,WD:L591118,GW;;14972;15
 nahebringen;Verb;TM,WD:L902834,GW;;38338;15
 nahegehen;Verb;TM,WD:L903178,GW;;3531;15
@@ -109437,7 +109322,6 @@ Nasling;Substantiv;GW,ND:4178023-1;;;7
 Nasobem;Substantiv;WD:L1435587,GW,ND:4171193-2;;538;12
 Nass;Substantiv;WD:L903184,GW;;71849;13
 nass;Adjektiv;TM,GW,WB:Q12894644;;201951;14
-naß;Adjektiv;WD:L495173,DU;;93743;10
 Nassauer;Substantiv;WD:L618246,GW,WA:Q1965928,ND:4339612-4;;13306;15
 Nassauerei;Substantiv;WD:L903164;;39;6
 Nassauerin;Substantiv;WD:L591249,GW;;92;10
@@ -110191,7 +110075,6 @@ Neigungsmesser;Substantiv;TM,WD:L874813,GW,WA:Q827664,WB:Q827664,ND:4115358-3;;1
 Neigungswaage;Substantiv;WD:L932896,WA:Q1974691,WB:Q1974691,ND:4579085-1;;444;9
 Neigungswinkel;Substantiv;TM,WD:L875114,GW,WB:Q68297121,ND:4507594-3;;28597;15
 Nein;Substantiv;TM,WD:L923348,GW,WA:Q1814990,WB:Q1478451;;878374;17
-nein;Unveränderlich;TM,WD:L33055,GW,WB:Q1814990;;748543;17
 Neinparole;Substantiv;WD:L793360;;82;6
 Neinsagen;Substantiv;TM,GW;;7367;10
 Neinsager;Substantiv;TM,WD:L875109,GW;;9226;13
@@ -110875,8 +110758,6 @@ Neumitglied;Substantiv;TM,WD:L790387;;1782;8
 neumodisch;Adjektiv;TM,WD:L874805,GW;;4202;14
 Neumond;Substantiv;TM,WD:L608578,GW,ND:4376010-7;;31045;15
 Neun;Substantiv;WD:L347773,GW,WA:Q19108,WB:Q3338597,ND:4485639-8;;212948;17
-Neun;Zahl;RG,GW;geschlossene Wortart;212948;12
-neun;Unveränderlich;WD:L347809;;831570;11
 neun;Zahl;RG,WD:L347809,GW;geschlossene Wortart;831570;15
 Neunauge;Substantiv;WD:L874992,GW,ND:4171570-6;;1949;13
 neune;Zahl;RG,GW;geschlossene Wortart;6144;10
@@ -112121,7 +112002,6 @@ nostrifizieren;Verb;WD:L451920;;493;8
 Nostrifizierung;Substantiv;WD:L806817,GW,WB:Q690164;;1493;11
 Nostrokonto;Substantiv;WD:L758496,WA:Q1752887;;236;7
 Not;Substantiv;TM,WD:L227449,GW,WA:Q15837069,WB:Q11642516,ND:4294726-1;;768467;18
-not;Adjektiv;WD:L587864;;482093;11
 not;Unveränderlich;GW;;482093;12
 Nota;Substantiv;TM,WD:L758522,GW,WA:Q131322976,WB:Q4327663,ND:4040809-7;;31726;17
 notabel;Adjektiv;WD:L846655;;379;8
@@ -112495,9 +112375,6 @@ Nukleotid;Substantiv;TM,WD:L1435954,GW,WB:Q28745;;4527;14
 Nukleus;Substantiv;TM,WD:L757473,GW,WB:Q3277394;;26451;15
 Nuklid;Substantiv;WD:L1435955,GW,WA:Q108149,WB:Q108149,ND:4133540-5;;3061;15
 Null;Substantiv;TM,WD:L181266,GW,WA:Q204,ND:4368215-7;;415797;17
-Null;Zahl;RG,GW,WB:Q543287;geschlossene Wortart;415797;13
-null;Adjektiv;WD:L468414;;251668;11
-null;Unveränderlich;TM,WD:L468413,GW,WB:Q543287;;251668;17
 null;Zahl;RG,WD:L468413,GW,WB:Q543287;geschlossene Wortart;251668;16
 Nullartikel;Substantiv;WD:L495770,GW,ND:7626283-2;;1566;12
 Nulldefizit;Substantiv;TM,WD:L773217,WA:Q1404855;;747;8
@@ -112717,7 +112594,6 @@ Nutzwertanalyse;Substantiv;WD:L793341,ND:4172199-8;;12160;8
 Nutzwild;Substantiv;WD:L839621;;201;7
 Nutzwärme;Substantiv;WD:L1435988;;1912;8
 Ny;Substantiv;WD:L927889,GW,WA:Q14402;;14648;14
-Ny;Ton- und Buchstabenname;RG,WD:L927889;geschlossene Wortart;14648;10
 Nyala;Substantiv;GW;;1011;9
 Nyanja;Substantiv;GW;;372;8
 Nyktalopie;Substantiv;WD:L1435990,GW;;324;11
@@ -113646,7 +113522,6 @@ Oghamschrift;Substantiv;GW,ND:4359722-1;;117;8
 Ogive;Substantiv;GW,WA:Q645102,WB:Q645102;;290;10
 ogottogott;Unveränderlich;WD:L496631;;583;8
 ogygisch;Adjektiv;WD:L923119,GW;;38;11
-Oh;Substantiv;WD:L591176,GW;;464584;14
 oh;Unveränderlich;WD:L488953,GW;;236858;15
 oha;Unveränderlich;WD:L496603,GW;;3347;13
 Oheim;Substantiv;TM,WD:L876337,GW,WA:Q2790886;;50275;15
@@ -113763,7 +113638,6 @@ Okapi;Substantiv;WD:L34779,GW,WB:Q175922,ND:4172534-7;;1606;14
 Okarina;Substantiv;WD:L836275,GW,WA:Q187780,WB:Q187780,ND:4460490-7;;2096;15
 Okay;Substantiv;WD:L589413,GW,WA:Q217844;;192897;15
 okay;Adjektiv;GW;;185945;12
-okay;Unveränderlich;TM,WD:L410996,GW,ND:4699958-9;;185945;17
 Okeanide;Substantiv;WD:L756842,GW,WA:Q182406,WB:Q182406,ND:4232376-9;;937;14
 Okka;Substantiv;WD:L914556;;739;7
 Okkasion;Substantiv;TM,WD:L914552,GW;;1602;13
@@ -113875,7 +113749,6 @@ Oligurie;Substantiv;GW,WA:Q961326,WB:Q961326;;6318;11
 Olim;Substantiv;WD:L854054,GW;;4242;12
 Oliv;Substantiv;WD:L1436090,GW,WA:Q864152,WB:Q864152;;5666;14
 oliv;Adjektiv;WD:L1446819;;6002;9
-oliv;Unveränderlich;TM,GW;;6002;11
 olivbraun;Adjektiv;GW;;1611;10
 Olive;Substantiv;TM,WD:L590903,GW,ND:4172555-4;;32130;15
 Olivenanbau;Substantiv;WD:L1436091,WB:Q1053988,ND:4302804-4;;1880;9
@@ -113898,7 +113771,6 @@ olivgrün;Adjektiv;TM,WD:L854052,GW;;7715;14
 Olivin;Substantiv;WD:L906662,GW,WB:Q3777605,ND:4172557-8;;6182;14
 oll;Adjektiv;TM,WD:L854033,GW;;14644;15
 Olle;Substantiv;WD:L1436099,GW;;16291;13
-olle;Unveränderlich;TM,GW;;34991;12
 Olm;Substantiv;WD:L1436100,GW;;5964;12
 olmekisch;Adjektiv;RG;zu Olmeken;149;8
 Oltener;Substantiv;GW;;1845;9
@@ -115185,7 +115057,6 @@ ottonisch;Adjektiv;GW;;7241;10
 Oud;Substantiv;GW,WA:Q191000,WB:Q191000;;9245;11
 Out;Substantiv;TM,WD:L933909,GW,WB:Q1153773;;104171;16
 out;Adjektiv;WD:L1446853;;290751;11
-out;Unveränderlich;WD:L491212,GW,ND:4527229-3;;290751;16
 Outback;Substantiv;TM,WD:L753863,GW;;6639;13
 Outcast;Substantiv;GW;;3449;9
 Outdoor;Substantiv;TM,WD:L753868,GW;;25845;14
@@ -115316,7 +115187,6 @@ Ozonwert;Substantiv;TM,WD:L787884,GW;;260;12
 Ozytozin;Substantiv;GW;;;6
 Paar;Substantiv;TM,WD:L411169,GW,WB:Q10648343,ND:4123896-5;;617562;17
 paar;Adjektiv;GW;;958181;12
-paar;Unveränderlich;WD:L594391;;958181;11
 Paarberater;Substantiv;WD:L1436358,ND:4151095-1;;413;7
 Paarberaterin;Substantiv;RG;weiblich: Paarberater;168;6
 Paarbeziehung;Substantiv;TM,WD:L769912,WB:Q2700595,ND:4191223-8;;18498;11
@@ -115447,7 +115317,6 @@ paginieren;Verb;WD:L594027,GW;;698;13
 Paginierung;Substantiv;WD:L892423,WA:Q783209,WB:Q783209,ND:4115486-1;;40353;11
 Pagode;Substantiv;TM,WD:L892617,GW,WA:Q199451,WB:Q199451,ND:4115487-3;;14889;17
 Pah;Substantiv;WB:Q10615133;;51416;6
-pah;Unveränderlich;WD:L496597,GW;;11990;14
 paille;Adjektiv;WD:L1446860;;2824;9
 Paillette;Substantiv;TM,WD:L892634,GW,WA:Q674273,WB:Q674273,ND:4529688-1;;783;15
 Paillettenkleid;Substantiv;WD:L927709;;2044;6
@@ -117121,8 +116990,6 @@ Patschuli;Substantiv;TM,WD:L927692,GW,ND:4277356-8;;3800;14
 Patschuliöl;Substantiv;WD:L927629;;222;6
 Patschwetter;Substantiv;WD:L927768;;49;5
 Patt;Substantiv;TM,WD:L767406,GW,WA:Q208330,WB:Q208330;;37394;16
-patt;Adjektiv;WD:L1446892;;1292;9
-patt;Unveränderlich;GW;;1292;10
 Patte;Substantiv;WD:L892086,GW,WB:Q2058306;;3204;13
 Pattentasche;Substantiv;WD:L892339,WB:Q2058306;;74;6
 Pattern;Substantiv;GW,WB:Q1624292,ND:4226104-1;;33634;12
@@ -118764,7 +118631,6 @@ Pfründner;Substantiv;WD:L899172,GW,WB:Q12640328;;6507;13
 Pfründnerin;Substantiv;RG;weiblich: Pfründner;672;6
 Pfuhl;Substantiv;TM,WD:L656062,GW,WB:Q2379791,ND:4567576-4;;22838;16
 Pfui;Substantiv;TM,WD:L933910,GW;;61590;14
-pfui;Unveränderlich;WD:L496598,GW;;25773;14
 Pfuiruf;Substantiv;WD:L899118,GW;;92;10
 Pfulmen;Substantiv;WD:L931170,GW;;137;11
 Pfund;Substantiv;TM,WD:L495089,GW,WA:Q100995,WB:Q339180,ND:4797007-8;;268181;18
@@ -118924,7 +118790,6 @@ Phenyl;Substantiv;WD:L800545,WB:Q43413;;6565;9
 Phenylalanin;Substantiv;GW,WA:Q170545,WB:Q170545,ND:4174216-3;;9902;11
 Pheromon;Substantiv;TM,WD:L762230,GW,WA:Q167377,WB:Q167377,ND:4174258-8;;3753;16
 Phi;Substantiv;WD:L920856,GW,WA:Q10029,WB:Q1764519;;30043;15
-Phi;Ton- und Buchstabenname;RG,WD:L920856,GW;geschlossene Wortart;30043;14
 Phiale;Substantiv;GW,WA:Q1151252,WB:Q1151252,ND:4715612-0;;2198;12
 Philanthrop;Substantiv;TM,WD:L865593,GW,WB:Q12362622,ND:1143159993;;12815;15
 Philanthropie;Substantiv;TM,WD:L865595,GW,WA:Q185733,WB:Q185733,ND:4174264-3;;16935;16
@@ -119215,7 +119080,6 @@ Phönizier;Substantiv;TM,GW,WB:Q1048468;;19667;12
 Phönizierin;Substantiv;GW;;597;7
 phönizisch;Adjektiv;TM,GW;;3523;11
 Pi;Substantiv;WD:L619211,GW,ND:4174646-6;;52739;14
-Pi;Ton- und Buchstabenname;RG,WD:L619211;geschlossene Wortart;52739;10
 piacevole;Unveränderlich;WD:L602008;;1236;9
 Piaffe;Substantiv;WD:L1436920,GW,WA:Q1751413;;699;12
 piaffieren;Verb;WD:L604090,GW;;169;13
@@ -119308,7 +119172,6 @@ pieno;Unveränderlich;WD:L497546;;3434;9
 piensen;Verb;GW;;121;10
 pienzen;Verb;GW;;;8
 Piep;Substantiv;WD:L728386,GW;;15749;13
-piep;Unveränderlich;TM,WD:L496666,GW;;7000;14
 piepe;Adjektiv;WD:L878005;;1913;9
 piepegal;Adjektiv;WD:L587852,GW;;3978;13
 Piepel;Substantiv;GW,WB:Q83864938;;861;9
@@ -119399,7 +119262,6 @@ Pikometer;Substantiv;WD:L1337497,GW,WA:Q192274;;234;12
 Pikosekunde;Substantiv;GW,WA:Q3902709;;300;8
 Pikrinsäure;Substantiv;WD:L1436931,GW,WA:Q189298,WB:Q189298;;3992;13
 Piks;Substantiv;WD:L1436933,GW;;2031;12
-piks;Unveränderlich;WD:L496672;;143;8
 piksen;Verb;WD:L804163,GW;;3407;14
 Pikser;Substantiv;WD:L932705,GW;;1049;12
 Piksieben;Substantiv;WD:L878086,GW;;215;11
@@ -119561,7 +119423,6 @@ Pinienkern;Substantiv;TM,WD:L924149,GW,WA:Q212933,WB:Q212933,ND:1038594588;;673;
 Pinienwald;Substantiv;TM,WD:L764500,GW,ND:4541298-4;;5232;14
 Pink;Substantiv;WD:L933710,GW,WB:Q429220;;49175;14
 pink;Adjektiv;WD:L1446934,GW;;25275;14
-pink;Unveränderlich;TM,GW;;25275;12
 Pinke;Substantiv;WD:L878000,WB:Q2340654;;4625;9
 Pinkel;Substantiv;TM,WD:L1418695,GW,WA:Q486019,WB:Q105726,ND:4431986-1;;10766;17
 Pinkelbecken;Substantiv;WD:L924167,WB:Q152285;;1064;8
@@ -123940,7 +123801,6 @@ pseudoreligiös;Adjektiv;WD:L796381;;1441;8
 Pseudowort;Substantiv;GW,WA:Q1670111,WB:Q1670111;;395;10
 Pseudowut;Substantiv;GW,WA:Q316180,WB:Q316180,ND:4068978-5;;446;11
 Psi;Substantiv;WD:L924592,GW,ND:4127350-3;;9705;13
-Psi;Ton- und Buchstabenname;RG,WD:L924592;geschlossene Wortart;9705;9
 Psilocybin;Substantiv;GW,WA:Q208118,WB:Q208118,ND:4176170-4;;2871;12
 Psittakose;Substantiv;GW,WB:Q164727,ND:4173200-5;;2183;11
 Psoriasis;Substantiv;TM,WD:L924579,GW,WB:Q179945;;13138;15
@@ -126236,7 +126096,6 @@ Raspelhaus;Substantiv;WD:L924366;;346;7
 raspelkurz;Adjektiv;BU;raspel+kurz;2328;5
 raspeln;Verb;TM,WD:L618116,GW;;11483;16
 rass;Adjektiv;GW;;2083;10
-raß;Adjektiv;WD:L764552;;466;8
 Rasse;Substantiv;TM,WD:L498719,GW,WA:Q918036,WB:Q38829,ND:4048440-3;;279010;18
 rassefremd;Adjektiv;BU;rasse+fremd;298;4
 Rassegeflügel;Substantiv;WD:L878880,WA:Q1385549,WB:Q1385549;;524;8
@@ -126915,7 +126774,6 @@ Razemat;Substantiv;GW,WB:Q467717;;1091;10
 Razzia;Substantiv;TM,WD:L878628,GW,WA:Q97368680,WB:Q494497,ND:4348935-7;;35294;17
 Re;Substantiv;WD:L863703,GW;;343840;14
 re;Ton- und Buchstabenname;RG,ND:4566083-9;geschlossene Wortart;373022;12
-re;Unveränderlich;WD:L411029;;373022;11
 Reader;Substantiv;TM,WD:L761986,GW,WA:Q26271823;;88888;15
 Readymade;Substantiv;GW,ND:4177111-4;;2291;10
 Reagens;Substantiv;TM,WD:L863876,GW,WA:Q112034037,ND:4177113-8;;9825;15
@@ -130161,7 +130019,6 @@ Rhizom;Substantiv;TM,WD:L879720,GW,WA:Q184208,WB:Q184208,ND:4178031-0;;7913;16
 Rhizophyt;Substantiv;WD:L1438333;;;5
 Rhizosphäre;Substantiv;WD:L924561,WA:Q1124578,WB:Q1124578;;2227;9
 Rho;Substantiv;WD:L924549,GW,WA:Q14412,WB:Q14859556;;8956;14
-Rho;Ton- und Buchstabenname;RG,WD:L924549;geschlossene Wortart;8956;9
 Rhodanid;Substantiv;GW,WB:Q77747995;;1321;10
 Rhodeländer;Substantiv;WD:L924550;;439;6
 Rhodesier;Substantiv;TM,GW;;1027;10
@@ -131406,7 +131263,6 @@ Rorschacher;Substantiv;TM;;2186;4
 Rorschachtest;Substantiv;WD:L764424,GW,WA:Q488532;;1902;12
 Rosa;Substantiv;TM,WD:L1438487,GW,WA:Q34687,WB:Q429220,ND:4050536-4;;242150;18
 rosa;Adjektiv;WD:L1447210;;241844;11
-rosa;Unveränderlich;GW;;241844;12
 rosafarben;Adjektiv;TM,WD:L799897;;7442;10
 rosafarbig;Adjektiv;RG;-farbig: Rosa;377;8
 Rosapelikan;Substantiv;GW,ND:1081743042;;262;8
@@ -131418,7 +131274,6 @@ Rosazee;Substantiv;GW;;37;7
 Rose;Substantiv;TM,WD:L497372,GW,WA:Q34687,WB:Q3442353,ND:4050536-4;;347145;18
 Rosé;Substantiv;GW,WB:Q12979;;;7
 rosé;Adjektiv;WD:L587847;;;6
-rosé;Unveränderlich;TM,GW;;;8
 roséfarben;Adjektiv;WD:L877397;;;6
 Rosenapfel;Substantiv;WD:L924140,GW;;585;11
 Rosenbeet;Substantiv;TM,WD:L877835;;6079;9
@@ -131840,7 +131695,6 @@ ruchlos;Adjektiv;TM,WD:L826833,GW;;13866;15
 Ruchlosigkeit;Substantiv;WD:L827132;;13991;8
 Ruchmehl;Substantiv;WD:L931898,WA:Q3360561,WB:Q3360561;;103;9
 Ruck;Substantiv;TM,WD:L826887,GW,WA:Q497332,WB:Q497332,ND:1322113459;;268472;18
-ruck;Unveränderlich;GW;;24621;11
 ruckartig;Adjektiv;TM,WD:L827061,GW;;105784;16
 ruckedigu;Unveränderlich;WD:L937837;;96;7
 ruckelfrei;Adjektiv;WD:L799704;;711;8
@@ -132120,7 +131974,6 @@ rumquälen;Verb;BU;rum+quälen;402;5
 rumreiten;Verb;WD:L754924;;1061;10
 rumrennen;Verb;BU;rum+rennen;3988;6
 Rums;Substantiv;WD:L827015,GW;;12371;13
-rums;Unveränderlich;WD:L615825,GW;;4626;13
 rumschlagen;Verb;TM,WD:L826835;;6195;10
 rumschleichen;Verb;WD:L826721;;972;8
 rumschleppen;Verb;WD:L827008;;3256;9
@@ -132500,7 +132353,6 @@ räsonieren;Verb;TM,WD:L451484,GW;;14445;16
 Räsonnement;Substantiv;WD:L764629,GW;;22995;12
 räsonnieren;Verb;WD:L781754,DU;;5334;9
 räss;Adjektiv;GW;;134;9
-räß;Adjektiv;WD:L806405;;215;8
 Räßkäse;Substantiv;GW,WA:Q2178631;;44;8
 Rätebewegung;Substantiv;WD:L775231;;7955;7
 Rätedemokratie;Substantiv;WD:L764611,WB:Q1075404;;4852;8
@@ -142274,7 +142126,6 @@ Seimhonig;Substantiv;WD:L888588;;89;6
 seimig;Adjektiv;TM,WD:L889356,GW;;295;13
 Sein;Substantiv;GW,WA:Q203872,WB:Q203872,ND:4054329-8;;1208339;15
 sein;Pronomen;RG,WD:L41654,GW,ND:4180757-1;geschlossene Wortart;1750726;17
-sein;Unveränderlich;WD:L411090;;1750726;12
 sein;Verb;TM,WD:L1761,GW,ND:4551906-7;;1750726;19
 seiner;Pronomen;RG,WD:L41654,GW;geschlossene Wortart;1672363;16
 seinerseits;Unveränderlich;TM,WD:L491233,GW;;547649;15
@@ -142545,7 +142396,6 @@ Sekurität;Substantiv;WD:L926801;;6170;8
 Sekündchen;Substantiv;WD:L709230;;1158;8
 sekündlich;Adjektiv;WD:L889174,GW;;6655;13
 Sela;Substantiv;WD:L766770,GW,WB:Q13096901;;6316;13
-sela;Unveränderlich;WD:L585605,GW;;2952;13
 Selachier;Substantiv;WD:L926679,ND:4022957-9;;950;8
 Seladon;Substantiv;GW,WA:Q1054559,WB:Q1054559,ND:4332717-5;;2858;12
 seladon;Adjektiv;WD:L1447354,GW;;75;11
@@ -143585,7 +143435,6 @@ Sexus;Substantiv;TM,GW,WA:Q1423735,ND:4020547-2;;23548;13
 Sexvideo;Substantiv;GW,WB:Q185529;;615;9
 Sexwelle;Substantiv;WD:L766567;;2739;8
 sexy;Adjektiv;WD:L587698,GW;;100143;15
-sexy;Unveränderlich;TM,GW;;100143;13
 Seychellennuss;Substantiv;WD:L926764;;81;5
 Seycheller;Substantiv;WD:L931778,GW;;69;10
 Seychellerin;Substantiv;WD:L931777,GW;;;8
@@ -143727,8 +143576,6 @@ Shuttlebus;Substantiv;TM,WD:L789706,WB:Q1368498;;5090;10
 shuttlen;Unveränderlich;GW;;;7
 Shylock;Substantiv;GW;;11394;10
 Si;Substantiv;WB:Q24425685;;200901;7
-si;Ton- und Buchstabenname;RG,GW,ND:4484859-6;geschlossene Wortart;266503;13
-si;Unveränderlich;WD:L411031;;266503;11
 Sial;Substantiv;GW,WB:Q858571;;1049;10
 Siamang;Substantiv;GW,ND:4383289-1;;375;9
 Siamese;Substantiv;GW,ND:4195537-7;;1610;10
@@ -143744,7 +143591,6 @@ Sibirierin;Substantiv;RG;weiblich: Sibirier;195;7
 sibirisch;Adjektiv;TM,WD:L825832,GW;;2492;14
 Sibylle;Substantiv;TM,GW,WB:Q273320,ND:4220923-7;;81127;13
 sibyllinisch;Adjektiv;TM,WD:L825914,GW;;5353;13
-Sic;Substantiv;WA:Q192003;;71693;6
 sic;Unveränderlich;WD:L1447387,GW;;169345;15
 sich;Pronomen;RG,WD:L41653,GW,ND:4578282-9;geschlossene Wortart;1793946;17
 Sichel;Substantiv;TM,WD:L608666,GW,WB:Q11917763,ND:4126532-4;;85296;16
@@ -143857,7 +143703,6 @@ Sidonier;Substantiv;GW;;1939;9
 sidonisch;Adjektiv;GW;;79;8
 Sie;Substantiv;WD:L1822419,GW,ND:4534487-5;;1740683;16
 sie;Pronomen;RG,WD:L41653,GW,WB:Q51929447;geschlossene Wortart;1769594;17
-sie;Unveränderlich;WD:L304142;;1769594;12
 Sieb;Substantiv;TM,WD:L33721,GW,WA:Q381155,WB:Q1057060,ND:4153243-0;;83655;17
 Siebbein;Substantiv;WD:L825625,GW,WA:Q16331,WB:Q16331,ND:4181191-4;;2891;15
 Siebdruck;Substantiv;TM,WD:L825506,GW,WA:Q187791,WB:Q187791,ND:4054827-2;;11525;17
@@ -145537,7 +145382,6 @@ Sokratiker;Substantiv;WD:L753600,ND:4140293-5;;4506;9
 sokratisch;Adjektiv;WD:L821043,GW;;9307;13
 Sol;Substantiv;TM,GW,WB:Q2488530,ND:4332402-2;;83622;13
 sol;Ton- und Buchstabenname;RG,GW;geschlossene Wortart;138347;12
-sol;Unveränderlich;WD:L411032;;138347;11
 solala;Unveränderlich;GW;;232;9
 solang;Unveränderlich;TM,WD:L409601,GW;;55578;15
 solange;Unveränderlich;TM,WD:L409602,GW;;991305;16
@@ -145693,7 +145537,6 @@ solmisieren;Verb;WD:L451848,GW;;134;12
 Solnhofer;Substantiv;GW;;1758;9
 Solo;Substantiv;TM,WD:L821116,GW,WB:Q3489538,ND:4151459-2;;76207;16
 solo;Adjektiv;WD:L587691;;71766;10
-solo;Unveränderlich;GW;;71766;11
 Soloabend;Substantiv;TM;;1111;5
 Soloalbum;Substantiv;TM,WD:L486194,GW,WA:Q2141970,WB:Q2141970;;2385;15
 Soloauftritt;Substantiv;TM;;1868;4
@@ -156202,7 +156045,6 @@ Tabouleh;Substantiv;WD:L798520;;475;7
 Tabtaste;Substantiv;GW;;47;7
 Tabu;Substantiv;TM,WD:L31290,GW,WA:Q171180,WB:Q171180,ND:4058861-0;;150250;18
 tabu;Adjektiv;WD:L587695;;110508;11
-tabu;Unveränderlich;TM,GW;;110508;13
 Tabubrecher;Substantiv;TM,WD:L791599,GW;;2468;12
 Tabubrecherin;Substantiv;RG;weiblich: Tabubrecher;234;6
 Tabubruch;Substantiv;TM,WD:L776985,GW,WB:Q171180,ND:4196769-0;;20546;16
@@ -158708,7 +158550,6 @@ Tetanusimpfung;Substantiv;TM,WD:L854459,GW;;2336;12
 Tetanusserum;Substantiv;TM,WD:L759869;;570;7
 Tetanusspritze;Substantiv;WD:L854259,GW;;2405;11
 Tete;Substantiv;WD:L854206,GW;;13738;13
-Tête;Substantiv;TM,GW;;;7
 Tetra;Substantiv;WD:L759914,GW,WB:Q225045;;12270;14
 Tetrade;Substantiv;WD:L408833,GW;;2820;12
 Tetraeder;Substantiv;TM,WD:L743719,GW,WA:Q160003,WB:Q160003,ND:4129555-9;;12462;17
@@ -159329,7 +159170,6 @@ Thüringisch;Substantiv;WD:L934376,WB:Q450013;;4947;8
 thüringisch;Adjektiv;TM,WD:L891113,GW;;11001;14
 Thüringische;Substantiv;WD:L934377;;18459;8
 Ti;Substantiv;ND:1252652461;;61874;6
-ti;Ton- und Buchstabenname;RG,GW,ND:4551900-6;geschlossene Wortart;104089;13
 Tiara;Substantiv;TM,WD:L766414,GW,WA:Q1063103,WB:Q749249,ND:4185411-1;;18273;17
 Tiare;Substantiv;WD:L801579,GW,DU;;780;11
 Tibetaner;Substantiv;TM,WD:L589521,GW,WB:Q187985;;2507;14
@@ -166084,7 +165924,6 @@ unhörbar;Adjektiv;TM,WD:L873373,GW;;54907;15
 unhübsch;Adjektiv;RG;Un-: hübsch;1355;9
 Uni;Substantiv;TM,WD:L585517,GW,WB:Q3918;;225815;16
 uni;Adjektiv;WD:L409246;;73097;10
-uni;Unveränderlich;GW;;73097;11
 Unibibliothek;Substantiv;TM,WB:Q856234;;2143;5
 Unicampus;Substantiv;WD:L800443;;549;7
 Unicode;Substantiv;TM,GW,ND:4343497-6;;4674;11
@@ -172104,7 +171943,6 @@ Viehzählung;Substantiv;WD:L853253;;4798;7
 Viehzüchter;Substantiv;TM,WD:L853321,GW,WB:Q110007257;;25950;14
 Viehzüchterin;Substantiv;TM,GW;;231;8
 viel;Adjektiv;TM,WD:L1409811,GW,WB:Q59389180,ND:7571111-4;;1570690;19
-viel;Unveränderlich;TM,WD:L489639,GW,WB:Q25556293,ND:7571111-4;;1570690;19
 vielarmig;Adjektiv;WD:L853140,GW;;855;12
 vielartig;Adjektiv;WD:L853291;;1499;9
 Vielartigkeit;Substantiv;WD:L853154;;1755;7
@@ -172228,8 +172066,6 @@ vielzitiert;Adjektiv;TM,WD:L853298;;945;8
 Vielzweckwaffe;Substantiv;WD:L1443012;;295;6
 vielzählig;Adjektiv;TM;;1829;6
 Vier;Substantiv;WD:L347775,GW,WA:Q202,WB:Q3413449,ND:4284786-2;;713060;17
-Vier;Zahl;RG,GW;geschlossene Wortart;713060;12
-vier;Unveränderlich;WD:L302429;;1482985;12
 vier;Zahl;RG,WD:L302429,GW;geschlossene Wortart;1482985;16
 Vierachser;Substantiv;WD:L853104;;511;7
 vierachsig;Adjektiv;WD:L853121;;427;8
@@ -173196,7 +173032,6 @@ Volkszorn;Substantiv;TM,WD:L791782,GW;;14947;14
 Volkszähler;Substantiv;TM,WD:L908749;;954;7
 Volkszählung;Substantiv;TM,WD:L492812,GW,WA:Q39825,WB:Q39825;;79912;15
 voll;Adjektiv;TM,WD:L252486,GW,ND:4188568-5;;1221329;18
-voll;Unveränderlich;WD:L595148;;1221329;12
 Vollakademiker;Substantiv;WD:L752040;;768;6
 Vollalarm;Substantiv;WD:L811577;;2039;8
 vollamtlich;Adjektiv;TM,GW;;1983;10
@@ -176445,7 +176280,6 @@ Waräger;Substantiv;GW,WB:Q48343;;4525;10
 warägisch;Adjektiv;RG;zu Waräger;204;8
 Was;Substantiv;WB:Q14863972;;1490827;8
 was;Pronomen;RG,WD:L409385,GW;geschlossene Wortart;1701375;16
-was;Unveränderlich;WD:L411100;;1701375;12
 Wasabi;Substantiv;WD:L906440,GW,WA:Q49855,WB:Q68437707,ND:1262531683;;3699;15
 waschaktiv;Adjektiv;WD:L819264;;74;7
 Waschanlage;Substantiv;TM,WD:L753479,GW,WA:Q1139861,WB:Q1139861,ND:4189159-4;;10396;16
@@ -177425,7 +177259,6 @@ wegzählen;Verb;WD:L860434;;119;9
 wegätzen;Verb;WD:L860963;;719;9
 Weh;Substantiv;TM,WD:L861450,GW,ND:4189378-5;;111277;16
 weh;Adjektiv;TM,GW;;421331;13
-weh;Unveränderlich;WD:L496659;;421331;11
 Wehe;Substantiv;WD:L1547917,WA:Q1751296,WB:Q1751296;;164466;12
 wehe;Unveränderlich;TM,WD:L496658,GW;;143760;16
 Wehelaut;Substantiv;WD:L860609;;604;7
@@ -178087,7 +177920,6 @@ weisungsfrei;Adjektiv;TM,WD:L1448036;;5407;9
 weisungsgemäß;Adjektiv;TM,WD:L860906,GW;;11358;14
 Weisungsrecht;Substantiv;TM,WD:L861304,ND:4137565-8;;25738;10
 weit;Adjektiv;TM,WD:L861504,GW;;1519753;17
-weit;Unveränderlich;TM,GW;;1519753;14
 weitab;Unveränderlich;TM,WD:L500443,GW;;69599;15
 weitaus;Unveränderlich;TM,WD:L410998,GW;;619967;16
 weitbekannt;Adjektiv;WD:L861501;;1230;8
@@ -178789,7 +178621,6 @@ Wepse;Substantiv;GW,WB:Q37556;;86;8
 wepsig;Adjektiv;WD:L1448048;;160;8
 Wepsisch;Substantiv;GW,WB:Q32747;;327;9
 wer;Pronomen;RG,WD:L497295,GW;geschlossene Wortart;1293015;16
-wer;Unveränderlich;WD:L226822;;1293015;12
 Werbeabteilung;Substantiv;TM,WD:L860882,GW;;10723;13
 Werbeagentur;Substantiv;TM,WD:L761122,GW,WA:Q216931,WB:Q216931,ND:4065521-0;;56763;16
 Werbeaktion;Substantiv;TM,WD:L779210,GW;;14727;13
@@ -180540,7 +180371,6 @@ Wippschaukel;Substantiv;WD:L848360;;435;6
 Wippsterz;Substantiv;WD:L1444064,GW;;81;10
 Wippsäge;Substantiv;GW,WA:Q20820369,WB:Q20820369;;34;9
 wir;Pronomen;RG,WD:L304140,GW,WB:Q51929290,ND:4207425-3;geschlossene Wortart;1547783;18
-wir;Unveränderlich;WD:L304140;;1547783;12
 Wirbel;Substantiv;TM,WD:L495011,GW,WA:Q1576685,WB:Q665888,ND:4128386-7;;207285;18
 Wirbelbogen;Substantiv;WD:L916996,WA:Q776672,WB:Q776672,ND:4222241-2;;2744;10
 Wirbelbruch;Substantiv;TM,WA:Q7577460,WB:Q7577460,ND:4189995-7;;1072;7
@@ -180914,7 +180744,6 @@ wohingegen;Unveränderlich;TM,WD:L409627,GW;;258089;16
 wohinter;Unveränderlich;TM,WD:L591458,GW;;6794;14
 Wohl;Substantiv;TM,WD:L409022,GW,WB:Q9208267;;776877;16
 wohl;Adjektiv;GW;;1465228;13
-wohl;Unveränderlich;TM,WD:L411011,GW,ND:7841929-3;;1465228;18
 wohlabgewogen;Adjektiv;BU;wohl+abgewogen;1230;4
 wohlan;Unveränderlich;TM,WD:L492459,GW;;15150;15
 wohlanständig;Adjektiv;TM,WD:L849233,GW;;3692;13
@@ -181224,9 +181053,7 @@ Woiwodschaft;Substantiv;TM,WD:L291007,GW,WA:Q150093,WB:Q5639312,ND:4190193-9;;51
 Wojewode;Substantiv;WD:L905381,GW,WB:Q275102,ND:4288899-2;;2232;14
 Wojewodschaft;Substantiv;GW,WB:Q150093;;7007;9
 Wok;Substantiv;WD:L777279,GW,WA:Q208364,WB:Q208364,ND:4124483-7;;10521;16
-wok;Adjektiv;GW;;849;9
 woke;Adjektiv;WD:L1448081;;2083;9
-woke;Unveränderlich;GW;;2083;10
 Wokeness;Substantiv;WD:L1444184,ND:1266141197;;;6
 Wolf;Substantiv;TM,WD:L34781,GW,WA:Q18498,WB:Q3711329,ND:4190195-2;;587117;18
 wolfen;Verb;WD:L1448082;;621;9
@@ -182455,7 +182282,6 @@ xerotherm;Adjektiv;WD:L918654,GW;;242;12
 Xeroxkopie;Substantiv;TM;;402;4
 Xhosa;Substantiv;GW,WB:Q13218;;3777;10
 Xi;Substantiv;WD:L924403,GW,WA:Q14406,WB:Q14406;;19951;15
-Xi;Ton- und Buchstabenname;RG,WD:L924403;geschlossene Wortart;19951;10
 Xylem;Substantiv;WD:L918732,GW,WA:Q122811,WB:Q122811,ND:4190391-2;;2638;15
 Xylit;Substantiv;GW,WA:Q212093,WB:Q240270,ND:4067157-4;;4196;12
 Xylitol;Substantiv;GW,ND:4067157-4;;1013;10
@@ -183057,8 +182883,6 @@ Zehenspitze;Substantiv;TM,WD:L615537,GW,WB:Q154425;;4396;13
 Zehenstand;Substantiv;WD:L853552;;2066;8
 Zehent;Substantiv;WD:L803896,GW,WB:Q184664,ND:4190572-6;;6466;14
 Zehn;Substantiv;WD:L226849,GW,WA:Q23806,WB:Q3032536,ND:4645865-7;;474842;17
-Zehn;Zahl;RG,GW;geschlossene Wortart;474842;12
-zehn;Unveränderlich;WD:L347769;;1167696;12
 zehn;Zahl;RG,WD:L347769,GW;geschlossene Wortart;1167696;16
 Zehnagel;Substantiv;WD:L36544;;376;7
 zehnbändig;Adjektiv;WD:L853833;;119;8
@@ -184166,7 +183990,6 @@ Zessionar;Substantiv;TM,WD:L791926,GW;;5447;13
 Zeste;Substantiv;WD:L1444507,GW,WA:Q196819,WB:Q196819;;187;13
 Zestenreißer;Substantiv;WD:L1444508,WA:Q196816,WB:Q196816;;821;8
 Zeta;Substantiv;WD:L918213,GW,WA:Q14394;;8690;13
-Zeta;Ton- und Buchstabenname;RG,WD:L918213,GW;geschlossene Wortart;8690;13
 Zeter;Substantiv;WD:L853453,GW;;14020;13
 zeter;Unveränderlich;WD:L937939;;517;8
 Zetergeschrei;Substantiv;TM,WD:L853799,GW;;4685;12
@@ -184524,7 +184347,6 @@ ziffernmäßig;Adjektiv;WD:L930237;;6977;8
 Ziffernschrift;Substantiv;WD:L769253;;346;6
 Zifferschrift;Substantiv;WD:L769254;;106;6
 zig;Adjektiv;WD:L1448116;;77131;10
-zig;Unveränderlich;GW;;77131;11
 Zigarette;Substantiv;TM,WD:L2943,GW,WA:Q1578,WB:Q1578,ND:4190811-9;;227579;18
 Zigarettenasche;Substantiv;WD:L901936,GW;;6068;10
 Zigarettenbild;Substantiv;WD:L769240,WA:Q199332,WB:Q199332;;127;8
@@ -185440,7 +185262,6 @@ zuchtvoll;Adjektiv;WD:L833257;;2155;9
 Zuchtwahl;Substantiv;TM,WD:L832593,GW,WB:Q4023882,ND:4385650-0;;15628;16
 Zuchtwart;Substantiv;TM,WD:L1444659,WA:Q227696;;1315;10
 Zuck;Substantiv;WD:L832932,GW;;9860;12
-zuck;Unveränderlich;WD:L937846;;16640;10
 zuckeln;Verb;TM,WD:L832923,GW;;2993;15
 Zuckeltrab;Substantiv;WD:L833408;;797;7
 zucken;Verb;TM,WD:L668740,GW;;168970;17
@@ -186925,8 +186746,6 @@ zween;Unveränderlich;WD:L493975;;26725;10
 zween;Zahl;RG,WD:L493975,GW;geschlossene Wortart;26725;14
 Zwehle;Substantiv;WD:L756005,GW;;69;10
 Zwei;Substantiv;WD:L347776,GW,WA:Q200,WB:Q3024870,ND:4800816-3;;1230914;18
-Zwei;Zahl;RG,GW;geschlossene Wortart;1230914;13
-zwei;Unveränderlich;WD:L34133;;1698393;12
 zwei;Zahl;RG,WD:L34133,GW;geschlossene Wortart;1698393;16
 Zweiachser;Substantiv;WD:L831928;;683;7
 zweiachsig;Adjektiv;WD:L831873,GW;;3251;13
@@ -187539,7 +187358,6 @@ Zwittertum;Substantiv;WD:L755974,GW,WB:Q16674976,ND:4117739-3;;862;13
 Zwitterwesen;Substantiv;TM,WD:L831906,ND:4074854-6;;13025;10
 zwittrig;Adjektiv;WD:L831933,GW;;1833;13
 Zwittrigkeit;Substantiv;WD:L1444829,GW,WB:Q16674976,ND:4117739-3;;678;12
-zwo;Unveränderlich;WD:L466843;;36710;10
 zwo;Zahl;RG,WD:L466843,GW;geschlossene Wortart;36710;14
 zwote;Zahl;RG,GW;geschlossene Wortart;2665;10
 zwotem;Zahl;RG,GW;geschlossene Wortart;;7
@@ -187548,7 +187366,6 @@ zwotens;Unveränderlich;WD:L493911;;175;8
 zwoter;Zahl;RG,GW;geschlossene Wortart;219;9
 zwotes;Zahl;RG,GW;geschlossene Wortart;102;9
 zwäg;Adjektiv;GW;;273;9
-zwäg;Unveränderlich;GW;;273;9
 zwängen;Verb;TM,WD:L832159,GW;;73060;16
 Zwängerei;Substantiv;TM,WD:L831985,GW;;602;12
 Zwölf;Substantiv;WD:L608961,GW,WA:Q36977;;229438;15
@@ -188188,7 +188005,6 @@ zürnen;Verb;TM,WD:L680187,GW;;39755;16
 Öhrn;Substantiv;GW,WB:Q3919654;;289;9
 Öko;Substantiv;WD:L765761,GW;;58435;13
 öko;Adjektiv;WD:L409249;;21564;10
-öko;Unveränderlich;GW;;21564;11
 Ökoaudit;Substantiv;WD:L765773,GW;;488;11
 Ökobauer;Substantiv;TM;;462;4
 Ökobauerin;Substantiv;RG;weiblich: Ökobauer;;5
@@ -188457,7 +188273,6 @@ zürnen;Verb;TM,WD:L680187,GW;;39755;16
 Übeltäter;Substantiv;TM,WD:L826004,GW;;79811;14
 Übeltäterin;Substantiv;TM,GW;;2841;9
 übelwollen;Verb;TM,WD:L826520,GW;;1251;15
-üben;Unveränderlich;WD:L494839;;601564;11
 üben;Verb;TM,WD:L494840,GW;;601564;17
 über;Unveränderlich;TM,WD:L6736,GW,WB:Q15332375;;1790124;18
 überabzählbar;Adjektiv;TM,WD:L794736,GW;;2949;13

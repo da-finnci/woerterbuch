@@ -472,7 +472,6 @@ allbekannt
 allbeliebt				
 allbereit				
 alldeutsch				
-alle				
 allegorisch	k			
 allein				i
 alleinerziehend				
@@ -2793,7 +2792,6 @@ bumfest
 bummelig	k			
 bummlig	k			
 bummvoll				
-bums				i
 bumsfidel		x		
 bumsvoll				
 bundbrüchig				
@@ -3537,7 +3535,6 @@ dreckig	k
 drehbar				
 drehreif				
 drehrund				
-drei				i
 dreiachsig				
 dreiadrig				
 dreiaktig				
@@ -4735,7 +4732,6 @@ euböisch
 eucharistisch				
 eudämonisch				
 eudämonistisch				
-euer		r		
 eufonisch	k			
 eugenisch				
 euhemeristisch				
@@ -5045,7 +5041,6 @@ federweiß
 fedrig	k			
 feengleich				
 feenhaft	k			
-fehl				i
 fehlbar	k			
 fehleranfällig	k			
 fehlerarm	u			
@@ -6353,7 +6348,6 @@ germanophil	k
 germanophob	k			
 germinal				
 germinativ				
-gern				i
 gerngesehen		n		
 gerontokratisch				
 gerontologisch				
@@ -9150,7 +9144,6 @@ keimhaft	k
 keimhaltig	k			
 keimig	k			
 keimtötend				
-kein				
 kelchförmig				
 keltiberisch				
 keltisch				
@@ -10117,7 +10110,6 @@ kumanisch
 kummervoll	k			
 kumpelhaft	k			
 kumulativ				
-kund				i
 kundbar				
 kundenfeindlich	k			
 kundengerecht	k			
@@ -11314,7 +11306,6 @@ megamäßig
 megaout				i
 megastark				
 mehlig	k			
-mehr				i
 mehrachsig				
 mehraderig				
 mehradrig				
@@ -11764,7 +11755,6 @@ mongolid
 mongolisch				
 mongoloid				
 monistisch				
-mono				i
 monochrom				
 monochromatisch				
 monocolor				
@@ -12208,7 +12198,6 @@ nautisch
 navigatorisch				
 nazarenisch				
 nazistisch				
-naß	ku			
 naßkalt				
 neapelgelb				
 neapolitanisch				
@@ -12533,7 +12522,6 @@ normwidrig
 norwegisch				
 nosokomial				
 nostalgisch	k			
-not				i
 notabel	k			
 notariell				
 notarisch				
@@ -12559,7 +12547,6 @@ nudelsatt
 nudistisch				
 nuklear				
 nukleophil	k			
-null				i
 nullte				
 numerisch				
 numerologisch				
@@ -13161,7 +13148,6 @@ patronymisch
 patschenass				
 patschert	k			
 patschnass				
-patt				i
 patzig	k			
 paulinisch				
 pausbackig	k			
@@ -14311,7 +14297,6 @@ rauschhaft	k
 rauschig	k			
 rautenförmig				
 rautiert				
-raß	k			
 reagibel	k			
 reaktionsfähig	k			
 reaktionslos				
@@ -14915,7 +14900,6 @@ räuberisch	k
 räucherig	k			
 räudig	k			
 räumlich	k			
-räß	k			
 röhrenförmig				
 röhrig	k			
 römerzeitlich				
@@ -21528,8 +21512,7 @@ wohnlich	k
 wohnortnah	k			
 wohnsitzlos				
 wohnungslos				
-wok	k			
-woke				i
+woke	k			
 wolhynisch				
 wolkenarm	u			
 wolkenbedeckt				

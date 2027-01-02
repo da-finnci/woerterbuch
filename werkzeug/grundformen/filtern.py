@@ -1,4 +1,4 @@
-"""Sortiert unpassende Grundformen aus: grundformen_gesammelt.csv -> grundformen.csv und grundformen_aussortiert.csv (Regeln F1 bis F11)"""
+"""Sortiert unpassende Grundformen aus: grundformen_gesammelt.csv -> grundformen.csv und grundformen_aussortiert.csv (Regeln F1 bis F12)"""
 from kandidaten import *
 GRENZE = 4                                                  # F6: so viele Punkte braucht ein Wort mindestens
 NAMENSQUELLEN = {"WA", "WB", "ND"}                          # F7: reichen allein nicht
@@ -35,6 +35,7 @@ EIGEN = woerter(HIER / "daten/keine_formen.txt")
 NAMEN_ART = dict(x.rstrip("\n").split("\t") for x in open(HIER / "daten/namen_und_marken.tsv", encoding="utf-8") if x[0] != "#")
 FALSCH = {(z[0], z[1]): z[2] for z in (x.rstrip("\n").split("\t") for x in open(HIER / "daten/falsche_wortart.tsv", encoding="utf-8")) if z[0][0] != "#"}
 UNBEKANNT = {(z[0], z[1]): z[2] for z in (x.rstrip("\n").split("\t") for x in open(HIER / "daten/bedeutung_unbekannt.tsv", encoding="utf-8")) if z[0][0] != "#"}
+DOPPELT = {(z[0], z[1]): (z[2], z[3]) for z in (x.rstrip("\n").split("\t") for x in open(HIER / "daten/doppelt.tsv", encoding="utf-8")) if z[0][0] != "#"}
 LEXNAME = {w for _, w, a in LEX if a in ("N", "N3")} - {w for _, w, a in LEX if a not in ("N", "N3")}
 GEPRUEFT = {K(g) for g, _ in Q}                             # kurze Wörter, die einzeln geprüft sind
 LEMMA = {K(w) for (w, a), z in P.items() if a == "Substantiv" and "WD" in quellen(z)}     # Marke ist eine Grundform, auch wenn sie zugleich Form von Mark ist
@@ -163,6 +164,9 @@ if __name__ == "__main__":
         if (w, a) in P: weg((w, a), "F10", "Bedeutung unbekannt" if not neu else "Form von " + neu)
         else: del DAZU[w, a]
         if neu: DAZU[neu, a] = dict(GUT[w, a], Grundform=neu, Herkunft="berichtigt aus " + w)
+    for x, bleibt in DOPPELT.items():
+        if x in P: weg(x, "F12", "gleiche Bedeutung wie %s (%s)" % bleibt)
+        else: DAZU.pop(x, None)
     print(offen, "ohne Bewertung,", len(BELEGT) - len(EINZELN), "über den Duden von 1890")
     schreiben(WURZEL / "grundformen.csv", SPALTEN + ["Punkte"], [dict(z, Punkte=punkte(*x, quellen(z), baende(z))) for x, z in (P | DAZU | BELEGT).items() if x not in WEG])
     schreiben(WURZEL / "grundformen_aussortiert.csv", SPALTEN + ["Regel", "Grund"], [dict(P[x], Regel=r, Grund=g) for x, (r, g) in WEG.items()])

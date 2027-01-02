@@ -3617,6 +3617,7 @@ Acetylsäure;Substantiv;GW,WB:Q47512;;104;F8;Stufe 2: seltene chemische Bezeichn
 Acetylvanillin;Substantiv;WA:Q27159292;;;F6;zu wenig belegt (1 Punkte)
 Acetylzahl;Substantiv;WB:Q906044;;141;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Acexamsäure;Substantiv;WB:Q4727167;;;F6;zu wenig belegt (1 Punkte)
+ach;Unveränderlich;WD:L7889,GW;;345349;F12;gleiche Bedeutung wie Ach (Substantiv)
 Acha;Substantiv;ND:4415584-0;;1450;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Achaene;Substantiv;WB:Q14714;;25;F6;zu wenig belegt (3 Punkte)
 Achaierin;Substantiv;RG;Einwohnerin: Achaia;88;F8;Stufe 4: seltene weibliche Form eines Volksnamens
@@ -3768,6 +3769,8 @@ Achsschiefe;Substantiv;WB:Q179745;;34;F6;zu wenig belegt (2 Punkte)
 Achssenke;Substantiv;WA:Q5308428,WB:Q5308428;;54;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Achssturz;Substantiv;WD:L921510;;;F8;Stufe 2: technische Spezialbezeichnung für Radsturz
 Achsvermessung;Substantiv;ND:4141280-1;;112;F6;zu wenig belegt (3 Punkte)
+Acht;Zahl;RG,GW;geschlossene Wortart;577560;F12;gleiche Bedeutung wie Acht (Substantiv)
+acht;Unveränderlich;WD:L347808;;1102654;F12;gleiche Bedeutung wie acht (Zahl)
 Achtakter;Substantiv;WB:Q421744;;;F6;zu wenig belegt (2 Punkte)
 Achtal;Substantiv;ND:106338365X;;721;F7;nur aus Artikelnamen, Klassen oder Normdatei
 achtarmig;Adjektiv;WD:L343116,GW;;179;F8;Stufe 4: durchsichtige Bildung aus acht und Arm
@@ -4318,6 +4321,7 @@ Adduktbildung;Substantiv;ND:4381514-5;;995;F6;zu wenig belegt (3 Punkte)
 Addukte;Substantiv;GW;;3070;F8;Stufe 1: Mehrzahl eines chemischen Fachworts
 Adduktorenkanal;Substantiv;WB:Q1032731;;958;F6;zu wenig belegt (2 Punkte)
 adduktorisch;Adjektiv;RG;-isch: Adduktor;146;F8;Stufe 3: Fachadjektiv der Anatomie
+ade;Unveränderlich;WD:L584949,GW;;37668;F12;gleiche Bedeutung wie Ade (Substantiv)
 Adebom;Substantiv;WB:Q116698651;;;F6;zu wenig belegt (2 Punkte)
 Adefovir;Substantiv;WA:Q353551,WB:Q353551;;521;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Adega;Substantiv;WA:Q1922558,WB:Q1922558;;342;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -5717,6 +5721,7 @@ Agwara;Substantiv;WB:Q4694720;;;F6;zu wenig belegt (2 Punkte)
 Agxt;Substantiv;WB:Q24423987;;;F6;zu wenig belegt (2 Punkte)
 Agyo;Substantiv;ND:4838282-6;;17;F6;zu wenig belegt (3 Punkte)
 Agyrie;Substantiv;WB:Q1544416;;375;F7;nur aus Artikelnamen, Klassen oder Normdatei
+ah;Unveränderlich;WD:L488952,GW;;116022;F12;gleiche Bedeutung wie Ah (Substantiv)
 Ahabisch;Substantiv;WA:Q399824;;;F6;zu wenig belegt (2 Punkte)
 Ahal;Substantiv;WB:Q9559921;;432;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Ahamkara;Substantiv;WA:Q399922;;194;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -7445,6 +7450,7 @@ Alkylsulfonate;Substantiv;WB:Q4727738,ND:4120862-6;;366;F7;nur aus Artikelnamen,
 Alkylthiogruppe;Substantiv;ND:4388556-1;;36;F6;zu wenig belegt (1 Punkte)
 Alkylvinylether;Substantiv;ND:4573076-3;;;F6;zu wenig belegt (0 Punkte)
 Alkynol;Substantiv;ND:4141914-5;;;F6;zu wenig belegt (2 Punkte)
+all;Unveränderlich;WD:L248782;;1263272;F12;gleiche Bedeutung wie alle (Pronomen)
 Allabogdanit;Substantiv;WB:Q1056068;;;F6;zu wenig belegt (1 Punkte)
 Allabschluss;Substantiv;WA:Q9209930,WB:Q9209930;;;F6;zu wenig belegt (2 Punkte)
 Alladian;Substantiv;WB:Q34837;;;F6;zu wenig belegt (2 Punkte)
@@ -7483,6 +7489,7 @@ Alldays;Substantiv;WA:Q106096023;;114;F7;nur aus Artikelnamen, Klassen oder Norm
 Alldeutscher;Substantiv;GW;;4093;F5;Form von alldeutsch
 Alldeutschland;Substantiv;BU;all+deutschland;1716;F6;zu wenig belegt (3 Punkte)
 Alldeutschtum;Substantiv;BU;all+deutschtum;1318;F6;zu wenig belegt (3 Punkte)
+alle;Adjektiv;TM,GW,ND:4374559-3;;1741967;F12;gleiche Bedeutung wie alle (Unveränderlich)
 Alleculidae;Substantiv;ND:4278740-3;;91;F4;lateinischer Name einer Tier- oder Pflanzengruppe
 alleeartig;Adjektiv;RG;-artig: Allee;342;F8;Stufe 3: beliebige Ableitung auf -artig
 Alleenbaum;Substantiv;WB:Q491700;;39;F6;zu wenig belegt (3 Punkte)
@@ -9326,6 +9333,7 @@ Amelotatismus;Substantiv;WA:Q461925,ND:7730246-1;;53;F6;zu wenig belegt (3 Punkt
 Amelotatist;Substantiv;WB:Q461925;;;F6;zu wenig belegt (1 Punkte)
 Amelx;Substantiv;WB:Q14911773;;;F6;zu wenig belegt (2 Punkte)
 Ameländisch;Substantiv;WB:Q1815195;;;F6;zu wenig belegt (1 Punkte)
+amen;Unveränderlich;TM,WD:L487319,GW;;29730;F12;gleiche Bedeutung wie Amen (Substantiv)
 Amenability;Substantiv;ND:4289825-0;;;F6;zu wenig belegt (1 Punkte)
 Amener;Substantiv;WA:Q21051062;;156;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Amenokal;Substantiv;WA:Q462540,WB:Q462540;;106;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -15997,6 +16005,7 @@ Arztwaage;Substantiv;WD:L847034;;81;F8;Stufe 3: einfach Waage beim Arzt
 Arztwerberecht;Substantiv;WA:Q718981;;;F6;zu wenig belegt (1 Punkte)
 Arztwohnung;Substantiv;WD:L846968;;442;F8;Stufe 2: einfach die Wohnung eines Arztes
 Arzúa;Substantiv;WB:Q4845303;;;F6;zu wenig belegt (2 Punkte)
+As;Ton- und Buchstabenname;RG,ND:4235883-8;geschlossene Wortart;190654;F12;gleiche Bedeutung wie As (Substantiv)
 Asado;Substantiv;WA:Q720254;;819;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Asaël;Substantiv;WA:Q2915076;;;F6;zu wenig belegt (2 Punkte)
 Asaf;Substantiv;WB:Q4206741;;2285;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -21648,6 +21657,7 @@ bafel;Unveränderlich;GW;;43;F8;Stufe 3: als Adjektiv unbekannt
 Bafertisit;Substantiv;WB:Q3632834;;;F6;zu wenig belegt (2 Punkte)
 Bafetinib;Substantiv;WA:Q799775,WB:Q799775;;;F6;zu wenig belegt (3 Punkte)
 Baff;Substantiv;WB:Q409346;;2065;F7;nur aus Artikelnamen, Klassen oder Normdatei
+baff;Unveränderlich;TM,GW;;33108;F12;gleiche Bedeutung wie baff (Adjektiv)
 Baffer;Substantiv;GW;;71;F8;Stufe 3: unbekannt
 Bafia;Substantiv;WB:Q34930;;558;F1;Eigenname
 Bafilomycine;Substantiv;ND:4336700-8;;;F6;zu wenig belegt (1 Punkte)
@@ -23194,6 +23204,7 @@ Baptifolin;Substantiv;WA:Q104250346,WB:Q104250346;;;F6;zu wenig belegt (3 Punkte
 Baptistisch;Substantiv;WB:Q93191;;56;F6;zu wenig belegt (2 Punkte)
 Baptitoxin;Substantiv;ND:4148697-3;;;F6;zu wenig belegt (2 Punkte)
 Baquiloprim;Substantiv;ND:4261874-5;;;F6;zu wenig belegt (1 Punkte)
+bar;Unveränderlich;WD:L595149;;348200;F12;gleiche Bedeutung wie bar (Adjektiv)
 Bara;Substantiv;WB:Q18655723;;5906;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Barabara;Substantiv;WA:Q2658768,WB:Q2658768;;2047;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Barackenbau;Substantiv;WD:L840614;;1865;F8;Stufe 4: einfach der Bau von Baracken
@@ -28603,6 +28614,7 @@ Besänftiger;Substantiv;RG;-er: besänftigen;817;F8;Stufe 4: seltene Personenbil
 Besäumung;Substantiv;WD:L813750;;171;F8;Stufe 4: Ableitung von besäumen, wenig geläufig
 besüsseln;Unveränderlich;GW;;;F8;Stufe 3: unbekannt
 Besüsselns;Substantiv;GW;;;F8;Stufe 0: gebeugte Form einer ungebräuchlichen Bildung
+Beta;Ton- und Buchstabenname;RG;geschlossene Wortart;70295;F12;gleiche Bedeutung wie Beta (Substantiv)
 Betabactyl;Substantiv;ND:4226185-5;;50;F6;zu wenig belegt (3 Punkte)
 Betacam;Substantiv;GW,WA:Q830910,WB:Q830910;;786;F8;Stufe 1: Markenname eines Videoformats von Sony
 Betacaroten;Substantiv;ND:4233586-3;;152;F6;zu wenig belegt (3 Punkte)
@@ -29629,6 +29641,7 @@ Bhumij;Substantiv;WB:Q4100828;;59;F6;zu wenig belegt (3 Punkte)
 Bhut;Substantiv;WB:Q855123;;189;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Bhuta;Substantiv;WA:Q855120,WB:Q855123,ND:1381414656;;246;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Bhv;Substantiv;WB:Q794496;;82;F2;Kürzel ohne Selbstlaut
+bi;Unveränderlich;GW,WB:Q35452,ND:4551903-1;;121017;F12;gleiche Bedeutung wie bi (Adjektiv)
 Biacetyl;Substantiv;ND:4396990-2;;79;F6;zu wenig belegt (3 Punkte)
 Biachellait;Substantiv;WB:Q19810673;;;F6;zu wenig belegt (1 Punkte)
 Biafada;Substantiv;WB:Q35099;;94;F6;zu wenig belegt (3 Punkte)
@@ -38464,6 +38477,7 @@ Bugstrahlanlage;Substantiv;WB:Q1510756;;66;F6;zu wenig belegt (1 Punkte)
 Bugstrahler;Substantiv;WB:Q1510756;;176;F6;zu wenig belegt (3 Punkte)
 Bugtracker;Substantiv;WA:Q956086,WB:Q956086;;131;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Bugvisier;Substantiv;WA:Q1002614;;97;F6;zu wenig belegt (3 Punkte)
+buh;Unveränderlich;WD:L496587;;2125;F12;gleiche Bedeutung wie Buh (Substantiv)
 Buhl;Substantiv;WB:Q54050;;17852;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Buhlenlied;Substantiv;ND:4167623-3;;36;F6;zu wenig belegt (3 Punkte)
 Buhleute;Substantiv;WD:L1425479;;;F8;Stufe 1: ungewöhnliche Mehrzahl zu Buhmann
@@ -38635,6 +38649,7 @@ Bulu;Substantiv;WB:Q35028;;631;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Bulwechs;Substantiv;WB:Q14494199;;;F6;zu wenig belegt (2 Punkte)
 Bulwechsin;Substantiv;WB:Q14494199;;;F6;zu wenig belegt (2 Punkte)
 Bulz;Substantiv;WA:Q1004735;;168;F7;nur aus Artikelnamen, Klassen oder Normdatei
+bum;Unveränderlich;WD:L496549,GW;;13873;F12;gleiche Bedeutung wie Bum (Substantiv)
 Bumbar;Substantiv;WA:Q1004769,WB:Q1004769;;;F6;zu wenig belegt (3 Punkte)
 Bumbaumel;Substantiv;WD:L934233;;;F8;Stufe 3: unbekannt
 Bumber;Substantiv;WB:Q1533470;;78;F6;zu wenig belegt (3 Punkte)
@@ -38652,6 +38667,8 @@ Bummert;Substantiv;WA:Q1004845,WB:Q1004845;;72;F7;nur aus Artikelnamen, Klassen 
 Bummlerinne;Substantiv;GW;;;F8;Stufe 0: Schreibfehler für Bummlerin
 Bump;Substantiv;WA:Q1004850,WB:Q1004850,ND:4837014-9;;1868;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Bumper;Substantiv;WD:L1425486,WB:Q884017;;1304;F8;Stufe 4: englisches Wort, im Deutschen vereinzelt verwendet
+bums;Adjektiv;GW;;7073;F12;gleiche Bedeutung wie Bums (Substantiv)
+bums;Unveränderlich;WD:L496550,GW;;7073;F12;gleiche Bedeutung wie Bums (Substantiv)
 Bumspuppe;Substantiv;WB:Q10832;;;F6;zu wenig belegt (2 Punkte)
 Bumster;Substantiv;WA:Q1004876,WB:Q1004876;;;F6;zu wenig belegt (3 Punkte)
 Bun;Substantiv;WD:L907137,GW,WA:Q13377687,WB:Q13377687;;43851;F3;kurzes Wort ohne Prüfung
@@ -39396,6 +39413,7 @@ Busuu;Substantiv;WB:Q35046;;;F6;zu wenig belegt (2 Punkte)
 Buswartehaus;Substantiv;WD:L1425592,WB:Q1946668;;;F8;Stufe 4: seltene Variante zu Buswartehäuschen
 Buswerbefahrt;Substantiv;ND:4237928-3;;;F6;zu wenig belegt (1 Punkte)
 Buswrack;Substantiv;TM,GW;;115;F8;Stufe 3: einfach das Wrack eines Busses
+busy;Unveränderlich;GW;;11118;F12;gleiche Bedeutung wie busy (Adjektiv)
 Buszug;Substantiv;WD:L1425594,WB:Q1017239;;15;F8;Stufe 4: seltene Bezeichnung für Bus mit Anhänger
 Butaca;Substantiv;WB:Q17002818;;29;F6;zu wenig belegt (3 Punkte)
 Butachlor;Substantiv;WA:Q411950,WB:Q411950;;;F6;zu wenig belegt (3 Punkte)
@@ -40730,6 +40748,7 @@ Caesurio;Substantiv;WB:Q3640423;;;F6;zu wenig belegt (2 Punkte)
 Caetra;Substantiv;WA:Q1025496,WB:Q1025496;;17;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Cafard;Substantiv;WD:L918883,GW;;599;F8;Stufe 4: französisch, Trübsinn bei Fremdenlegionären
 Cafarsit;Substantiv;WA:Q3649567,WB:Q3649567;;;F6;zu wenig belegt (3 Punkte)
+Cafe;Substantiv;TM,GW;;111479;F12;gleiche Bedeutung wie Café (Substantiv)
 Cafébesitzer;Substantiv;WD:L1469623,WB:Q23924991;;;F8;Stufe 4: einfach Besitzer eines Cafés
 Cafébesitzerin;Substantiv;WD:L1469624,WB:Q23924991;;;F8;Stufe 3: einfach Besitzerin eines Cafés
 Cafébesuch;Substantiv;GW;;;F8;Stufe 3: einfach der Besuch eines Cafés
@@ -42237,6 +42256,7 @@ Caserío;Substantiv;WB:Q15793693;;;F6;zu wenig belegt (2 Punkte)
 Caserta;Substantiv;WB:Q140131387;;6250;F1;Eigenname
 Casetta;Substantiv;WB:Q139941618;;491;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Casework;Substantiv;ND:4151446-4;;1081;F7;nur aus Artikelnamen, Klassen oder Normdatei
+cash;Unveränderlich;WD:L591619,GW;;28848;F12;gleiche Bedeutung wie Cash (Substantiv)
 Cashbestand;Substantiv;TM;;95;F6;zu wenig belegt (2 Punkte)
 Cashclearing;Substantiv;WB:Q1099549;;;F6;zu wenig belegt (1 Punkte)
 Cashcrops;Substantiv;ND:7588123-8;;95;F6;zu wenig belegt (3 Punkte)
@@ -43081,6 +43101,7 @@ Cervinae;Substantiv;ND:4325921-2;;88;F4;lateinischer Name einer Tier- oder Pflan
 Cervixkarzinom;Substantiv;WB:Q160105;;309;F6;zu wenig belegt (3 Punkte)
 Cerwolframat;Substantiv;WA:Q25387788,WB:Q25387788;;;F6;zu wenig belegt (2 Punkte)
 Cerylalkohol;Substantiv;GW;;153;F8;Stufe 1: einzelne chemische Verbindung
+Ces;Ton- und Buchstabenname;RG,WD:L854012;geschlossene Wortart;23926;F12;gleiche Bedeutung wie Ces (Substantiv)
 Cesanese;Substantiv;WA:Q1056574,WB:Q1056574;;68;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Cesanit;Substantiv;WB:Q13588656;;;F6;zu wenig belegt (2 Punkte)
 César;Substantiv;WA:Q174389,WB:Q39082099;;;F6;zu wenig belegt (3 Punkte)
@@ -44128,6 +44149,7 @@ Chhayavad;Substantiv;ND:4296329-1;;;F6;zu wenig belegt (2 Punkte)
 Chhena;Substantiv;WB:Q5094870;;;F6;zu wenig belegt (2 Punkte)
 Chhetri;Substantiv;WA:Q1071516;;136;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Chhow;Substantiv;ND:4448504-9;;;F6;zu wenig belegt (2 Punkte)
+Chi;Ton- und Buchstabenname;RG,WD:L912208;geschlossene Wortart;84753;F12;gleiche Bedeutung wie Chi (Substantiv)
 Chiabattini;Substantiv;WB:Q105643832;;;F6;zu wenig belegt (1 Punkte)
 Chianina;Substantiv;WA:Q1071628,WB:Q1071628,ND:4367953-5;;444;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Chiantiwein;Substantiv;ND:7504897-8;;324;F6;zu wenig belegt (3 Punkte)
@@ -45650,6 +45672,7 @@ Ciamexon;Substantiv;ND:4269368-8;;61;F6;zu wenig belegt (3 Punkte)
 Cianciulliit;Substantiv;WB:Q3676265;;;F6;zu wenig belegt (1 Punkte)
 Cianjuran;Substantiv;ND:4202476-6;;;F6;zu wenig belegt (2 Punkte)
 Cianopramin;Substantiv;WA:Q1091386,WB:Q1091386;;;F6;zu wenig belegt (2 Punkte)
+ciao;Unveränderlich;WD:L496932,GW,ND:1163053147;;7057;F12;gleiche Bedeutung wie Ciao (Substantiv)
 Ciara;Substantiv;ND:1236543181;;752;F1;Eigenname
 Ciaramella;Substantiv;WA:Q20826903;;97;F6;zu wenig belegt (3 Punkte)
 Ciarduna;Substantiv;WA:Q5119160,WB:Q5119160;;;F6;zu wenig belegt (3 Punkte)
@@ -45936,6 +45959,7 @@ Cirrolit;Substantiv;WB:Q19833389;;;F6;zu wenig belegt (2 Punkte)
 Cirrostratus;Substantiv;WA:Q201564,WB:Q201564;;506;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Cirruswolke;Substantiv;WB:Q185638;;96;F6;zu wenig belegt (2 Punkte)
 Cirsium;Substantiv;ND:4165537-0;;3403;F7;nur aus Artikelnamen, Klassen oder Normdatei
+Cis;Ton- und Buchstabenname;RG;geschlossene Wortart;15239;F12;gleiche Bedeutung wie Cis (Substantiv)
 Cisalpinisch;Substantiv;WB:Q2140822;;;F6;zu wenig belegt (1 Punkte)
 Cisalpino;Substantiv;WA:Q371478;;805;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Cisaprid;Substantiv;WA:Q425295,WB:Q425295,ND:4225640-9;;1114;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -51020,6 +51044,7 @@ darüberhängen;Verb;BU;dar+überhängen;313;F8;Stufe 4: durchsichtiges Verb mit
 darüberrollen;Verb;BU;dar+überrollen;373;F8;Stufe 3: beliebig bildbares Verb mit darüber-
 darüberstülpen;Verb;TM,WD:L886612;;333;F8;Stufe 4: beliebig bildbares Verb mit darüber-
 darübertippen;Verb;WD:L886552;;;F8;Stufe 2: frei bildbares Verb mit darüber-
+das;Unveränderlich;WD:L59500;;1815207;F12;gleiche Bedeutung wie das (Pronomen)
 Dasabuvir;Substantiv;WB:Q19462214;;56;F6;zu wenig belegt (3 Punkte)
 Dasahra;Substantiv;ND:4442732-3;;32;F6;zu wenig belegt (3 Punkte)
 Dasami;Substantiv;WB:Q9202441;;;F6;zu wenig belegt (2 Punkte)
@@ -51056,6 +51081,7 @@ Dashi;Substantiv;WA:Q851746,WB:Q851746;;631;F7;nur aus Artikelnamen, Klassen ode
 Dashkovait;Substantiv;WA:Q1171888;;;F6;zu wenig belegt (2 Punkte)
 Dasht;Substantiv;WB:Q12540069;;779;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Dasiglucagon;Substantiv;WA:Q106158304,WB:Q106158304;;;F6;zu wenig belegt (2 Punkte)
+daß;Unveränderlich;WD:L248793;;911764;F12;gleiche Bedeutung wie dass (Unveränderlich)
 Dassanetch;Substantiv;WB:Q56637;;50;F6;zu wenig belegt (3 Punkte)
 Dassel;Substantiv;GW;;10845;F1;Eigenname
 Dasselbefall;Substantiv;WB:Q1641318;;46;F6;zu wenig belegt (2 Punkte)
@@ -52361,6 +52387,7 @@ Deichwiese;Substantiv;TM,GW;;50;F8;Stufe 4: Wiese am Deich, durchsichtig
 Deie;Substantiv;WB:Q244589;;149;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Deifikation;Substantiv;WB:Q580995,ND:4068777-6;;1182;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Deifizierung;Substantiv;RG;-ung: deifizieren;1173;F8;Stufe 4: seltenes Fremdwort, Deifikation üblicher
+dein;Unveränderlich;WD:L411089;;689743;F12;gleiche Bedeutung wie dein (Pronomen)
 Deindividuation;Substantiv;WA:Q1183262,ND:4622473-7;;621;F6;zu wenig belegt (3 Punkte)
 Deinking;Substantiv;ND:4363841-7;;384;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Deinomeniden;Substantiv;WA:Q1183322;;333;F6;zu wenig belegt (3 Punkte)
@@ -53165,6 +53192,7 @@ Dequalifikation;Substantiv;WA:Q1191995;;3040;F6;zu wenig belegt (3 Punkte)
 Dequalinium;Substantiv;WB:Q81984379;;80;F6;zu wenig belegt (2 Punkte)
 Deque;Substantiv;WA:Q1192005,WB:Q1192005;;416;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Der;Substantiv;WB:Q117640178;;1798146;F1;Eigenname
+der;Unveränderlich;WD:L411096;;1846772;F12;gleiche Bedeutung wie der (Pronomen)
 Dera;Substantiv;WB:Q18298096;;1756;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Derailing;Substantiv;WB:Q5261301;;35;F6;zu wenig belegt (3 Punkte)
 Derailment;Substantiv;WA:Q5261301,WB:Q5261301;;110;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -53314,6 +53342,7 @@ Dermorphin;Substantiv;WA:Q1771654,WB:Q1771654;;;F6;zu wenig belegt (3 Punkte)
 dermotrop;Adjektiv;WD:L909122;;53;F8;Stufe 3: medizinisches Spezialwort für hautbezogene Wirkung
 Dermoxin;Substantiv;ND:4148076-4;;207;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Derneck;Substantiv;ND:1025730917;;56;F6;zu wenig belegt (3 Punkte)
+Dero;Substantiv;GW,WB:Q5803607;;20821;F12;gleiche Bedeutung wie dero (Unveränderlich)
 Deroceras;Substantiv;ND:4209973-0;;554;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Derodontidae;Substantiv;ND:4396404-7;;58;F4;lateinischer Name einer Tier- oder Pflanzengruppe
 Derogativ;Substantiv;WB:Q1200314;;;F6;zu wenig belegt (2 Punkte)
@@ -53344,6 +53373,7 @@ Derwischorda;Substantiv;WB:Q816321;;;F6;zu wenig belegt (1 Punkte)
 Derwischorden;Substantiv;BU;derwisch+orden;1979;F6;zu wenig belegt (3 Punkte)
 derwuzeln;Unveränderlich;GW;;;F8;Stufe 3: bairische Mundartform, selten
 Derwuzelns;Substantiv;GW;;;F8;Stufe 0: gebeugte Form zu österreichisch derwuzeln
+Des;Ton- und Buchstabenname;RG,GW,WB:Q85887133,ND:4667460-3;geschlossene Wortart;758423;F12;gleiche Bedeutung wie Des (Substantiv)
 Desa;Substantiv;WB:Q26211545;;1290;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Desacetylierung;Substantiv;ND:4423237-8;;165;F6;zu wenig belegt (2 Punkte)
 Desachalandage;Substantiv;GW;;;F8;Stufe 1: französisches Wort ohne Gebrauch im Deutschen
@@ -56312,6 +56342,7 @@ Diquat;Substantiv;ND:4730542-3;;594;F7;nur aus Artikelnamen, Klassen oder Normda
 Diquatdibromid;Substantiv;WA:Q910903,ND:4294242-1;;;F6;zu wenig belegt (2 Punkte)
 Diquatdichlorid;Substantiv;WB:Q23057985;;;F6;zu wenig belegt (0 Punkte)
 Diquinan;Substantiv;ND:4467425-9;;;F6;zu wenig belegt (2 Punkte)
+Dir;Substantiv;WB:Q1227367;;520753;F12;gleiche Bedeutung wie dir (Pronomen)
 Diracfunktion;Substantiv;WB:Q209675;;103;F6;zu wenig belegt (3 Punkte)
 Diracmaß;Substantiv;WB:Q1227387;;43;F6;zu wenig belegt (3 Punkte)
 Diracsee;Substantiv;WB:Q1227393;;66;F6;zu wenig belegt (3 Punkte)
@@ -56432,6 +56463,7 @@ Dirod;Substantiv;WB:Q3709176;;;F6;zu wenig belegt (2 Punkte)
 Dirofilariose;Substantiv;WB:Q443929,ND:4328594-6;;278;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Dirtsurfer;Substantiv;WA:Q1228205;;;F6;zu wenig belegt (2 Punkte)
 Dirucotid;Substantiv;WA:Q1228284,WB:Q1228284;;;F6;zu wenig belegt (3 Punkte)
+Dis;Ton- und Buchstabenname;RG,WD:L1426474;geschlossene Wortart;85730;F12;gleiche Bedeutung wie Dis (Substantiv)
 Disablismus;Substantiv;WB:Q1192251,ND:1276051255;;;F6;zu wenig belegt (2 Punkte)
 Disaccharidase;Substantiv;WB:Q3544712,ND:4280358-5;;366;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Disadena;Substantiv;ND:4998175-4;;;F6;zu wenig belegt (2 Punkte)
@@ -57086,6 +57118,7 @@ Dnlz;Substantiv;WB:Q18257551;;;F2;Kürzel ohne Selbstlaut
 Dnmbp;Substantiv;WB:Q24419391;;;F2;Kürzel ohne Selbstlaut
 Dnpep;Substantiv;WB:Q24395688;;;F6;zu wenig belegt (2 Punkte)
 Dntt;Substantiv;WB:Q14877612;;30;F2;Kürzel ohne Selbstlaut
+do;Ton- und Buchstabenname;RG,GW,WB:Q718570,ND:4126553-1;geschlossene Wortart;351415;F12;gleiche Bedeutung wie Do (Substantiv)
 Doab;Substantiv;WB:Q1233094;;481;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Doalium;Substantiv;WB:Q314720;;;F6;zu wenig belegt (2 Punkte)
 Doban;Substantiv;WA:Q109370059;;38;F6;zu wenig belegt (3 Punkte)
@@ -58511,6 +58544,7 @@ Dovyrenit;Substantiv;WB:Q19833513;;;F6;zu wenig belegt (2 Punkte)
 Dow;Substantiv;WB:Q1252992;;27057;F3;kurzes Wort ohne Prüfung
 Dowa;Substantiv;ND:1294234048;;263;F1;Eigenname
 Dowang;Substantiv;WA:Q28003637;;;F6;zu wenig belegt (2 Punkte)
+down;Unveränderlich;WD:L1445327,GW;;152598;F12;gleiche Bedeutung wie down (Adjektiv)
 Downburst;Substantiv;WA:Q4847219,WB:Q4847219;;;F6;zu wenig belegt (3 Punkte)
 Downclocking;Substantiv;WB:Q1196788;;;F6;zu wenig belegt (1 Punkte)
 downcyceln;Verb;WD:L933225;;;F8;Stufe 4: seltenes Verb aus der Abfallwirtschaft
@@ -59090,6 +59124,9 @@ Drehzange;Substantiv;TM;;28;F6;zu wenig belegt (3 Punkte)
 Drehzapfen;Substantiv;WB:Q4108160;;2370;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Drehzentrum;Substantiv;BU;dreh+zentrum;1460;F6;zu wenig belegt (3 Punkte)
 Drehübung;Substantiv;TM;;84;F6;zu wenig belegt (3 Punkte)
+Drei;Zahl;RG,GW;geschlossene Wortart;989387;F12;gleiche Bedeutung wie Drei (Substantiv)
+drei;Adjektiv;GW;;1634646;F12;gleiche Bedeutung wie drei (Zahl)
+drei;Unveränderlich;WD:L347805;;1634646;F12;gleiche Bedeutung wie drei (Zahl)
 Dreiachsigkeit;Substantiv;ND:4427024-0;;208;F6;zu wenig belegt (3 Punkte)
 dreiaderig;Adjektiv;TM,GW;;;F8;Stufe 4: technische Angabe bei Kabeln, durchsichtig
 Dreiaktstruktur;Substantiv;WB:Q2783382;;126;F6;zu wenig belegt (2 Punkte)
@@ -59980,6 +60017,7 @@ Drusenpapille;Substantiv;WA:Q7098792,WB:Q7098792;;292;F7;nur aus Artikelnamen, K
 Drusentum;Substantiv;WA:Q20945640;;168;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Drushina;Substantiv;WB:Q782900;;175;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Drusinn;Substantiv;GW;;;F8;Stufe 3: unbekannt
+dry;Unveränderlich;GW;;24872;F12;gleiche Bedeutung wie dry (Adjektiv)
 Dryadeae;Substantiv;ND:4315109-7;;;F6;zu wenig belegt (2 Punkte)
 dryadisch;Adjektiv;WD:L855817;;20;F8;Stufe 2: kaum gebräuchliches Adjektiv zu Dryade
 Dryandra;Substantiv;ND:4665988-2;;79;F6;zu wenig belegt (3 Punkte)
@@ -60134,6 +60172,8 @@ Dsungarinne;Substantiv;GW;;;F8;Stufe 0: unübliche Form ohne Belege
 Dt;Substantiv;WB:Q26203877;;132524;F2;Kürzel ohne Selbstlaut
 Dtl;Substantiv;WB:Q18268227;;2603;F2;Kürzel ohne Selbstlaut
 Dtymk;Substantiv;WB:Q18255034;;;F6;zu wenig belegt (2 Punkte)
+Du;Substantiv;WD:L1426691,GW,WB:Q22583168;;988004;F12;gleiche Bedeutung wie du (Pronomen)
+du;Unveränderlich;WD:L304139;;1171046;F12;gleiche Bedeutung wie du (Pronomen)
 Duably;Substantiv;WB:Q12211790;;;F6;zu wenig belegt (2 Punkte)
 Dualband;Substantiv;WA:Q1262606,ND:1079562893;;290;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Dualbruch;Substantiv;WD:L937584;;215;F8;Stufe 4: Bruch im Zweiersystem, Mathematik
@@ -61338,6 +61378,7 @@ Eastern;Substantiv;WA:Q142218841,WB:Q142218841,ND:4667411-1;;88349;F7;nur aus Ar
 Easternfilm;Substantiv;ND:4667411-1;;;F6;zu wenig belegt (1 Punkte)
 Easterngriff;Substantiv;WD:L914562;;;F8;Stufe 3: Spezialwort zur Schlägerhaltung im Tennis
 Eastonit;Substantiv;WA:Q3717804,WB:Q3717804;;27;F7;nur aus Artikelnamen, Klassen oder Normdatei
+easy;Unveränderlich;GW;;50395;F12;gleiche Bedeutung wie easy (Adjektiv)
 Easybreath;Substantiv;WB:Q89185878;;;F6;zu wenig belegt (2 Punkte)
 Easycard;Substantiv;WA:Q707936,WB:Q707936;;;F6;zu wenig belegt (3 Punkte)
 Easyprint;Substantiv;WB:Q140335502;;;F6;zu wenig belegt (2 Punkte)
@@ -61355,6 +61396,7 @@ Ebbler;Substantiv;WB:Q618389;;;F6;zu wenig belegt (2 Punkte)
 Ebblwoi;Substantiv;WB:Q618389;;;F6;zu wenig belegt (2 Punkte)
 Ebelzan;Substantiv;WA:Q1278567;;;F6;zu wenig belegt (2 Punkte)
 Eben;Substantiv;WB:Q1278578;;484777;F7;nur aus Artikelnamen, Klassen oder Normdatei
+eben;Unveränderlich;TM,WD:L411004,GW,ND:4131480-3;;1332079;F12;gleiche Bedeutung wie eben (Adjektiv)
 Ebena;Substantiv;WA:Q1278586,WB:Q1278586;;141;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Ebenaceae;Substantiv;ND:4443354-2;;270;F4;lateinischer Name einer Tier- oder Pflanzengruppe
 Ebenale;Substantiv;ND:4498788-2;;;F6;zu wenig belegt (2 Punkte)
@@ -62051,6 +62093,7 @@ Efremovit;Substantiv;WB:Q3720264;;;F6;zu wenig belegt (2 Punkte)
 Efterskole;Substantiv;WA:Q917418,WB:Q917418;;42;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Efungumab;Substantiv;WB:Q3720273;;;F6;zu wenig belegt (2 Punkte)
 Efutop;Substantiv;WB:Q35297;;;F6;zu wenig belegt (2 Punkte)
+egal;Unveränderlich;TM,WD:L584832,GW;;602216;F12;gleiche Bedeutung wie egal (Adjektiv)
 Egalisator;Substantiv;WB:Q1224487;;95;F6;zu wenig belegt (3 Punkte)
 Egalisiermittel;Substantiv;ND:4449186-4;;161;F6;zu wenig belegt (2 Punkte)
 Égalité;Substantiv;WD:L761445,GW;;;F8;Stufe 2: französisches Wort, nur als Zitat
@@ -62828,6 +62871,7 @@ Eimerrauchen;Substantiv;WB:Q844102;;;F6;zu wenig belegt (1 Punkte)
 Eimersaufen;Substantiv;WA:Q135742158;;115;F6;zu wenig belegt (3 Punkte)
 Eimerwerk;Substantiv;WD:L914139,WB:Q813603;;36;F8;Stufe 4: altes Schöpfwerk mit Eimern, kaum bekannt
 Eimutterzelle;Substantiv;ND:4319143-5;;45;F6;zu wenig belegt (2 Punkte)
+ein;Unveränderlich;WD:L409202;;1807333;F12;gleiche Bedeutung wie ein (Pronomen)
 Einachsanhänger;Substantiv;TM;;549;F6;zu wenig belegt (2 Punkte)
 Einachsfahrzeug;Substantiv;ND:1116294826;;31;F6;zu wenig belegt (1 Punkte)
 Einachstraktor;Substantiv;ND:4393698-2;;127;F6;zu wenig belegt (3 Punkte)
@@ -63685,6 +63729,9 @@ einrändern;Verb;WD:L833583;;;F8;Stufe 4: veraltet für mit Rand versehen, ungeb
 Einräppler;Substantiv;WB:Q1308525;;;F6;zu wenig belegt (2 Punkte)
 Einräumigkeit;Substantiv;WA:Q1230613;;743;F6;zu wenig belegt (3 Punkte)
 Einrückungsstil;Substantiv;WA:Q13444128,WB:Q13444128;;;F6;zu wenig belegt (1 Punkte)
+Eins;Zahl;RG,GW;geschlossene Wortart;401712;F12;gleiche Bedeutung wie Eins (Substantiv)
+eins;Pronomen;RG,WD:L7880,GW;geschlossene Wortart;876614;F12;gleiche Bedeutung wie eins (Zahl)
+eins;Unveränderlich;WD:L7880;;876614;F12;gleiche Bedeutung wie eins (Zahl)
 einsamen;Verb;GW;;311200;F8;Stufe 1: gebeugte Form von einsam
 einsamig;Adjektiv;WD:L1471470;;257;F8;Stufe 4: botanisches Spezialadjektiv
 Einsamsein;Substantiv;BU;einsam+sein;2540;F8;Stufe 3: substantivierte Fügung, frei gebildet
@@ -65794,6 +65841,8 @@ Elevon;Substantiv;WA:Q139188,WB:Q139188;;72;F7;nur aus Artikelnamen, Klassen ode
 Elew;Substantiv;WB:Q9252649;;;F6;zu wenig belegt (2 Punkte)
 Elezard;Substantiv;WB:Q16563079;;;F6;zu wenig belegt (2 Punkte)
 Elezeba;Substantiv;WB:Q3640972;;;F6;zu wenig belegt (2 Punkte)
+Elf;Zahl;RG,GW;geschlossene Wortart;135250;F12;gleiche Bedeutung wie Elf (Substantiv)
+elf;Unveränderlich;WD:L468412;;585175;F12;gleiche Bedeutung wie elf (Zahl)
 Elfeckzahl;Substantiv;WB:Q18450836;;;F6;zu wenig belegt (2 Punkte)
 elfenbeinartig;Adjektiv;WD:L924982;;220;F8;Stufe 2: freie Bildung mit der Endung artig
 Elfenbeinfächer;Substantiv;WD:L882473;;484;F8;Stufe 4: einfach ein Fächer aus Elfenbein
@@ -68431,6 +68480,7 @@ Equity;Substantiv;ND:4145520-4;;34881;F7;nur aus Artikelnamen, Klassen oder Norm
 Equos;Substantiv;WB:Q3055923;;239;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Equotherapie;Substantiv;WB:Q290912;;;F6;zu wenig belegt (1 Punkte)
 Equus;Substantiv;WB:Q27022,ND:4123937-4;;5346;F7;nur aus Artikelnamen, Klassen oder Normdatei
+er;Unveränderlich;WD:L41654;;1734297;F12;gleiche Bedeutung wie er (Pronomen)
 Era;Substantiv;WA:Q1235744,WB:Q1235744;;44739;F3;kurzes Wort ohne Prüfung
 Eragrostideae;Substantiv;ND:4517240-7;;;F6;zu wenig belegt (1 Punkte)
 Eragrostis;Substantiv;ND:4507008-8;;943;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -70472,6 +70522,8 @@ Eröffnungsweh;Substantiv;WB:Q1751296;;;F5;falsche Grundform von Eröffnungswehe
 Eröffnungswoche;Substantiv;TM;;564;F6;zu wenig belegt (2 Punkte)
 Eröffnungszug;Substantiv;BU;eröffnungs+zug;2942;F6;zu wenig belegt (3 Punkte)
 erübrigbar;Adjektiv;TM,GW;;;F8;Stufe 1: ungebräuchliche Ableitung auf -bar
+Es;Ton- und Buchstabenname;RG,WD:L1553938,GW,WB:Q6091500,ND:4124860-0;geschlossene Wortart;1749056;F12;gleiche Bedeutung wie Es (Substantiv)
+es;Unveränderlich;WD:L248776;;1790037;F12;gleiche Bedeutung wie es (Pronomen)
 Esafoxolaner;Substantiv;WA:Q27258906,WB:Q27258906;;;F6;zu wenig belegt (2 Punkte)
 Esam;Substantiv;WB:Q24389336;;223;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Esan;Substantiv;WB:Q35268;;320;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -70846,6 +70898,7 @@ Estudio;Substantiv;ND:4123166-1;;8782;F7;nur aus Artikelnamen, Klassen oder Norm
 Eswero;Substantiv;WA:Q31836269;;;F6;zu wenig belegt (2 Punkte)
 Eszopiclon;Substantiv;WA:Q413184,WB:Q413184;;131;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Esztergom;Substantiv;WB:Q65066527;;8128;F1;Eigenname
+Eta;Ton- und Buchstabenname;RG,WD:L923133;geschlossene Wortart;11252;F12;gleiche Bedeutung wie Eta (Substantiv)
 Etacelasil;Substantiv;WB:Q27155840;;;F6;zu wenig belegt (2 Punkte)
 Etaconazol;Substantiv;WA:Q19279347,WB:Q19279347;;;F6;zu wenig belegt (3 Punkte)
 Etacrynsäure;Substantiv;WA:Q418571,WB:Q418571;;1125;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -71378,6 +71431,8 @@ Eudimorphodon;Substantiv;ND:7571490-5;;51;F6;zu wenig belegt (2 Punkte)
 Eudiometrie;Substantiv;WD:L1427615;;128;F8;Stufe 3: chemisches Messverfahren, nur Fachleuten bekannt
 Eudragit;Substantiv;ND:4280055-9;;187;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Euer;Substantiv;GW;;231791;F8;Stufe 4: Fürwort, gebeugt und als Substantiv unüblich
+euer;Adjektiv;GW;;314177;F12;gleiche Bedeutung wie euer (Pronomen)
+euer;Unveränderlich;WD:L411093;;314177;F12;gleiche Bedeutung wie euer (Pronomen)
 Euergetentum;Substantiv;ND:1077932294;;;F6;zu wenig belegt (1 Punkte)
 Euergetismus;Substantiv;ND:1077932294;;1291;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Eufriesea;Substantiv;ND:4153138-3;;;F6;zu wenig belegt (2 Punkte)
@@ -72662,6 +72717,8 @@ Ezochiit;Substantiv;WA:Q116979281,WB:Q116979281;;;F6;zu wenig belegt (3 Punkte)
 Ezomycin;Substantiv;ND:4238922-7;;;F6;zu wenig belegt (2 Punkte)
 Ezr;Substantiv;WB:Q18255318;;220;F3;kurzes Wort ohne Prüfung
 Eztlit;Substantiv;WB:Q3736442;;;F6;zu wenig belegt (2 Punkte)
+fa;Ton- und Buchstabenname;RG,GW;geschlossene Wortart;62615;F12;gleiche Bedeutung wie Fa (Substantiv)
+fa;Unveränderlich;WD:L411022;;62615;F12;gleiche Bedeutung wie Fa (Substantiv)
 Faafafine;Substantiv;WB:Q1399232;;;F6;zu wenig belegt (2 Punkte)
 Faaker;Substantiv;TM;;1132;F8;Stufe 2: Herkunftsname zum Faaker See
 Faakersee;Substantiv;TM;;416;F8;Stufe 1: Name eines Sees in Kärnten
@@ -74633,6 +74690,7 @@ Fasnet;Substantiv;WB:Q537225,ND:4016518-8;;1921;F7;nur aus Artikelnamen, Klassen
 Fasnetmaske;Substantiv;ND:1384378073;;;F6;zu wenig belegt (1 Punkte)
 Fasolakia;Substantiv;WB:Q12885736;;;F6;zu wenig belegt (2 Punkte)
 Fasoulis;Substantiv;WA:Q1397502,ND:4153786-5;;;F6;zu wenig belegt (3 Punkte)
+Faß;Substantiv;WD:L48437,WB:Q10289;;82938;F12;gleiche Bedeutung wie Fass (Substantiv)
 Fassadenarbeit;Substantiv;ND:4523607-0;;104;F6;zu wenig belegt (3 Punkte)
 Fassadenaufzug;Substantiv;WD:L910234;;;F8;Stufe 3: Aufzug an der Fassade, durchsichtig
 Fassadenbild;Substantiv;BU;fassaden+bild;1276;F6;zu wenig belegt (3 Punkte)
@@ -75168,6 +75226,7 @@ Fehderecht;Substantiv;ND:4153828-6;;3649;F7;nur aus Artikelnamen, Klassen oder N
 Fehdeverbot;Substantiv;BU;fehde+verbot;1109;F6;zu wenig belegt (3 Punkte)
 Fehfell;Substantiv;WB:Q1401158;;15;F6;zu wenig belegt (3 Punkte)
 Fehgrau;Substantiv;WB:Q35818661;;;F6;zu wenig belegt (2 Punkte)
+fehl;Adjektiv;WD:L1445551;;294003;F12;gleiche Bedeutung wie fehl (Unveränderlich)
 Fehlanflug;Substantiv;WA:Q1401171;;107;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Fehlanflugpunkt;Substantiv;WA:Q1401175;;;F6;zu wenig belegt (0 Punkte)
 Fehlangabe;Substantiv;WD:L919039;;536;F8;Stufe 4: einfach eine falsche Angabe
@@ -76349,6 +76408,7 @@ Fermioberfläche;Substantiv;WB:Q1406417;;69;F6;zu wenig belegt (1 Punkte)
 Fermionensystem;Substantiv;ND:4252865-3;;158;F6;zu wenig belegt (2 Punkte)
 Fermiumisotop;Substantiv;ND:4490996-2;;;F6;zu wenig belegt (1 Punkte)
 Fermorit;Substantiv;WB:Q3809694;;;F6;zu wenig belegt (2 Punkte)
+fern;Unveränderlich;TM,WD:L409507,GW,WB:Q125417821;;673214;F12;gleiche Bedeutung wie fern (Adjektiv)
 Fernabfrage;Substantiv;BU;fern+abfrage;1593;F6;zu wenig belegt (3 Punkte)
 fernabgelegen;Adjektiv;TM,GW;;;F8;Stufe 1: ungebräuchliche Zusammenschreibung von fernab gelegen
 Fernabsatzrecht;Substantiv;WA:Q1406463,ND:4689998-4;;702;F6;zu wenig belegt (3 Punkte)
@@ -78820,6 +78880,7 @@ Firstständerbau;Substantiv;WA:Q2523692,WB:Q2523692;;58;F6;zu wenig belegt (2 Pu
 Firstsäule;Substantiv;WA:Q14906659;;475;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Firth;Substantiv;GW,WB:Q558116;;12954;F8;Stufe 2: Familienname, schottisch für Meeresarm
 Firtigaia;Substantiv;WB:Q20429341;;;F6;zu wenig belegt (2 Punkte)
+Fis;Ton- und Buchstabenname;RG,WD:L1428246;geschlossene Wortart;15651;F12;gleiche Bedeutung wie Fis (Substantiv)
 Fisalamin;Substantiv;ND:4706490-0;;;F6;zu wenig belegt (2 Punkte)
 Fisarmonika;Substantiv;WB:Q2029807;;;F6;zu wenig belegt (1 Punkte)
 Fischabfall;Substantiv;WD:L888468,WB:Q1751632;;394;F8;Stufe 4: einfach Abfall vom Fisch
@@ -79080,6 +79141,7 @@ Fistfuck;Substantiv;WB:Q235757;;;F6;zu wenig belegt (2 Punkte)
 Fisto;Substantiv;WB:Q6000059;;60;F6;zu wenig belegt (3 Punkte)
 Fistula;Substantiv;WA:Q1421070,WB:Q591142;;1505;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Fistulierung;Substantiv;WA:Q1421084;;128;F6;zu wenig belegt (3 Punkte)
+fit;Unveränderlich;GW,WB:Q12166713;;248648;F12;gleiche Bedeutung wie fit (Adjektiv)
 Fitawrari;Substantiv;WA:Q1421141,WB:Q1421141;;;F6;zu wenig belegt (3 Punkte)
 Fitball;Substantiv;ND:4395372-4;;74;F6;zu wenig belegt (3 Punkte)
 Fitkurve;Substantiv;GW;;77;F8;Stufe 1: Fachausdruck der Datenauswertung
@@ -79119,6 +79181,7 @@ Fitzer;Substantiv;WD:L926455;;1559;F10;Bedeutung unbekannt
 Fiudedda;Substantiv;WB:Q139942117;;;F6;zu wenig belegt (2 Punkte)
 Fivegit;Substantiv;WB:Q19833649;;;F6;zu wenig belegt (2 Punkte)
 Fives;Substantiv;WA:Q1421910,WB:Q1421910;;1439;F7;nur aus Artikelnamen, Klassen oder Normdatei
+fix;Unveränderlich;WD:L498677;;142668;F12;gleiche Bedeutung wie fix (Adjektiv)
 Fixabsteiger;Substantiv;TM;;;F6;zu wenig belegt (1 Punkte)
 Fixationspunkt;Substantiv;BU;fixations+punkt;2210;F6;zu wenig belegt (3 Punkte)
 Fixator;Substantiv;WA:Q1421955;;370;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -83342,6 +83405,7 @@ Fregatidae;Substantiv;WB:Q15631713,ND:7568024-5;;64;F4;lateinischer Name einer T
 Fregattschiff;Substantiv;WB:Q161705;;171;F6;zu wenig belegt (3 Punkte)
 Freguesia;Substantiv;WA:Q1131296,WB:Q1131296;;163;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Fregula;Substantiv;WA:Q20048,WB:Q20048;;;F6;zu wenig belegt (3 Punkte)
+frei;Unveränderlich;WD:L1141741;;1376330;F12;gleiche Bedeutung wie frei (Adjektiv)
 Freiampel;Substantiv;WB:Q8004;;;F6;zu wenig belegt (2 Punkte)
 Freiamt;Substantiv;TM,ND:4155305-6;;4311;F8;Stufe 2: Name von Gemeinde und Region
 Freiauslösung;Substantiv;WA:Q1453801;;227;F6;zu wenig belegt (3 Punkte)
@@ -84683,6 +84747,7 @@ Früchterelief;Substantiv;TM;;;F6;zu wenig belegt (1 Punkte)
 früchteschwer;Adjektiv;WD:L769648;;196;F8;Stufe 3: poetische Bildung, durchsichtig
 frügen;Verb;GW;;409;F8;Stufe 1: gebeugte veraltete Form von fragen
 Früh;Substantiv;GW,WB:Q7722;;273512;F8;Stufe 4: kein übliches Substantiv, regional für Frühe
+früh;Unveränderlich;WD:L492259;;1061930;F12;gleiche Bedeutung wie früh (Adjektiv)
 Frühantike;Substantiv;WD:L903826;;583;F8;Stufe 4: Epochenbezeichnung, frei mit Früh- gebildet
 Frühaufklärer;Substantiv;BU;früh+aufklärer;3138;F6;zu wenig belegt (3 Punkte)
 Frühaufstehe;Substantiv;WB:Q1244274;;;F6;zu wenig belegt (1 Punkte)
@@ -85561,6 +85626,7 @@ Fusithalmic;Substantiv;ND:4267233-8;;;F6;zu wenig belegt (1 Punkte)
 Fusku;Substantiv;WA:Q11860179,WB:Q11860179;;;F6;zu wenig belegt (3 Punkte)
 Fusobacterium;Substantiv;WA:Q2720082,WB:Q2720082;;1452;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Fusor;Substantiv;WB:Q1027098;;77;F6;zu wenig belegt (3 Punkte)
+Fuss;Substantiv;WD:L409474,WB:Q54804276;;56726;F12;gleiche Bedeutung wie Fuß (Substantiv)
 Fußamputation;Substantiv;ND:4207711-4;;512;F6;zu wenig belegt (3 Punkte)
 Fußantrieb;Substantiv;WB:Q124290257;;1186;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Fußaufrichtung;Substantiv;ND:4138639-5;;;F6;zu wenig belegt (0 Punkte)
@@ -86349,6 +86415,8 @@ Füllzeichen;Substantiv;TM,GW;;1102;F8;Stufe 4: technischer Begriff der Textvera
 Füllzeit;Substantiv;BU;füll+zeit;1073;F8;Stufe 4: durchsichtiger technischer Ausdruck
 Fülöppit;Substantiv;WA:Q3755484,WB:Q3755484;;27;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Fünde;Substantiv;GW;;395;F8;Stufe 1: veraltete Mehrzahl von Fund
+Fünf;Zahl;RG,GW;geschlossene Wortart;572403;F12;gleiche Bedeutung wie Fünf (Substantiv)
+fünf;Unveränderlich;WD:L347806;;1337015;F12;gleiche Bedeutung wie fünf (Zahl)
 fünfachsig;Adjektiv;BU;fünf+achsig;514;F8;Stufe 3: frei gebildet aus Zahl und Achse
 Fünfbettzimmer;Substantiv;GW;;274;F8;Stufe 3: einfach Zimmer mit fünf Betten
 Fünfblatt;Substantiv;WA:Q3414584;;355;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -86698,6 +86766,7 @@ Gafferband;Substantiv;WB:Q16864723;;130;F7;nur aus Artikelnamen, Klassen oder No
 Gafferinne;Substantiv;GW;;;F8;Stufe 0: falsch gebildete Form von Gafferin
 Gaffkopf;Substantiv;WA:Q1491053;;;F6;zu wenig belegt (2 Punkte)
 Gaga;Substantiv;ND:1364093693;;7311;F7;nur aus Artikelnamen, Klassen oder Normdatei
+gaga;Unveränderlich;WD:L496649,GW;;6302;F12;gleiche Bedeutung wie gaga (Adjektiv)
 Gagaball;Substantiv;WA:Q2909925;;;F6;zu wenig belegt (2 Punkte)
 Gagaja;Substantiv;WA:Q5516785;;;F6;zu wenig belegt (2 Punkte)
 Gagakuorchester;Substantiv;ND:1305565223;;;F6;zu wenig belegt (0 Punkte)
@@ -91749,6 +91818,7 @@ Germnudel;Substantiv;TM;;;F6;zu wenig belegt (2 Punkte)
 Germplasm;Substantiv;ND:4373804-7;;114;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Germylene;Substantiv;WA:Q110828326,WB:Q110828326,ND:4318459-5;;99;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Germylgruppe;Substantiv;ND:4474055-4;;;F6;zu wenig belegt (1 Punkte)
+gern;Adjektiv;GW;;959138;F12;gleiche Bedeutung wie gern (Unveränderlich)
 Gernot;Substantiv;ND:7644958-0;;72462;F7;nur aus Artikelnamen, Klassen oder Normdatei
 gernsehen;Verb;TM;;35;F8;Stufe 1: Zusammenschreibung von gern sehen
 gerockt;Adjektiv;GW;;2187;F5;Form von rocken
@@ -92010,6 +92080,7 @@ Gerüstprotein;Substantiv;WA:Q907093,WB:Q907093;;170;F7;nur aus Artikelnamen, Kl
 Gerüstsilikat;Substantiv;WA:Q1277475,WB:Q1277475;;104;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Gerüststoff;Substantiv;WB:Q1002997;;174;F6;zu wenig belegt (3 Punkte)
 Gerüstwerbung;Substantiv;WA:Q97164905,WB:Q97164905;;;F6;zu wenig belegt (2 Punkte)
+Ges;Ton- und Buchstabenname;RG,WD:L896381,WB:Q1498866;geschlossene Wortart;52664;F12;gleiche Bedeutung wie Ges (Substantiv)
 Gesaku;Substantiv;WA:Q1047433,WB:Q106201964,ND:4271016-9;;50;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Gesalbtem;Substantiv;GW;;148;F8;Stufe 0: gebeugte Form von Gesalbter
 gesammelt;Adjektiv;TM,GW;;656749;F5;Form von sammeln
@@ -94072,6 +94143,7 @@ Girth;Substantiv;ND:4694397-3;;1337;F7;nur aus Artikelnamen, Klassen oder Normda
 Giruno;Substantiv;WB:Q16798908;;;F6;zu wenig belegt (2 Punkte)
 Girvasit;Substantiv;WB:Q3769036;;;F6;zu wenig belegt (2 Punkte)
 Girzéen;Substantiv;WB:Q753391;;;F6;zu wenig belegt (2 Punkte)
+Gis;Ton- und Buchstabenname;RG,WD:L904851;geschlossene Wortart;6390;F12;gleiche Bedeutung wie Gis (Substantiv)
 Gisaeng;Substantiv;WA:Q696948,WB:Q696948;;;F6;zu wenig belegt (3 Punkte)
 Gisant;Substantiv;WA:Q6642845,WB:Q6642845,ND:1123983488;;440;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Gischte;Substantiv;GW;;259;F5;Form von Gischt
@@ -100479,6 +100551,7 @@ Gütesicherung;Substantiv;BU;güte+sicherung;4691;F6;zu wenig belegt (3 Punkte)
 gütetriefend;Adjektiv;WD:L910764;;;F8;Stufe 2: seltene dichterische Gelegenheitsbildung
 gütevoll;Adjektiv;TM;;606;F8;Stufe 4: seltene, verständliche Bildung aus Güte
 Gütevorschrift;Substantiv;TM,WD:L820581,GW;;204;F8;Stufe 3: Vorschrift zur Güte, frei gebildet
+Ha;Substantiv;WB:Q294219;;230164;F12;gleiche Bedeutung wie ha (Unveränderlich)
 Haagerin;Substantiv;GW;;;F8;Stufe 3: seltene Einwohnerbezeichnung zu Den Haag
 Haagerinne;Substantiv;GW;;;F8;Stufe 0: fehlerhafte Form von Haagerin
 Haalbrunnerisch;Substantiv;WB:Q1566399;;;F6;zu wenig belegt (0 Punkte)
@@ -101243,6 +101316,7 @@ Halaven;Substantiv;WB:Q408717;;50;F6;zu wenig belegt (3 Punkte)
 Halawa;Substantiv;WA:Q901347,WB:Q901347;;781;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Halay;Substantiv;WA:Q1940506,WB:Q1940506;;265;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Halazepam;Substantiv;WA:Q5641126,WB:Q5641126;;57;F7;nur aus Artikelnamen, Klassen oder Normdatei
+halb;Unveränderlich;TM,WD:L493271,GW,ND:7526025-6;;837029;F12;gleiche Bedeutung wie halb (Adjektiv)
 Halbacetal;Substantiv;WA:Q414939,WB:Q414939;;667;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Halbachse;Substantiv;WB:Q21143897,ND:4354074-0;;4670;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Halbaddierer;Substantiv;WA:Q350187;;666;F6;zu wenig belegt (3 Punkte)
@@ -103334,6 +103408,7 @@ Haspelkufe;Substantiv;WB:Q12019326;;104;F7;nur aus Artikelnamen, Klassen oder No
 Haspelspule;Substantiv;WD:L823749;;;F8;Stufe 1: technische Spezialbildung ohne Verbreitung
 Haspin;Substantiv;ND:7623447-2;;;F6;zu wenig belegt (2 Punkte)
 Haspiror;Substantiv;WB:Q2485700;;;F6;zu wenig belegt (2 Punkte)
+Haß;Substantiv;WD:L498698;;284088;F12;gleiche Bedeutung wie Hass (Substantiv)
 Hassania;Substantiv;WB:Q56231;;126;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Hassattacke;Substantiv;TM;;97;F6;zu wenig belegt (2 Punkte)
 Hassdelikt;Substantiv;ND:4563128-1;;;F6;zu wenig belegt (2 Punkte)
@@ -104905,6 +104980,7 @@ Hehlerinne;Substantiv;GW;;;F8;Stufe 0: falsche Form von Hehlerin
 Hehlwort;Substantiv;GW;;40;F8;Stufe 4: altes Wort für verhüllenden Ausdruck, selten
 Hehnerzahl;Substantiv;WA:Q16065071,WB:Q16065071;;31;F7;nur aus Artikelnamen, Klassen oder Normdatei
 hehre;Adjektiv;TM,GW;;42306;F5;Form von hehr
+heia;Unveränderlich;WD:L496514;;2179;F12;gleiche Bedeutung wie Heia (Substantiv)
 Heiau;Substantiv;ND:4335815-9;;153;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Heidebauerin;Substantiv;RG;weiblich: Heidebauer;;F8;Stufe 2: seltene weibliche Form zu Heidebauer
 Heideblume;Substantiv;TM,WD:L828630,GW;;221;F8;Stufe 4: Blume der Heide, poetisch
@@ -109802,6 +109878,7 @@ Hirudinea;Substantiv;ND:4146066-2;;648;F7;nur aus Artikelnamen, Klassen oder Nor
 Hirudotherapie;Substantiv;WB:Q886533;;;F6;zu wenig belegt (1 Punkte)
 Hirundigenine;Substantiv;ND:4159973-1;;;F6;zu wenig belegt (1 Punkte)
 Hirundinidae;Substantiv;ND:4180310-3;;291;F4;lateinischer Name einer Tier- oder Pflanzengruppe
+His;Ton- und Buchstabenname;RG;geschlossene Wortart;111514;F12;gleiche Bedeutung wie His (Substantiv)
 Hisactophiline;Substantiv;ND:4423380-2;;;F6;zu wenig belegt (1 Punkte)
 Hisba;Substantiv;WA:Q1620653,WB:Q1620653;;223;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Hisbah;Substantiv;WB:Q1620653;;77;F6;zu wenig belegt (3 Punkte)
@@ -110112,6 +110189,7 @@ Hoboist;Substantiv;WB:Q16003954;;621;F7;nur aus Artikelnamen, Klassen oder Normd
 Hoburgschwelle;Substantiv;WA:Q136452468;;;F6;zu wenig belegt (1 Punkte)
 Hoca;Substantiv;ND:4336395-7;;1719;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Hocartit;Substantiv;WA:Q424069,WB:Q424069;;;F6;zu wenig belegt (3 Punkte)
+hoch;Unveränderlich;TM,WD:L613854,GW;;1364029;F12;gleiche Bedeutung wie hoch (Adjektiv)
 hochachtend;Adjektiv;TM,GW;;777;F5;Form von hochachten
 Hochacker;Substantiv;WB:Q2596406,ND:4547568-4;;178;F7;nur aus Artikelnamen, Klassen oder Normdatei
 hochaffin;Adjektiv;BU;hoch+affin;318;F8;Stufe 3: Fachadjektiv der Biochemie
@@ -110972,6 +111050,7 @@ Hohneeiche;Substantiv;WB:Q27897585;;;F6;zu wenig belegt (2 Punkte)
 Hohnstange;Substantiv;WB:Q603257;;;F6;zu wenig belegt (2 Punkte)
 Hohnwort;Substantiv;GW;;763;F8;Stufe 4: Wort des Hohns, selten
 Hohokamkultur;Substantiv;ND:4160453-2;;;F6;zu wenig belegt (1 Punkte)
+hoi;Unveränderlich;WD:L496612,GW,WB:Q13136160;;4491;F12;gleiche Bedeutung wie Hoi (Substantiv)
 Hoike;Substantiv;WB:Q20760856;;148;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Hoisin;Substantiv;WB:Q404114;;399;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Hoisinsauce;Substantiv;WB:Q404114;;160;F6;zu wenig belegt (3 Punkte)
@@ -112757,6 +112836,7 @@ Hugonmotor;Substantiv;WA:Q56297762;;;F6;zu wenig belegt (2 Punkte)
 Huhnschecke;Substantiv;WB:Q13476318;;27;F6;zu wenig belegt (2 Punkte)
 Huhntaube;Substantiv;WA:Q13367662,WB:Q13367662,ND:4525294-4;;34;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Huhta;Substantiv;WB:Q18690529;;211;F7;nur aus Artikelnamen, Klassen oder Normdatei
+hui;Unveränderlich;WD:L496665,GW;;20041;F12;gleiche Bedeutung wie Hui (Substantiv)
 Huia;Substantiv;ND:1094922900;;278;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Huichol;Substantiv;WB:Q1162132;;992;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Huichole;Substantiv;WB:Q1162132;;;F6;zu wenig belegt (2 Punkte)
@@ -115388,6 +115468,7 @@ Icederby;Substantiv;WB:Q18433619;;;F6;zu wenig belegt (2 Punkte)
 Icener;Substantiv;RG;Volk;300;F8;Stufe 4: keltischer Stamm in Britannien, wenig bekannt
 Icepipe;Substantiv;WB:Q191924;;;F6;zu wenig belegt (2 Punkte)
 Icetot;Substantiv;WB:Q35472;;;F6;zu wenig belegt (2 Punkte)
+ich;Unveränderlich;WD:L7877;;1531118;F12;gleiche Bedeutung wie ich (Pronomen)
 Icharta;Substantiv;ND:4277162-6;;;F6;zu wenig belegt (2 Punkte)
 ichbewusst;Adjektiv;TM,GW;;120;F8;Stufe 4: seltene Bildung zu Ichbewusstsein
 Ichenjezya;Substantiv;WA:Q142124054;;;F6;zu wenig belegt (2 Punkte)
@@ -115441,6 +115522,7 @@ Ichthyotoxin;Substantiv;WD:L756012,WB:Q908194;;60;F8;Stufe 2: Fischgift, nur Fac
 Ichtyophthalm;Substantiv;ND:4835298-6;;;F6;zu wenig belegt (1 Punkte)
 Ichtyosauria;Substantiv;WB:Q194515;;;F6;zu wenig belegt (1 Punkte)
 Ichuac;Substantiv;WA:Q1656413;;;F6;zu wenig belegt (2 Punkte)
+ick;Unveränderlich;WD:L1216989,GW;;46347;F12;gleiche Bedeutung wie Ick (Substantiv)
 Ickerchen;Substantiv;WD:L832275;;;F8;Stufe 3: unbekannt
 Iclaprim;Substantiv;WA:Q907480,WB:Q907480;;;F6;zu wenig belegt (3 Punkte)
 Icmadophilaceae;Substantiv;ND:7726596-8;;;F4;lateinischer Name einer Tier- oder Pflanzengruppe
@@ -115765,6 +115847,7 @@ Ihiala;Substantiv;WB:Q3056230;;;F6;zu wenig belegt (2 Punkte)
 Ihle;Substantiv;WD:L1431253,GW;;5622;F1;Eigenname
 Ihne;Substantiv;GW;;8650;F8;Stufe 1: gebeugte oder mundartliche Form von Ihnen
 Ihpd;Substantiv;WB:Q18293104;;;F6;zu wenig belegt (2 Punkte)
+ihr;Unveränderlich;WD:L304141;;1648028;F12;gleiche Bedeutung wie ihr (Pronomen)
 Ihre;Substantiv;GW;;1416741;F8;Stufe 3: Form des Possessivpronomens
 ihre;Unveränderlich;WD:L1829799;;1731067;F8;Stufe 3: gebeugte Form von ihr
 Ihrem;Substantiv;GW;;577124;F8;Stufe 0: gebeugte Form des Pronomens Ihr
@@ -118820,6 +118903,7 @@ Ioppe;Substantiv;RG;Volk;407;F8;Stufe 0: antiker Ortsname von Jaffa
 Iopromid;Substantiv;WA:Q4202805,WB:Q4202805;;165;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Iordan;Substantiv;WB:Q12731028;;2071;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Iosarcol;Substantiv;WB:Q27259454;;;F6;zu wenig belegt (2 Punkte)
+Iota;Ton- und Buchstabenname;RG,WD:L821592,GW;geschlossene Wortart;4984;F12;gleiche Bedeutung wie Iota (Substantiv)
 Iotrolan;Substantiv;WB:Q6064149,ND:4387573-7;;163;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Iotrovist;Substantiv;ND:4387573-7;;;F6;zu wenig belegt (2 Punkte)
 Iotroxinsäure;Substantiv;WA:Q3183847,WB:Q3183847;;;F6;zu wenig belegt (2 Punkte)
@@ -119934,6 +120018,7 @@ Izmir;Substantiv;ND:4543528-5;;15056;F7;nur aus Artikelnamen, Klassen oder Normd
 Izoklakeit;Substantiv;WB:Q3805034;;;F6;zu wenig belegt (2 Punkte)
 Izon;Substantiv;WB:Q35483;;35;F6;zu wenig belegt (3 Punkte)
 Izzy;Substantiv;WA:Q20826188;;1678;F7;nur aus Artikelnamen, Klassen oder Normdatei
+ja;Unveränderlich;WD:L31779,GW,WB:Q6452715,ND:4162639-4;;1409387;F12;gleiche Bedeutung wie Ja (Substantiv)
 Jaagsiekte;Substantiv;WB:Q695812,ND:4722818-0;;78;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Jaali;Substantiv;WB:Q1679747;;;F6;zu wenig belegt (2 Punkte)
 Jaanipäev;Substantiv;WA:Q28130079;;;F6;zu wenig belegt (2 Punkte)
@@ -120756,6 +120841,7 @@ Jefimok;Substantiv;WA:Q1686517,ND:4209047-7;;53;F7;nur aus Artikelnamen, Klassen
 Jehova;Substantiv;WD:L864640,WA:Q3678579;;18933;F1;Name: Gott, Sagengestalt oder Person
 Jehovah;Substantiv;WD:L864641;;7560;F1;Name: Gott, Sagengestalt oder Person
 Jehse;Substantiv;WA:Q137780800;;;F6;zu wenig belegt (2 Punkte)
+jein;Unveränderlich;TM,WD:L407048,GW;;3253;F12;gleiche Bedeutung wie Jein (Substantiv)
 Jéjé;Substantiv;WA:Q87811076;;;F6;zu wenig belegt (2 Punkte)
 Jeju;Substantiv;WB:Q129648;;506;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Jejunalsonde;Substantiv;WA:Q56298584;;575;F6;zu wenig belegt (3 Punkte)
@@ -121307,6 +121393,8 @@ Josta;Substantiv;ND:4843736-0;;334;F7;nur aus Artikelnamen, Klassen oder Normdat
 Jostaanbau;Substantiv;ND:4843739-6;;;F6;zu wenig belegt (2 Punkte)
 Jostenband;Substantiv;WA:Q1622116;;;F6;zu wenig belegt (2 Punkte)
 Josuabaum;Substantiv;ND:4757526-8;;51;F6;zu wenig belegt (3 Punkte)
+Jot;Ton- und Buchstabenname;RG,WD:L937882;geschlossene Wortart;1903;F12;gleiche Bedeutung wie Jot (Substantiv)
+Jota;Ton- und Buchstabenname;RG,WD:L821591;geschlossene Wortart;23617;F12;gleiche Bedeutung wie Jota (Substantiv)
 Jotamfabel;Substantiv;WA:Q5743829;;192;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Joteit;Substantiv;WB:Q19860866;;;F6;zu wenig belegt (2 Punkte)
 Jotierung;Substantiv;WA:Q1252743,WB:Q1252743;;308;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -122260,6 +122348,7 @@ Jägertrompete;Substantiv;GW;;87;F8;Stufe 3: altes Signalinstrument, kaum als Be
 Jägertruppe;Substantiv;WB:Q315316;;862;F6;zu wenig belegt (3 Punkte)
 Jägerzaunregel;Substantiv;WB:Q913837;;;F6;zu wenig belegt (1 Punkte)
 Jägesoße;Substantiv;WB:Q447992;;;F6;zu wenig belegt (2 Punkte)
+jäh;Unveränderlich;GW;;183672;F12;gleiche Bedeutung wie jäh (Adjektiv)
 jähe;Adjektiv;TM,GW;;58503;F5;Form von jäh
 Jährigkeit;Substantiv;WD:L1431870;;110;F8;Stufe 2: seltene Ableitung, kaum selbständig gebraucht
 Jämthund;Substantiv;WA:Q38105;;;F6;zu wenig belegt (2 Punkte)
@@ -122994,6 +123083,7 @@ Kakelorum;Substantiv;WA:Q1721871;;;F6;zu wenig belegt (2 Punkte)
 Kakemann;Substantiv;WA:Q19376764;;;F6;zu wenig belegt (2 Punkte)
 Kakerlakak;Substantiv;WA:Q44660767;;;F6;zu wenig belegt (2 Punkte)
 Kakhidrosis;Substantiv;ND:4301729-0;;;F6;zu wenig belegt (1 Punkte)
+kaki;Unveränderlich;GW;;995;F12;gleiche Bedeutung wie kaki (Adjektiv)
 Kakidrose;Substantiv;WD:L908642;;;F8;Stufe 3: medizinischer Spezialbegriff für übelriechenden Schweiß
 Kakidrosis;Substantiv;WD:L801708;;;F8;Stufe 3: seltener medizinischer Ausdruck für Schweißgeruch
 Kakifrucht;Substantiv;WB:Q29526;;232;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -127001,6 +127091,8 @@ Keimwachstum;Substantiv;BU;keim+wachstum;2234;F6;zu wenig belegt (3 Punkte)
 Keimzelltumor;Substantiv;WA:Q1737977,WB:Q1737977,ND:4796842-4;;1121;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Keimzentrum;Substantiv;WA:Q1737968,WB:Q1737968,ND:4331136-2;;966;F7;nur aus Artikelnamen, Klassen oder Normdatei
 keimzerstörend;Adjektiv;WD:L876508;;;F8;Stufe 2: frei gebildet aus Keim und zerstörend
+kein;Adjektiv;GW;;1626864;F12;gleiche Bedeutung wie kein (Pronomen)
+kein;Unveränderlich;WD:L409187;;1626864;F12;gleiche Bedeutung wie kein (Pronomen)
 keinwrtquop;Unveränderlich;GW;;;F8;Stufe 0: sinnlose Buchstabenfolge
 Keiretsu;Substantiv;WA:Q590428,WB:Q590428,ND:4500065-7;;1832;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Keirinfahrer;Substantiv;WB:Q11598573;;;F6;zu wenig belegt (1 Punkte)
@@ -129926,6 +130018,7 @@ klaps;Unveränderlich;WD:L496720;;291;F8;Stufe 4: lautmalender Ausruf, selten ne
 klapsig;Adjektiv;WD:L822743;;;F8;Stufe 4: ungebräuchliche umgangssprachliche Ableitung zu Klaps
 Klapsmännin;Substantiv;RG;weiblich: Klapsmann;;F8;Stufe 1: scherzhafte Bildung ohne üblichen Gebrauch
 Klaqueur;Substantiv;WB:Q1095129;;16;F6;zu wenig belegt (3 Punkte)
+klar;Unveränderlich;TM,WD:L492944,GW;;1388166;F12;gleiche Bedeutung wie klar (Adjektiv)
 klarblau;Adjektiv;BU;klar+blau;339;F8;Stufe 4: frei gebildete Farbangabe
 Klardenker;Substantiv;GW;;145;F8;Stufe 3: seltene Bildung für klar denkenden Menschen
 Klardenkerin;Substantiv;RG;weiblich: Klardenker;;F8;Stufe 2: seltene weibliche Form zu Klardenker
@@ -138449,6 +138542,7 @@ Kunai;Substantiv;WA:Q860340,WB:Q860340;;158;F7;nur aus Artikelnamen, Klassen ode
 Kunama;Substantiv;WB:Q36041;;424;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Kunatit;Substantiv;WB:Q19860920;;;F6;zu wenig belegt (2 Punkte)
 Kunckelglas;Substantiv;WB:Q1536010;;33;F6;zu wenig belegt (2 Punkte)
+kund;Adjektiv;WD:L1446380;;148939;F12;gleiche Bedeutung wie kund (Unveränderlich)
 Kundalini;Substantiv;WA:Q625498;;4971;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Kundaliniyoga;Substantiv;WB:Q335429;;100;F6;zu wenig belegt (3 Punkte)
 Kundan;Substantiv;WB:Q6444285;;91;F6;zu wenig belegt (3 Punkte)
@@ -139442,6 +139536,7 @@ Kurvimeter;Substantiv;WA:Q1794385,WB:Q1794385;;140;F7;nur aus Artikelnamen, Klas
 Kurvimetrie;Substantiv;WD:L1433309;;;F8;Stufe 2: Fachwort für Kurvenmessung
 kurvisch;Adjektiv;WD:L905059;;;F8;Stufe 1: ungebräuchliche Bildung zu Kurve
 Kurvung;Substantiv;RG;-ung: kurven;587;F8;Stufe 4: seltene Ableitung auf -ung
+kurz;Unveränderlich;TM,GW,WB:Q16042695,ND:7501708-8;;1474213;F12;gleiche Bedeutung wie kurz (Adjektiv)
 Kurzanalyse;Substantiv;ND:4166230-1;;4946;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Kurzanfrage;Substantiv;TM,GW;;90;F8;Stufe 2: einfach eine kurze Anfrage
 Kurzanimation;Substantiv;TM;;;F6;zu wenig belegt (1 Punkte)
@@ -139656,6 +139751,7 @@ Kushum;Substantiv;WA:Q1794559;;;F6;zu wenig belegt (2 Punkte)
 Kusi;Substantiv;WB:Q15824720;;409;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Kusinchen;Substantiv;GW;;601;F8;Stufe 4: Verkleinerungsform von Kusine
 Kuspidalpunkt;Substantiv;ND:4140059-8;;41;F6;zu wenig belegt (2 Punkte)
+Kuß;Substantiv;WD:L226874;;118487;F12;gleiche Bedeutung wie Kuss (Substantiv)
 Kussanga;Substantiv;WA:Q67175484;;;F6;zu wenig belegt (2 Punkte)
 Kussfieber;Substantiv;WB:Q207367;;;F6;zu wenig belegt (2 Punkte)
 Kussfreiheit;Substantiv;WD:L852318;;41;F8;Stufe 2: Einzelfallbildung aus Kuss und Freiheit
@@ -140704,6 +140800,8 @@ Küstrin;Substantiv;GW;;16193;F8;Stufe 1: Name einer Stadt an der Oder
 Küter;Substantiv;WB:Q329737;;1452;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Kütt;Substantiv;WB:Q1337073;;500;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Küvelage;Substantiv;WD:L1433467,GW,WA:Q1797426;;19;F8;Stufe 2: Spezialwort des Bergbaus für Schachtausbau
+la;Ton- und Buchstabenname;RG,GW,WB:Q66725596,ND:1155559576;geschlossene Wortart;714262;F12;gleiche Bedeutung wie La (Substantiv)
+la;Unveränderlich;WD:L411025;;714262;F12;gleiche Bedeutung wie La (Substantiv)
 Laabla;Substantiv;GW,WB:Q23004;;;F8;Stufe 3: unbekannt
 Laabs;Substantiv;ND:4750897-8;;4347;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Laachit;Substantiv;WB:Q19860925;;;F6;zu wenig belegt (2 Punkte)
@@ -147493,6 +147591,7 @@ Liköressenz;Substantiv;WD:L868206;;18;F8;Stufe 3: Essenz zur Likörherstellung,
 Likörfabrik;Substantiv;TM,WD:L868605,GW,WB:Q128184882;;2043;F8;Stufe 4: einfach eine Fabrik für Likör
 Likörfabrikant;Substantiv;WB:Q128185040;;489;F6;zu wenig belegt (3 Punkte)
 Likörflasche;Substantiv;WD:L868318,GW;;1534;F8;Stufe 4: einfach eine Flasche für Likör
+lila;Unveränderlich;TM,GW,WB:Q27790873;;102016;F12;gleiche Bedeutung wie lila (Adjektiv)
 Lilablassblau;Substantiv;WB:Q1602687;;59;F6;zu wenig belegt (2 Punkte)
 Lilaea;Substantiv;ND:1242676805;;55;F6;zu wenig belegt (3 Punkte)
 Lilaeaceae;Substantiv;ND:1242676805;;;F4;lateinischer Name einer Tier- oder Pflanzengruppe
@@ -148566,6 +148665,7 @@ liv;Adjektiv;ND:4332022-3;;6784;F3;kurzes Wort ohne Prüfung
 Lival;Substantiv;WA:Q1346489,WB:Q1346489;;;F6;zu wenig belegt (3 Punkte)
 Livarot;Substantiv;WB:Q1144668;;331;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Live;Substantiv;GW,WA:Q690126,WB:Q690126;;111290;F8;Stufe 3: eigentlich Adverb live, kein übliches Substantiv
+live;Unveränderlich;TM,GW;;163647;F12;gleiche Bedeutung wie live (Adjektiv)
 Livecd;Substantiv;WB:Q215552;;;F6;zu wenig belegt (2 Punkte)
 Livefotografie;Substantiv;WD:L775513;;;F8;Stufe 2: frei gebildete Verbindung ohne Belege
 Livegig;Substantiv;WD:L1434108;;;F8;Stufe 3: szenesprachliche Doppelung ohne Belege
@@ -148943,6 +149043,7 @@ Logitmodell;Substantiv;WB:Q1132755;;402;F6;zu wenig belegt (3 Punkte)
 Logivox;Substantiv;WB:Q10568850;;;F6;zu wenig belegt (2 Punkte)
 Logmadur;Substantiv;WB:Q1000921;;;F6;zu wenig belegt (2 Punkte)
 lognormal;Adjektiv;BU;log+normal;794;F8;Stufe 4: Spezialadjektiv der Statistik
+logo;Unveränderlich;GW;;11507;F12;gleiche Bedeutung wie logo (Adjektiv)
 Logografie;Substantiv;WD:L759455,GW,WA:Q3953107,WB:Q3953107,ND:1204491240;;45;F8;Stufe 4: Schrift mit Wortzeichen, sprachwissenschaftlich
 logographisch;Adjektiv;GW;;632;F8;Stufe 4: Fachadjektiv zu Wortschriftzeichen
 Logogriphe;Substantiv;GW;;68;F8;Stufe 2: Mehrzahl von Logogriph
@@ -151159,6 +151260,7 @@ Löseschlüssel;Substantiv;WB:Q1056166;;363;F6;zu wenig belegt (3 Punkte)
 Lösestunde;Substantiv;WA:Q19971758;;18;F6;zu wenig belegt (3 Punkte)
 Lösezeit;Substantiv;TM,GW;;153;F8;Stufe 2: durchsichtige Bildung, selten
 Löskaffee;Substantiv;WB:Q858049;;417;F7;nur aus Artikelnamen, Klassen oder Normdatei
+Löß;Substantiv;TM,WD:L852012,GW;;12999;F12;gleiche Bedeutung wie Löss (Substantiv)
 Lössablagerung;Substantiv;WD:L851728;;55;F8;Stufe 3: einfach Ablagerung von Löss
 Lößablagerung;Substantiv;WD:L851729;;301;F8;Stufe 4: Ablagerung von Löß, durchsichtig
 lössbedeckt;Adjektiv;TM,GW;;;F8;Stufe 2: einfach mit Löss bedeckt
@@ -153281,6 +153383,7 @@ Mampruli;Substantiv;WB:Q35804;;;F6;zu wenig belegt (2 Punkte)
 Mamuju;Substantiv;WB:Q6746004;;;F6;zu wenig belegt (2 Punkte)
 Mamuschka;Substantiv;WB:Q17297;;575;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Mamutel;Substantiv;WB:Q2291335;;;F6;zu wenig belegt (2 Punkte)
+man;Unveränderlich;WD:L409400;;1717293;F12;gleiche Bedeutung wie man (Pronomen)
 manag;Unveränderlich;GW;;750;F8;Stufe 1: verkürzte Form von managen
 Managarm;Substantiv;WA:Q1888599;;187;F7;nur aus Artikelnamen, Klassen oder Normdatei
 management;Adjektiv;ND:4530537-7;;99625;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -155257,6 +155360,7 @@ Masowisch;Substantiv;RG;Sprache;33;F8;Stufe 2: polnischer Dialekt, kaum bekannt
 Masque;Substantiv;WB:Q2207959,ND:4169024-2;;4993;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Masquerading;Substantiv;TM,GW;;342;F8;Stufe 2: englischer Fachausdruck der Netzwerktechnik
 Masrit;Substantiv;ND:1032531479;;;F6;zu wenig belegt (2 Punkte)
+Mass;Substantiv;WD:L932878;;215380;F12;gleiche Bedeutung wie Maß (Substantiv)
 Maßabweichung;Substantiv;ND:4489301-2;;866;F6;zu wenig belegt (3 Punkte)
 Massada;Substantiv;BU;mass+ada;2776;F8;Stufe 1: Name einer Festung in Israel
 Massagefunktion;Substantiv;WD:L805654;;627;F8;Stufe 2: durchsichtig, Funktion zum Massieren
@@ -157164,6 +157268,7 @@ Mehlspeisteller;Substantiv;WD:L919883;;35;F8;Stufe 4: Teller für Mehlspeisen, f
 Mehltaubefall;Substantiv;BU;mehltau+befall;1078;F6;zu wenig belegt (3 Punkte)
 Mehlteig;Substantiv;TM;;802;F8;Stufe 4: einfach ein Teig aus Mehl
 mehlweiß;Adjektiv;BU;mehl+weiß;258;F8;Stufe 4: Farbvergleich, frei gebildet und selten
+mehr;Adjektiv;GW;;1748391;F12;gleiche Bedeutung wie mehr (Unveränderlich)
 Mehrabsatz;Substantiv;WD:L861968;;1558;F8;Stufe 4: kaufmännisch für zusätzlichen Absatz, durchsichtig
 Mehrachsigkeit;Substantiv;ND:4425343-6;;601;F6;zu wenig belegt (3 Punkte)
 Mehrarmroboter;Substantiv;ND:4234433-5;;63;F6;zu wenig belegt (2 Punkte)
@@ -157374,6 +157479,7 @@ Meilwald;Substantiv;WA:Q56641586;;117;F7;nur aus Artikelnamen, Klassen oder Norm
 Meimechit;Substantiv;WA:Q3422528,WB:Q3422528;;;F6;zu wenig belegt (3 Punkte)
 Meimel;Substantiv;GW;;;F8;Stufe 3: unbekannt
 meimeln;Unveränderlich;GW;;;F8;Stufe 1: unbekannt, ohne Belege in Büchern
+mein;Unveränderlich;WD:L411088;;1119255;F12;gleiche Bedeutung wie mein (Pronomen)
 Meinerzhag;Substantiv;GW;;;F8;Stufe 0: verstümmelter Ortsname Meinerzhagen
 Meingote;Substantiv;WA:Q31837484;;41;F6;zu wenig belegt (3 Punkte)
 Meinheit;Substantiv;WA:Q1918099;;712;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -160168,6 +160274,8 @@ mhm;Unveränderlich;WD:L496556;;8246;F3;kurzes Wort ohne Prüfung
 mhmm;Unveränderlich;WD:L496557;;543;F8;Stufe 3: Schreibvariante des Lautes mhm
 Mho;Substantiv;WA:Q14850704;;122;F3;kurzes Wort ohne Prüfung
 Mhrt;Substantiv;WB:Q18312197;;19;F2;Kürzel ohne Selbstlaut
+mi;Ton- und Buchstabenname;RG,GW,ND:1272566188;geschlossene Wortart;160491;F12;gleiche Bedeutung wie Mi (Substantiv)
+mi;Unveränderlich;WD:L411026;;160491;F12;gleiche Bedeutung wie Mi (Substantiv)
 Miai;Substantiv;WB:Q788010;;111;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Mian;Substantiv;WB:Q11157904;;1713;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Mianguan;Substantiv;WB:Q11157904;;;F6;zu wenig belegt (2 Punkte)
@@ -160191,6 +160299,7 @@ Miassit;Substantiv;GW,WA:Q1414958,WB:Q1414958;;;F8;Stufe 1: seltenes Mineral, nu
 Miassite;Substantiv;GW;;;F8;Stufe 0: seltenes Mineral, Mehrzahl oder englische Form
 Miasteczko;Substantiv;WB:Q3374262;;195;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Miat;Substantiv;WB:Q18302673;;121;F7;nur aus Artikelnamen, Klassen oder Normdatei
+miau;Unveränderlich;TM,WD:L496541,GW,WB:Q3307942;;3507;F12;gleiche Bedeutung wie Miau (Substantiv)
 Mibefradil;Substantiv;ND:4502045-0;;199;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Mic;Substantiv;WB:Q46384;;5114;F3;kurzes Wort ohne Prüfung
 Micafungin;Substantiv;WB:Q6827850,ND:1046979116;;297;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -161657,6 +161766,7 @@ Mingvase;Substantiv;WB:Q1074328;;212;F7;nur aus Artikelnamen, Klassen oder Normd
 Mingzeit;Substantiv;ND:4101004-8;;636;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Minhag;Substantiv;WB:Q1628649;;810;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Minhwa;Substantiv;WA:Q204791,WB:Q204791;;;F6;zu wenig belegt (3 Punkte)
+mini;Unveränderlich;GW;;22118;F12;gleiche Bedeutung wie mini (Adjektiv)
 Minialbum;Substantiv;WB:Q107154516;;78;F6;zu wenig belegt (3 Punkte)
 Miniatugefäß;Substantiv;WB:Q66659451;;;F6;zu wenig belegt (1 Punkte)
 Miniatugröße;Substantiv;WB:Q16042592;;;F6;zu wenig belegt (1 Punkte)
@@ -164236,6 +164346,8 @@ Monkeypox;Substantiv;WB:Q382370;;53;F6;zu wenig belegt (3 Punkte)
 Monkstrap;Substantiv;WA:Q963623,WB:Q963623;;;F6;zu wenig belegt (3 Punkte)
 Monnemerisch;Substantiv;WB:Q1890682;;;F6;zu wenig belegt (1 Punkte)
 Monnina;Substantiv;ND:7607537-0;;58;F6;zu wenig belegt (3 Punkte)
+mono;Adjektiv;WD:L1446681,GW;;32532;F12;gleiche Bedeutung wie Mono (Substantiv)
+mono;Unveränderlich;TM,GW;;32532;F12;gleiche Bedeutung wie Mono (Substantiv)
 Monoamin;Substantiv;WA:Q420225,WB:Q420225,ND:4127910-4;;1358;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Monoaminoxidase;Substantiv;WB:Q410867,ND:4137008-9;;2532;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Monoaminoxydase;Substantiv;ND:4137008-9;;747;F6;zu wenig belegt (2 Punkte)
@@ -167233,6 +167345,7 @@ Mwejrik;Substantiv;WA:Q27576966;;;F6;zu wenig belegt (2 Punkte)
 Mwerlap;Substantiv;WB:Q3331115;;;F6;zu wenig belegt (2 Punkte)
 Mwst;Substantiv;WB:Q128635;;3744;F2;Kürzel ohne Selbstlaut
 Mxg;Substantiv;WA:Q1956295;;;F2;Kürzel ohne Selbstlaut
+My;Ton- und Buchstabenname;RG,WD:L923109;geschlossene Wortart;128200;F12;gleiche Bedeutung wie My (Substantiv)
 Myadm;Substantiv;WB:Q18256901;;;F6;zu wenig belegt (2 Punkte)
 Myanmar;Substantiv;ND:4226068-1;;12528;F1;Eigenname
 Myanmars;Substantiv;GW;;1201;F8;Stufe 0: Genitiv des Ländernamens Myanmar
@@ -169338,6 +169451,7 @@ Nagualismus;Substantiv;WD:L769487,GW,WA:Q1963633,ND:4326946-1;;284;F8;Stufe 4: e
 Nagware;Substantiv;WA:Q1195197,WB:Q1195197;;;F6;zu wenig belegt (3 Punkte)
 Nagyagit;Substantiv;WB:Q213131;;108;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Nagyágit;Substantiv;WA:Q213131,WB:Q213131;;;F6;zu wenig belegt (3 Punkte)
+nah;Unveränderlich;WD:L1141749;;572984;F12;gleiche Bedeutung wie nah (Adjektiv)
 Nahali;Substantiv;WB:Q33361;;36;F6;zu wenig belegt (3 Punkte)
 Nahan;Substantiv;ND:4168058-3;;183;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Nahanarvalen;Substantiv;WB:Q1963646;;108;F6;zu wenig belegt (3 Punkte)
@@ -169354,6 +169468,7 @@ Nahbeziehung;Substantiv;BU;nah+beziehung;1140;F6;zu wenig belegt (3 Punkte)
 Nahblick;Substantiv;BU;nah+blick;1303;F8;Stufe 4: einfach Blick aus der Nähe
 Nahcolith;Substantiv;WA:Q1063298;;19;F6;zu wenig belegt (3 Punkte)
 Nahda;Substantiv;WA:Q1520921;;927;F7;nur aus Artikelnamen, Klassen oder Normdatei
+nahe;Unveränderlich;TM,WD:L410397,GW;;1261844;F12;gleiche Bedeutung wie nahe (Adjektiv)
 Nahebeziehung;Substantiv;BU;nahe+beziehung;1076;F6;zu wenig belegt (3 Punkte)
 nahebleiben;Verb;BU;nahe+bleiben;488;F8;Stufe 4: frei gebildete Verbindung aus nahe und bleiben
 Naheffekt;Substantiv;GW,ND:4176049-9;;96;F8;Stufe 3: wenig bekannter Ausdruck der Tontechnik
@@ -170147,6 +170262,7 @@ Nasopharynx;Substantiv;WA:Q552082,WB:Q552082,ND:4171188-9;;4163;F7;nur aus Artik
 Nasp;Substantiv;WB:Q18256903;;;F6;zu wenig belegt (2 Punkte)
 Nasr;Substantiv;WB:Q4045065;;8745;F1;Eigenname
 Nasrani;Substantiv;WB:Q648601;;210;F7;nur aus Artikelnamen, Klassen oder Normdatei
+naß;Adjektiv;WD:L495173;;93743;F12;gleiche Bedeutung wie nass (Adjektiv)
 Nassabbau;Substantiv;ND:7609085-1;;92;F6;zu wenig belegt (3 Punkte)
 Nassabrieb;Substantiv;ND:7568850-5;;;F6;zu wenig belegt (2 Punkte)
 Nassabscheider;Substantiv;ND:4171194-4;;236;F6;zu wenig belegt (3 Punkte)
@@ -171411,6 +171527,7 @@ Neigungswert;Substantiv;TM,GW;;129;F8;Stufe 2: technischer Wert der Neigung
 Neigungszeiger;Substantiv;WA:Q10571060,WB:Q10571060;;51;F6;zu wenig belegt (3 Punkte)
 Neigungszug;Substantiv;ND:4346934-6;;;F6;zu wenig belegt (1 Punkte)
 Neijia;Substantiv;WB:Q1663990;;;F6;zu wenig belegt (2 Punkte)
+nein;Unveränderlich;TM,WD:L33055,GW,WB:Q1814990;;748543;F12;gleiche Bedeutung wie Nein (Substantiv)
 Neinerln;Substantiv;GW;;;F8;Stufe 3: österreichisches Kartenspiel, kaum belegt
 Neinsage;Substantiv;TM,GW;;197;F8;Stufe 2: ungebräuchliche Ableitung, üblich ist Neinsager
 Neipperg;Substantiv;ND:1035063603;;3992;F1;Eigenname
@@ -172655,6 +172772,8 @@ Neumuslim;Substantiv;WB:Q963251;;36;F6;zu wenig belegt (3 Punkte)
 Neumutation;Substantiv;BU;neu+mutation;1241;F6;zu wenig belegt (3 Punkte)
 Neumärkisch;Substantiv;WB:Q4324462;;30;F6;zu wenig belegt (2 Punkte)
 Neumünster;Substantiv;GW;;53822;F1;Eigenname
+Neun;Zahl;RG,GW;geschlossene Wortart;212948;F12;gleiche Bedeutung wie Neun (Substantiv)
+neun;Unveränderlich;WD:L347809;;831570;F12;gleiche Bedeutung wie neun (Zahl)
 Neunakter;Substantiv;WB:Q421744;;;F6;zu wenig belegt (2 Punkte)
 Neunaugenzopf;Substantiv;WB:Q1633711;;;F6;zu wenig belegt (1 Punkte)
 neunbändig;Adjektiv;WD:L875043;;43;F8;Stufe 4: durchsichtige Zahlbildung, selten gebraucht
@@ -175428,6 +175547,7 @@ Nostocale;Substantiv;WA:Q959143,WB:Q959143,ND:7726603-1;;;F7;nur aus Artikelname
 Nostrada;Substantiv;WA:Q55524966;;29;F6;zu wenig belegt (3 Punkte)
 Nostratisch;Substantiv;WB:Q276314;;187;F6;zu wenig belegt (3 Punkte)
 Nostrin;Substantiv;WB:Q18302576;;;F6;zu wenig belegt (2 Punkte)
+not;Adjektiv;WD:L587864;;482093;F12;gleiche Bedeutung wie not (Unveränderlich)
 Notabel;Substantiv;WB:Q705069;;430;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Notabgabe;Substantiv;TM;;200;F8;Stufe 3: selten, Abgabe in Notzeiten
 notabschalten;Verb;WD:L846697;;;F8;Stufe 3: technische Verbbildung zu Notabschaltung
@@ -176037,6 +176157,9 @@ Nuktawiyya;Substantiv;ND:1194469019;;;F6;zu wenig belegt (2 Punkte)
 Nukundamit;Substantiv;WA:Q3879312,WB:Q3879312;;;F6;zu wenig belegt (3 Punkte)
 Nukuoro;Substantiv;WB:Q2635961;;154;F1;Eigenname
 Nuldener;Substantiv;ND:117491842X;;;F6;zu wenig belegt (2 Punkte)
+Null;Zahl;RG,GW,WB:Q543287;geschlossene Wortart;415797;F12;gleiche Bedeutung wie Null (Substantiv)
+null;Adjektiv;WD:L468414;;251668;F12;gleiche Bedeutung wie null (Zahl)
+null;Unveränderlich;TM,WD:L468413,GW,WB:Q543287;;251668;F12;gleiche Bedeutung wie null (Zahl)
 Nullabgleich;Substantiv;BU;null+abgleich;1727;F6;zu wenig belegt (3 Punkte)
 Nullableitung;Substantiv;GW,WB:Q1783534;;618;F8;Stufe 3: sprachwissenschaftlicher Fachbegriff
 Nullacht;Substantiv;WD:L757484;;347;F8;Stufe 4: Bezeichnung einer Pistole, sonst Wortteil
@@ -176421,6 +176544,7 @@ Nuyorican;Substantiv;WB:Q7070687;;218;F7;nur aus Artikelnamen, Klassen oder Norm
 Nvl;Substantiv;WB:Q18262548;;40;F2;Kürzel ohne Selbstlaut
 Nway;Substantiv;WB:Q366052;;;F6;zu wenig belegt (2 Punkte)
 Nxn;Substantiv;WB:Q18252756;;22;F2;Kürzel ohne Selbstlaut
+Ny;Ton- und Buchstabenname;RG,WD:L927889;geschlossene Wortart;14648;F12;gleiche Bedeutung wie Ny (Substantiv)
 Nya;Substantiv;WB:Q31842065;;3060;F3;kurzes Wort ohne Prüfung
 Nyabole;Substantiv;ND:7523937-1;;;F6;zu wenig belegt (2 Punkte)
 Nyabwa;Substantiv;WB:Q33664;;;F6;zu wenig belegt (2 Punkte)
@@ -177881,6 +178005,7 @@ Ogonek;Substantiv;GW,WA:Q684050,WB:Q684050;;1172;F8;Stufe 4: diakritisches Zeich
 Ogronios;Substantiv;WB:Q3349829;;;F6;zu wenig belegt (2 Punkte)
 Ogt;Substantiv;WB:Q24139697;;57;F3;kurzes Wort ohne Prüfung
 Ogura;Substantiv;WB:Q1140464;;1189;F7;nur aus Artikelnamen, Klassen oder Normdatei
+Oh;Substantiv;WD:L591176,GW;;464584;F12;gleiche Bedeutung wie oh (Unveränderlich)
 Ohagi;Substantiv;WA:Q1372354,WB:Q1372354;;;F6;zu wenig belegt (3 Punkte)
 Ohaguro;Substantiv;WA:Q2016382,WB:Q2016382,ND:7585549-5;;;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Oheime;Substantiv;GW;;5542;F5;Form von Oheim
@@ -178024,6 +178149,7 @@ Okanin;Substantiv;WB:Q7081816;;;F6;zu wenig belegt (2 Punkte)
 Okara;Substantiv;WB:Q917043;;352;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Okarinaspiel;Substantiv;ND:4677307-1;;21;F6;zu wenig belegt (2 Punkte)
 Okashi;Substantiv;WB:Q1063096;;49;F6;zu wenig belegt (3 Punkte)
+okay;Unveränderlich;TM,WD:L410996,GW,ND:4699958-9;;185945;F12;gleiche Bedeutung wie okay (Adjektiv)
 Okayamalith;Substantiv;WB:Q3881333;;;F6;zu wenig belegt (1 Punkte)
 Okayu;Substantiv;WB:Q878624;;;F6;zu wenig belegt (2 Punkte)
 Okazu;Substantiv;WA:Q1504580,WB:Q1504580;;;F6;zu wenig belegt (3 Punkte)
@@ -178372,6 +178498,7 @@ Olistostrom;Substantiv;ND:4584283-8;;66;F6;zu wenig belegt (2 Punkte)
 Olithena;Substantiv;WB:Q116698541;;;F6;zu wenig belegt (2 Punkte)
 Olitätenhändler;Substantiv;WB:Q999419;;119;F6;zu wenig belegt (2 Punkte)
 Olitätenträger;Substantiv;WB:Q98162569;;;F6;zu wenig belegt (1 Punkte)
+oliv;Unveränderlich;TM,GW;;6002;F12;gleiche Bedeutung wie oliv (Adjektiv)
 Oliva;Substantiv;ND:4212478-5;;18599;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Olivacin;Substantiv;ND:4385832-6;;;F6;zu wenig belegt (2 Punkte)
 Olivenbauer;Substantiv;WD:L1436092;;369;F8;Stufe 4: Bauer, der Oliven anbaut
@@ -178416,6 +178543,7 @@ Olivomycine;Substantiv;ND:4412299-8;;;F6;zu wenig belegt (1 Punkte)
 Olivose;Substantiv;WA:Q83097275,WB:Q83097275;;;F6;zu wenig belegt (3 Punkte)
 Olkhonskit;Substantiv;WB:Q3881885;;;F6;zu wenig belegt (2 Punkte)
 Olla;Substantiv;WB:Q498753;;3635;F7;nur aus Artikelnamen, Klassen oder Normdatei
+olle;Unveränderlich;TM,GW;;34991;F12;gleiche Bedeutung wie oll (Adjektiv)
 Ollechsbirne;Substantiv;WB:Q15868000;;;F6;zu wenig belegt (1 Punkte)
 Oller;Substantiv;GW;;4096;F5;Form von oll
 Ollerloh;Substantiv;WA:Q1605364;;;F6;zu wenig belegt (2 Punkte)
@@ -181141,6 +181269,7 @@ Ouroboros;Substantiv;ND:4572660-7;;1760;F7;nur aus Artikelnamen, Klassen oder No
 Oursinit;Substantiv;WA:Q2905281,WB:Q2905281;;;F6;zu wenig belegt (3 Punkte)
 Ousia;Substantiv;WA:Q1411075,WB:Q139384221,ND:4044213-5;;2141;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Ousiologie;Substantiv;WA:Q56317499;;149;F7;nur aus Artikelnamen, Klassen oder Normdatei
+out;Unveränderlich;WD:L491212,GW,ND:4527229-3;;290751;F12;gleiche Bedeutung wie out (Adjektiv)
 Outcome;Substantiv;WA:Q1533480;;20982;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Outcross;Substantiv;WB:Q779009;;45;F6;zu wenig belegt (3 Punkte)
 Outdoorkleidung;Substantiv;WB:Q2041911;;531;F6;zu wenig belegt (2 Punkte)
@@ -181730,6 +181859,7 @@ Paalstab;Substantiv;WB:Q3888353;;28;F6;zu wenig belegt (3 Punkte)
 Paamba;Substantiv;WA:Q1487853,WB:Q1487853;;;F6;zu wenig belegt (3 Punkte)
 Paan;Substantiv;WB:Q159532;;1007;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Paap;Substantiv;WB:Q2340840;;1181;F7;nur aus Artikelnamen, Klassen oder Normdatei
+paar;Unveränderlich;WD:L594391;;958181;F12;gleiche Bedeutung wie paar (Adjektiv)
 Paarassoziation;Substantiv;ND:4123897-7;;78;F6;zu wenig belegt (1 Punkte)
 Paarbecken;Substantiv;WA:Q2045021,WB:Q2045021;;;F6;zu wenig belegt (3 Punkte)
 Paarberatung;Substantiv;ND:4139068-4;;2921;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -181979,6 +182109,7 @@ Pagodit;Substantiv;ND:4210006-9;;16;F6;zu wenig belegt (3 Punkte)
 Pagpag;Substantiv;WA:Q7124456;;;F6;zu wenig belegt (2 Punkte)
 Paguridae;Substantiv;ND:4151406-3;;112;F4;lateinischer Name einer Tier- oder Pflanzengruppe
 Pagus;Substantiv;WA:Q1436282,ND:4135234-8;;2943;F7;nur aus Artikelnamen, Klassen oder Normdatei
+pah;Unveränderlich;WD:L496597,GW;;11990;F12;gleiche Bedeutung wie Pah (Substantiv)
 Paharimalerei;Substantiv;ND:4310209-8;;;F6;zu wenig belegt (1 Punkte)
 Pahasapait;Substantiv;WB:Q3888983;;;F6;zu wenig belegt (2 Punkte)
 Pahlawi;Substantiv;WB:Q32063;;1457;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -185071,6 +185202,8 @@ Patrouillenlauf;Substantiv;ND:7527980-0;;119;F6;zu wenig belegt (2 Punkte)
 Patrouillenritt;Substantiv;WD:L892128;;695;F8;Stufe 4: durchsichtige militärische Zusammensetzung
 Patsai;Substantiv;ND:7500602-9;;;F6;zu wenig belegt (2 Punkte)
 Patsas;Substantiv;WB:Q13044059;;44;F6;zu wenig belegt (3 Punkte)
+patt;Adjektiv;WD:L1446892;;1292;F12;gleiche Bedeutung wie Patt (Substantiv)
+patt;Unveränderlich;GW;;1292;F12;gleiche Bedeutung wie Patt (Substantiv)
 Pattachitra;Substantiv;ND:1250361028;;;F6;zu wenig belegt (1 Punkte)
 Pattala;Substantiv;WB:Q17068242;;169;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Pattamar;Substantiv;WA:Q1753081,WB:Q1753081;;;F6;zu wenig belegt (3 Punkte)
@@ -188064,6 +188197,7 @@ Pfründerinne;Substantiv;GW;;;F8;Stufe 0: fehlerhafte Schreibung von Pfründerin
 Pfründung;Substantiv;WA:Q1725078;;;F6;zu wenig belegt (2 Punkte)
 Pfuhlschnepfe;Substantiv;ND:4783611-8;;458;F6;zu wenig belegt (3 Punkte)
 Pfuhlteich;Substantiv;WB:Q134546340;;;F6;zu wenig belegt (2 Punkte)
+pfui;Unveränderlich;WD:L496598,GW;;25773;F12;gleiche Bedeutung wie Pfui (Substantiv)
 Pfullingen;Substantiv;ND:4557995-7;;35760;F1;Eigenname
 Pfundabwertung;Substantiv;TM,GW;;1230;F8;Stufe 3: einfach die Abwertung des Pfunds
 Pfundapfel;Substantiv;WB:Q2130056;;17;F6;zu wenig belegt (3 Punkte)
@@ -188617,6 +188751,7 @@ Pherekrateus;Substantiv;WA:Q12901484;;275;F6;zu wenig belegt (3 Punkte)
 Pheromonfall;Substantiv;WB:Q3389612,ND:4273313-3;;;F5;falsche Grundform von Pheromonfalle
 Phex;Substantiv;WB:Q14913441;;265;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Phgdh;Substantiv;WB:Q18298516;;;F2;Kürzel ohne Selbstlaut
+Phi;Ton- und Buchstabenname;RG,WD:L920856,GW;geschlossene Wortart;30043;F12;gleiche Bedeutung wie Phi (Substantiv)
 Phialidus;Substantiv;WA:Q3378725;;;F6;zu wenig belegt (2 Punkte)
 Phialophora;Substantiv;ND:4691886-3;;530;F6;zu wenig belegt (3 Punkte)
 Phicometer;Substantiv;WA:Q2085577;;;F6;zu wenig belegt (2 Punkte)
@@ -189535,6 +189670,7 @@ Phönizianismus;Substantiv;WA:Q2006421,WB:Q2006421;;;F6;zu wenig belegt (2 Punkt
 Phönizien;Substantiv;WA:Q41642;;9601;F1;Eigenname
 Phönizierinne;Substantiv;GW;;;F8;Stufe 0: Schreibfehler für Phönizierin
 Phönizisch;Substantiv;WB:Q36734;;1406;F7;nur aus Artikelnamen, Klassen oder Normdatei
+Pi;Ton- und Buchstabenname;RG,WD:L619211;geschlossene Wortart;52739;F12;gleiche Bedeutung wie Pi (Substantiv)
 Piabina;Substantiv;ND:4708768-7;;;F6;zu wenig belegt (2 Punkte)
 Piacentine;Substantiv;ND:1193209544;;41;F6;zu wenig belegt (3 Punkte)
 Piacentino;Substantiv;WB:Q26701923;;526;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -189711,6 +189847,7 @@ Piemonteser;Substantiv;ND:4367951-1;;3207;F7;nur aus Artikelnamen, Klassen oder 
 Piemontesische;Substantiv;GW;;805;F5;Form von piemontesisch
 Piemontit;Substantiv;WA:Q425187,WB:Q425187;;179;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Piëmontit;Substantiv;WB:Q425187;;;F6;zu wenig belegt (2 Punkte)
+piep;Unveränderlich;TM,WD:L496666,GW;;7000;F12;gleiche Bedeutung wie Piep (Substantiv)
 Piepenstock;Substantiv;BU;piepen+stock;1024;F6;zu wenig belegt (3 Punkte)
 Piephacke;Substantiv;WB:Q1492264;;195;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Piepi;Substantiv;WB:Q1307681;;38;F6;zu wenig belegt (3 Punkte)
@@ -189879,6 +190016,7 @@ Pikromerit;Substantiv;WA:Q3902692,WB:Q3902692;;;F6;zu wenig belegt (3 Punkte)
 Pikrosalvin;Substantiv;ND:4425344-8;;35;F6;zu wenig belegt (2 Punkte)
 Pikrotoxin;Substantiv;WD:L764499,WB:Q416602,ND:4174686-7;;554;F8;Stufe 3: pflanzlicher Giftstoff, nur Fachleuten bekannt
 Pikrylchlorid;Substantiv;WB:Q2453531;;171;F6;zu wenig belegt (3 Punkte)
+piks;Unveränderlich;WD:L496672;;143;F12;gleiche Bedeutung wie Piks (Substantiv)
 Piktisch;Substantiv;WB:Q856383;;121;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Piktoralismus;Substantiv;ND:4421028-0;;176;F6;zu wenig belegt (3 Punkte)
 Piktorialismus;Substantiv;WA:Q851869,ND:4421028-0;;390;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -190229,6 +190367,7 @@ Pinienwäldchen;Substantiv;RG;-chen: Pinienwald;1598;F8;Stufe 3: Verkleinerung v
 Pinifolsäure;Substantiv;WB:Q104253487;;;F6;zu wenig belegt (1 Punkte)
 Pinisi;Substantiv;WA:Q538882,WB:Q538882;;51;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Pinji;Substantiv;WB:Q36296;;;F6;zu wenig belegt (2 Punkte)
+pink;Unveränderlich;TM,GW;;25275;F12;gleiche Bedeutung wie pink (Adjektiv)
 Pinkas;Substantiv;WA:Q2095829;;3021;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Pinkeisen;Substantiv;GW;;27;F8;Stufe 2: unbekannt
 Pinkelfahrt;Substantiv;ND:4212396-3;;37;F6;zu wenig belegt (2 Punkte)
@@ -198421,6 +198560,7 @@ Pseudozyanose;Substantiv;WA:Q1521291;;125;F6;zu wenig belegt (3 Punkte)
 Pseudozyste;Substantiv;WB:Q193211,ND:4253956-0;;1736;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Pseuduvaria;Substantiv;ND:1034342614;;;F6;zu wenig belegt (1 Punkte)
 Pseurotine;Substantiv;ND:4176168-6;;;F6;zu wenig belegt (2 Punkte)
+Psi;Ton- und Buchstabenname;RG,WD:L924592;geschlossene Wortart;9705;F12;gleiche Bedeutung wie Psi (Substantiv)
 Psiana;Substantiv;WB:Q199502;;;F6;zu wenig belegt (2 Punkte)
 Psiau;Substantiv;WB:Q16554490;;;F6;zu wenig belegt (2 Punkte)
 Psiaugon;Substantiv;WB:Q16577854;;;F6;zu wenig belegt (2 Punkte)
@@ -202679,6 +202819,7 @@ Raspit;Substantiv;WA:Q3930415,WB:Q3930415;;28;F7;nur aus Artikelnamen, Klassen o
 Rasputin;Substantiv;BU;ras+putin;11201;F8;Stufe 1: Name des russischen Wanderpredigers
 Rasputiza;Substantiv;WA:Q745709,WB:Q745709;;117;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Rasquachismo;Substantiv;ND:1299506518;;;F6;zu wenig belegt (1 Punkte)
+raß;Adjektiv;WD:L764552;;466;F12;gleiche Bedeutung wie rass (Adjektiv)
 rassebedingt;Adjektiv;BU;rasse+bedingt;578;F6;zu wenig belegt (3 Punkte)
 Rassebegriff;Substantiv;BU;rasse+begriff;3252;F6;zu wenig belegt (3 Punkte)
 Rasseforscher;Substantiv;WB:Q16755977;;1005;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -203555,6 +203696,7 @@ Rbsn;Substantiv;WB:Q18269233;;;F2;Kürzel ohne Selbstlaut
 Rcon;Substantiv;WB:Q1407413;;22;F6;zu wenig belegt (3 Punkte)
 Rcvrn;Substantiv;WB:Q18253696;;;F2;Kürzel ohne Selbstlaut
 Rdx;Substantiv;WB:Q18253700;;19;F2;Kürzel ohne Selbstlaut
+re;Unveränderlich;WD:L411029;;373022;F12;gleiche Bedeutung wie re (Ton- und Buchstabenname)
 Reacher;Substantiv;WB:Q2134517;;220;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Reachstacker;Substantiv;WA:Q1751369,WB:Q1751369;;64;F6;zu wenig belegt (3 Punkte)
 Reactable;Substantiv;WB:Q2473977;;;F6;zu wenig belegt (2 Punkte)
@@ -208010,6 +208152,7 @@ Rhizopus;Substantiv;ND:4285993-1;;1778;F7;nur aus Artikelnamen, Klassen oder Nor
 Rhizotom;Substantiv;WA:Q2148160;;42;F6;zu wenig belegt (3 Punkte)
 Rhizotrogus;Substantiv;ND:4622140-2;;113;F6;zu wenig belegt (3 Punkte)
 Rhizotron;Substantiv;WA:Q7320787,ND:4455177-0;;43;F7;nur aus Artikelnamen, Klassen oder Normdatei
+Rho;Ton- und Buchstabenname;RG,WD:L924549;geschlossene Wortart;8956;F12;gleiche Bedeutung wie Rho (Substantiv)
 Rhoa;Substantiv;WB:Q15331491;;32;F6;zu wenig belegt (3 Punkte)
 Rhob;Substantiv;WB:Q15322137;;;F6;zu wenig belegt (2 Punkte)
 Rhoc;Substantiv;WB:Q24396143;;;F6;zu wenig belegt (2 Punkte)
@@ -210562,6 +210705,7 @@ Roringstek;Substantiv;WA:Q2141190,WB:Q2141190;;61;F7;nur aus Artikelnamen, Klass
 Rorisit;Substantiv;WB:Q3941221;;;F6;zu wenig belegt (2 Punkte)
 Rorschach;Substantiv;ND:4304859-6;;16665;F1;Eigenname
 Ros;Substantiv;ND:4324866-4;;21669;F3;kurzes Wort ohne Prüfung
+rosa;Unveränderlich;GW;;241844;F12;gleiche Bedeutung wie rosa (Adjektiv)
 rosabraun;Adjektiv;BU;rosa+braun;421;F8;Stufe 4: beliebige Mischung zweier Farbwörter
 Rosacea;Substantiv;ND:4300506-8;;1651;F7;nur aus Artikelnamen, Klassen oder Normdatei
 rosaen;Unveränderlich;GW;;35;F8;Stufe 1: gebeugte, umgangssprachliche Form von rosa
@@ -210592,6 +210736,7 @@ Roscherit;Substantiv;WB:Q3442307;;16;F6;zu wenig belegt (3 Punkte)
 Rosciola;Substantiv;WB:Q139941419;;;F6;zu wenig belegt (2 Punkte)
 Roscoea;Substantiv;ND:1036933296;;30;F6;zu wenig belegt (3 Punkte)
 Roscoelith;Substantiv;WA:Q2091836,WB:Q2091836;;63;F7;nur aus Artikelnamen, Klassen oder Normdatei
+rosé;Unveränderlich;TM,GW;;;F12;gleiche Bedeutung wie rosé (Adjektiv)
 Rosébier;Substantiv;WB:Q2688292;;;F6;zu wenig belegt (2 Punkte)
 Roseck;Substantiv;ND:1052660819;;240;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Rosegones;Substantiv;WA:Q586278,WB:Q586278;;;F6;zu wenig belegt (3 Punkte)
@@ -211385,6 +211530,7 @@ Rucaparib;Substantiv;WA:Q7376558;;;F6;zu wenig belegt (2 Punkte)
 Rucas;Substantiv;WB:Q1722438;;33;F6;zu wenig belegt (3 Punkte)
 Ruchè;Substantiv;WA:Q473255,WB:Q473255;;;F6;zu wenig belegt (3 Punkte)
 Ruché;Substantiv;WB:Q473255;;;F6;zu wenig belegt (2 Punkte)
+ruck;Unveränderlich;GW;;24621;F12;gleiche Bedeutung wie Ruck (Substantiv)
 Ruckeisen;Substantiv;WB:Q13681;;;F6;zu wenig belegt (2 Punkte)
 Rucklidgeit;Substantiv;WB:Q3942225;;;F6;zu wenig belegt (1 Punkte)
 Ruckman;Substantiv;WB:Q7376632;;99;F6;zu wenig belegt (3 Punkte)
@@ -211753,6 +211899,7 @@ Rumplagens;Substantiv;GW;;;F8;Stufe 1: unbekannt, wirkt wie gebeugte Form
 Rumpmas;Substantiv;WB:Q10657741;;;F6;zu wenig belegt (2 Punkte)
 Rumregatta;Substantiv;WB:Q633181;;60;F6;zu wenig belegt (3 Punkte)
 rumrutschen;Verb;BU;rum+rutschen;495;F8;Stufe 4: umgangssprachliche freie Bildung mit rum-
+rums;Unveränderlich;WD:L615825,GW;;4626;F12;gleiche Bedeutung wie Rums (Substantiv)
 Rumsberg;Substantiv;ND:1055972951;;;F6;zu wenig belegt (2 Punkte)
 rumscharwenzeln;Verb;WD:L804814;;101;F8;Stufe 4: Kurzform eines Verbs mit herum-
 rumscharwänzeln;Verb;WD:L804815;;;F8;Stufe 4: beliebige Bildung mit rum-
@@ -212320,6 +212467,7 @@ Räppeleisen;Substantiv;WB:Q2258362;;;F6;zu wenig belegt (1 Punkte)
 Räsoneurin;Substantiv;GW;;;F8;Stufe 2: ungebräuchliche weibliche Form
 Räsoneurinne;Substantiv;GW;;;F8;Stufe 0: fehlerhafte Schreibung von Räsoneurin
 Räsonierer;Substantiv;WD:L878685;;258;F8;Stufe 4: seltene Ableitung zu räsonieren
+räß;Adjektiv;WD:L806405;;215;F12;gleiche Bedeutung wie räss (Adjektiv)
 Rät;Substantiv;WD:L764513,GW;;6010;F3;kurzes Wort ohne Prüfung
 Rätech;Substantiv;WB:Q165437;;;F6;zu wenig belegt (2 Punkte)
 Rätegedanke;Substantiv;BU;räte+gedanke;1404;F6;zu wenig belegt (3 Punkte)
@@ -224285,6 +224433,7 @@ Seilzugleiter;Substantiv;WB:Q138832503;;;F6;zu wenig belegt (1 Punkte)
 Seilzugpoti;Substantiv;GW;;;F8;Stufe 0: technisches Bauteil, nur Fachleuten bekannt
 Seimaage;Substantiv;WB:Q5650138;;;F6;zu wenig belegt (2 Punkte)
 Seimas;Substantiv;WA:Q374152;;825;F7;nur aus Artikelnamen, Klassen oder Normdatei
+sein;Unveränderlich;WD:L411090;;1750726;F12;gleiche Bedeutung wie sein (Pronomen)
 Seineinsel;Substantiv;TM;;472;F8;Stufe 3: Insel in der Seine, durchsichtig
 Seiner;Substantiv;WB:Q7887273,ND:4425438-6;;391125;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Seinerboot;Substantiv;ND:4425438-6;;;F6;zu wenig belegt (2 Punkte)
@@ -224640,6 +224789,7 @@ Sekundästraße;Substantiv;WB:Q3081879;;;F6;zu wenig belegt (1 Punkte)
 Sekurant;Substantiv;WB:Q333518;;;F6;zu wenig belegt (2 Punkte)
 Sekurisation;Substantiv;ND:1231444150;;67;F6;zu wenig belegt (2 Punkte)
 Sekuwa;Substantiv;WA:Q16979930,WB:Q16979930;;;F6;zu wenig belegt (3 Punkte)
+sela;Unveränderlich;WD:L585605,GW;;2952;F12;gleiche Bedeutung wie Sela (Substantiv)
 Selachii;Substantiv;ND:4022957-9;;340;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Seladaloura;Substantiv;WA:Q2267443;;;F6;zu wenig belegt (1 Punkte)
 Seladelpar;Substantiv;WA:Q27268037,WB:Q27268037;;;F6;zu wenig belegt (3 Punkte)
@@ -226324,6 +226474,7 @@ Sexverbot;Substantiv;WD:L1439861;;430;F8;Stufe 4: durchsichtig, Verbot von Sex
 Sexwirtschaft;Substantiv;ND:7842698-4;;;F6;zu wenig belegt (1 Punkte)
 Sexworker;Substantiv;WB:Q36633;;148;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Sexy;Substantiv;WB:Q464859;;18544;F7;nur aus Artikelnamen, Klassen oder Normdatei
+sexy;Unveränderlich;TM,GW;;100143;F12;gleiche Bedeutung wie sexy (Adjektiv)
 Seychelle;Substantiv;WB:Q100363435,ND:7721540-0;;76;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Seychellenfalke;Substantiv;GW;;;F8;Stufe 2: einzelne Vogelart, kaum bekannt
 Seychellenkreol;Substantiv;GW,WB:Q34015;;61;F8;Stufe 4: Kreolsprache der Seychellen, wenig geläufig
@@ -226950,6 +227101,8 @@ Shynghyz;Substantiv;WA:Q21197934;;;F6;zu wenig belegt (2 Punkte)
 Shyobunon;Substantiv;ND:4396993-8;;;F6;zu wenig belegt (2 Punkte)
 Shyrdak;Substantiv;WA:Q1587270,WB:Q1587270;;;F6;zu wenig belegt (3 Punkte)
 Shyris;Substantiv;WA:Q5491411;;;F6;zu wenig belegt (2 Punkte)
+si;Ton- und Buchstabenname;RG,GW,ND:4484859-6;geschlossene Wortart;266503;F12;gleiche Bedeutung wie Si (Substantiv)
+si;Unveränderlich;WD:L411031;;266503;F12;gleiche Bedeutung wie Si (Substantiv)
 Siabuwa;Substantiv;WA:Q1417811;;;F6;zu wenig belegt (2 Punkte)
 Siae;Substantiv;WB:Q18255407;;45;F6;zu wenig belegt (3 Punkte)
 Siakanie;Substantiv;WA:Q2280694;;;F6;zu wenig belegt (2 Punkte)
@@ -226992,6 +227145,7 @@ Sibutramin;Substantiv;WA:Q424151;;819;F7;nur aus Artikelnamen, Klassen oder Norm
 Sibylla;Substantiv;WB:Q273320,ND:4220923-7;;13994;F7;nur aus Artikelnamen, Klassen oder Normdatei
 sibyllenhaft;Adjektiv;WD:L825827;;125;F8;Stufe 4: frei gebildet auf -haft, üblich ist sibyllinisch
 Sibyna;Substantiv;WB:Q7507359;;;F6;zu wenig belegt (2 Punkte)
+Sic;Substantiv;WA:Q192003;;71693;F12;gleiche Bedeutung wie sic (Unveränderlich)
 Sica;Substantiv;WB:Q1170496;;4108;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Sicarius;Substantiv;WB:Q13046022;;115;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Siccain;Substantiv;WA:Q82923031,WB:Q82923031;;;F6;zu wenig belegt (3 Punkte)
@@ -227191,6 +227345,7 @@ Sidpietersit;Substantiv;WB:Q3960179;;;F6;zu wenig belegt (1 Punkte)
 Sidsho;Substantiv;ND:4252162-2;;;F6;zu wenig belegt (2 Punkte)
 Siduron;Substantiv;WA:Q27155591,WB:Q27155591;;;F6;zu wenig belegt (3 Punkte)
 Sidwillit;Substantiv;WB:Q3960184;;;F6;zu wenig belegt (2 Punkte)
+sie;Unveränderlich;WD:L304142;;1769594;F12;gleiche Bedeutung wie sie (Pronomen)
 Siebabfall;Substantiv;TM;;;F6;zu wenig belegt (2 Punkte)
 Siebanalyse;Substantiv;WA:Q901870,WB:Q901870;;2205;F7;nur aus Artikelnamen, Klassen oder Normdatei
 siebartig;Adjektiv;WD:L825868,GW;;2417;F8;Stufe 4: beliebige Bildung mit -artig
@@ -230308,6 +230463,7 @@ Sokratikerin;Substantiv;RG;weiblich: Sokratiker;;F8;Stufe 2: ungebräuchliche we
 Sokratismus;Substantiv;ND:4470314-4;;2352;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Sokuhi;Substantiv;WA:Q7555427;;;F6;zu wenig belegt (2 Punkte)
 Sokushinbutsu;Substantiv;WA:Q285632;;;F6;zu wenig belegt (1 Punkte)
+sol;Unveränderlich;WD:L411032;;138347;F12;gleiche Bedeutung wie sol (Ton- und Buchstabenname)
 Soladulcidin;Substantiv;ND:4377407-6;;86;F6;zu wenig belegt (2 Punkte)
 Solanaceae;Substantiv;ND:4171062-9;;2178;F4;lateinischer Name einer Tier- oder Pflanzengruppe
 Solanazeen;Substantiv;ND:4171062-9;;260;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -230523,6 +230679,7 @@ Sollzinssatz;Substantiv;BU;soll+zinssatz;1879;F6;zu wenig belegt (3 Punkte)
 Solmisation;Substantiv;WA:Q223064,WB:Q223064,ND:4195059-8;;1926;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Solnhoferin;Substantiv;GW;;;F8;Stufe 2: Einwohnerin eines kleinen Ortes
 Solnhoferinne;Substantiv;GW;;;F8;Stufe 0: Verstümmelung von Solnhoferinnen
+solo;Unveränderlich;GW;;71766;F12;gleiche Bedeutung wie solo (Adjektiv)
 Solocantate;Substantiv;WD:L775834;;48;F8;Stufe 2: veraltete Schreibung von Solokantate
 Solodrehung;Substantiv;WA:Q2299140;;;F6;zu wenig belegt (1 Punkte)
 Soloeinlage;Substantiv;TM;;340;F6;zu wenig belegt (3 Punkte)
@@ -245309,6 +245466,7 @@ Taboritin;Substantiv;GW;;;F8;Stufe 4: weibliche Form zu Taborit, ungebräuchlich
 Taborlicht;Substantiv;WD:L1441336,WA:Q1289960;;387;F8;Stufe 4: Begriff der orthodoxen Theologie
 Tabot;Substantiv;WA:Q694360,WB:Q694360;;252;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Tabtoxin;Substantiv;ND:4358037-3;;42;F6;zu wenig belegt (3 Punkte)
+tabu;Unveränderlich;TM,GW;;110508;F12;gleiche Bedeutung wie tabu (Adjektiv)
 Tabubereich;Substantiv;TM,GW;;2031;F8;Stufe 4: durchsichtige Zusammensetzung mit Bereich
 Tabugegenstand;Substantiv;TM;;30;F6;zu wenig belegt (2 Punkte)
 Tabuik;Substantiv;WA:Q1331140;;;F6;zu wenig belegt (2 Punkte)
@@ -249663,6 +249821,7 @@ Tetanusschutz;Substantiv;BU;tetanus+schutz;1037;F6;zu wenig belegt (3 Punkte)
 Tetanustoxin;Substantiv;ND:4184840-8;;1984;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Tetartoedrie;Substantiv;WD:L1471116;;68;F8;Stufe 2: Spezialbegriff der Kristallographie
 Tetawak;Substantiv;WB:Q7449015;;;F6;zu wenig belegt (2 Punkte)
+Tête;Substantiv;TM,GW;;;F12;gleiche Bedeutung wie Tete (Substantiv)
 Tetfest;Substantiv;ND:1160193975;;83;F6;zu wenig belegt (3 Punkte)
 Teth;Substantiv;WB:Q15163;;472;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Tether;Substantiv;RG;Währung;668;F8;Stufe 2: Name einer Kryptowährung und englisches Wort
@@ -251709,6 +251868,7 @@ Thümmlitzwald;Substantiv;WA:Q64788566;;49;F6;zu wenig belegt (2 Punkte)
 Thüringentag;Substantiv;WA:Q1473728;;79;F6;zu wenig belegt (2 Punkte)
 Thüringerkönig;Substantiv;GW;;559;F8;Stufe 2: einfach ein König der Thüringer
 Thüringerwald;Substantiv;BU;thüringer+wald;1896;F6;zu wenig belegt (3 Punkte)
+ti;Ton- und Buchstabenname;RG,GW,ND:4551900-6;geschlossene Wortart;104089;F12;gleiche Bedeutung wie Ti (Substantiv)
 Tiabendazol;Substantiv;WB:Q424986,ND:4310439-3;;309;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Tiadenol;Substantiv;WA:Q7800043,WB:Q7800043;;;F6;zu wenig belegt (3 Punkte)
 Tiadinil;Substantiv;WA:Q19310041,WB:Q19310041;;;F6;zu wenig belegt (3 Punkte)
@@ -261065,6 +261225,7 @@ unhemmbar;Adjektiv;RG;Un-: hemmen;957;F8;Stufe 4: Ableitung auf -bar, wenig gebr
 unherzlich;Adjektiv;RG;Un-: herzlich;252;F8;Stufe 4: verneinte Ableitung, selten gebraucht
 unhomerisch;Adjektiv;RG;Un-: homerisch;514;F8;Stufe 2: frei gebildete Verneinung zu homerisch
 unhomogen;Adjektiv;RG;Un-: homogen;485;F8;Stufe 3: ungewöhnliche Nebenform zu inhomogen
+uni;Unveränderlich;GW;;73097;F12;gleiche Bedeutung wie uni (Adjektiv)
 Uniability;Substantiv;WA:Q2493734;;;F6;zu wenig belegt (2 Punkte)
 Uniabschluss;Substantiv;BU;uni+abschluss;1496;F6;zu wenig belegt (3 Punkte)
 Uniatismus;Substantiv;WA:Q2493738,WB:Q2493738;;335;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -266476,6 +266637,7 @@ Viehverkauf;Substantiv;BU;vieh+verkauf;1257;F6;zu wenig belegt (3 Punkte)
 Viehverstellung;Substantiv;WA:Q1670342,WB:Q1670342,ND:4671091-7;;273;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Viehwucher;Substantiv;WB:Q28143487;;86;F6;zu wenig belegt (3 Punkte)
 Viel;Substantiv;GW,WB:Q12771847;;749861;F8;Stufe 3: Großschreibung von viel, kein eigenes Substantiv
+viel;Unveränderlich;TM,WD:L489639,GW,WB:Q25556293,ND:7571111-4;;1570690;F12;gleiche Bedeutung wie viel (Adjektiv)
 vieladerig;Adjektiv;TM,WD:L853235,GW;;;F8;Stufe 2: beliebig gebildetes Adjektiv zu Ader
 vieladrig;Adjektiv;TM,WD:L853234,GW;;57;F8;Stufe 4: durchsichtig, mit vielen Adern
 Vielartenmodell;Substantiv;ND:4338492-4;;;F6;zu wenig belegt (0 Punkte)
@@ -266553,6 +266715,8 @@ Viennale;Substantiv;TM,GW;;1397;F8;Stufe 3: Name des Wiener Filmfestivals
 Vienne;Substantiv;GW;;36014;F1;Eigenname
 Viennetta;Substantiv;WA:Q2348879,WB:Q2348879;;96;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Vientiane;Substantiv;GW;;3005;F1;Eigenname
+Vier;Zahl;RG,GW;geschlossene Wortart;713060;F12;gleiche Bedeutung wie Vier (Substantiv)
+vier;Unveränderlich;WD:L302429;;1482985;F12;gleiche Bedeutung wie vier (Zahl)
 vieraderig;Adjektiv;TM,GW;;;F8;Stufe 3: seltenes technisches Adjektiv für Kabel
 vieradrig;Adjektiv;TM,GW;;89;F8;Stufe 3: technisches Adjektiv für Kabel
 vierarmig;Adjektiv;GW;;614;F8;Stufe 4: durchsichtige Zahlbildung, mit vier Armen
@@ -267979,6 +268143,7 @@ Volkszoologie;Substantiv;ND:4443809-6;;60;F6;zu wenig belegt (2 Punkte)
 Volkszählerin;Substantiv;RG;weiblich: Volkszähler;;F8;Stufe 3: kaum gebrauchte weibliche Form
 Volksärztin;Substantiv;RG;weiblich: Volksarzt;;F8;Stufe 1: kaum belegte weibliche Bildung
 Volkwerdung;Substantiv;ND:4121225-3;;4961;F7;nur aus Artikelnamen, Klassen oder Normdatei
+voll;Unveränderlich;WD:L595148;;1221329;F12;gleiche Bedeutung wie voll (Adjektiv)
 Vollabdruck;Substantiv;BU;voll+abdruck;1022;F6;zu wenig belegt (3 Punkte)
 Vollabi;Substantiv;WB:Q708387;;;F6;zu wenig belegt (2 Punkte)
 Vollabitur;Substantiv;TM,WB:Q708387;;234;F8;Stufe 4: seltene Bezeichnung für allgemeines Abitur
@@ -271589,6 +271754,7 @@ Warzenstift;Substantiv;WD:L819202;;;F8;Stufe 4: Stift zur Behandlung von Warzen
 Warzentaube;Substantiv;WB:Q13360246,ND:4525295-6;;41;F6;zu wenig belegt (3 Punkte)
 Warzenvirus;Substantiv;ND:4276381-2;;222;F6;zu wenig belegt (3 Punkte)
 warzenähnlich;Adjektiv;TM;;177;F8;Stufe 2: beliebige Bildung mit -ähnlich
+was;Unveränderlich;WD:L411100;;1701375;F12;gleiche Bedeutung wie was (Pronomen)
 Wasa;Substantiv;GW,WA:Q1735738,WB:Q27876640;;11851;F8;Stufe 3: schwedisches Königshaus, auch Marke
 Wasabipaste;Substantiv;WB:Q68437707;;579;F6;zu wenig belegt (3 Punkte)
 Wasalauf;Substantiv;WA:Q615072,WB:Q615072;;169;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -272788,6 +272954,7 @@ wegzunehmend;Adjektiv;TM,GW;;;F5;Form von wegnehmen
 wegzusehen;Verb;GW;;11122;F5;Form von wegsehen
 wegzutragend;Adjektiv;TM,GW;;;F5;Form von wegtragen
 Wegübergang;Substantiv;WB:Q171448;;158;F6;zu wenig belegt (3 Punkte)
+weh;Unveränderlich;WD:L496659;;421331;F12;gleiche Bedeutung wie weh (Adjektiv)
 Wehau;Substantiv;WB:Q2554353;;;F6;zu wenig belegt (2 Punkte)
 Wehegeschrei;Substantiv;BU;wehe+geschrei;1142;F6;zu wenig belegt (3 Punkte)
 wehenartig;Adjektiv;WD:L919635;;273;F8;Stufe 4: beliebige Ableitung auf -artig
@@ -273572,6 +273739,7 @@ Weißöl;Substantiv;WA:Q6557471;;266;F7;nur aus Artikelnamen, Klassen oder Normd
 Weisungsweg;Substantiv;ND:4389972-9;;141;F6;zu wenig belegt (3 Punkte)
 Weiswurst;Substantiv;WB:Q707636;;;F6;zu wenig belegt (2 Punkte)
 Weit;Substantiv;GW;;418025;F8;Stufe 4: technisch für größte Weite, etwa Schiffbau
+weit;Unveränderlich;TM,GW;;1519753;F12;gleiche Bedeutung wie weit (Adjektiv)
 weitabgewandt;Adjektiv;BU;weit+abgewandt;692;F6;zu wenig belegt (3 Punkte)
 weitabliegend;Adjektiv;WD:L861061;;33;F8;Stufe 3: Zusammenschreibung von weit abliegend
 Weitabspannmast;Substantiv;WA:Q2556596;;;F6;zu wenig belegt (0 Punkte)
@@ -274460,6 +274628,7 @@ Wepsien;Substantiv;WB:Q37556;;;F6;zu wenig belegt (2 Punkte)
 Wepsin;Substantiv;GW;;;F8;Stufe 3: Angehörige eines kleinen finno-ugrischen Volkes
 Wepsinn;Substantiv;GW;;;F8;Stufe 3: unbekannt, wohl verstümmelte Form
 wepsisch;Adjektiv;GW;;131;F8;Stufe 4: Adjektiv zu kleinem finnougrischem Volk
+wer;Unveränderlich;WD:L226822;;1293015;F12;gleiche Bedeutung wie wer (Pronomen)
 Werauhia;Substantiv;ND:4373071-1;;;F6;zu wenig belegt (2 Punkte)
 Werbbezirk;Substantiv;WA:Q2559979;;199;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Werbeabgabe;Substantiv;WA:Q1696025;;395;F6;zu wenig belegt (3 Punkte)
@@ -276756,6 +276925,7 @@ Wippfeuer;Substantiv;WB:Q17136097;;;F6;zu wenig belegt (2 Punkte)
 Wippkübel;Substantiv;WB:Q12080198;;;F6;zu wenig belegt (2 Punkte)
 Wippmotte;Substantiv;ND:4297808-7;;;F6;zu wenig belegt (2 Punkte)
 Wippvogel;Substantiv;WB:Q125526;;;F6;zu wenig belegt (2 Punkte)
+wir;Unveränderlich;WD:L304140;;1547783;F12;gleiche Bedeutung wie wir (Pronomen)
 Wirada;Substantiv;WB:Q13098538;;;F6;zu wenig belegt (2 Punkte)
 Wirbelanomalie;Substantiv;ND:4202712-3;;49;F6;zu wenig belegt (2 Punkte)
 Wirbelarterie;Substantiv;WB:Q516546;;213;F6;zu wenig belegt (3 Punkte)
@@ -277177,6 +277347,7 @@ Wogenschwall;Substantiv;BU;wogen+schwall;1713;F6;zu wenig belegt (3 Punkte)
 Wogonin;Substantiv;WA:Q409606,WB:Q409606;;33;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Wogulisch;Substantiv;WB:Q33759;;401;F7;nur aus Artikelnamen, Klassen oder Normdatei
 wohinunter;Unveränderlich;WD:L488512;;75;F8;Stufe 3: seltene beliebige Adverbbildung
+wohl;Unveränderlich;TM,WD:L411011,GW,ND:7841929-3;;1465228;F12;gleiche Bedeutung wie wohl (Adjektiv)
 wohlangebracht;Adjektiv;TM,GW;;238;F8;Stufe 4: durchsichtige Bildung mit wohl
 wohlangesehen;Adjektiv;BU;wohl+angesehen;689;F6;zu wenig belegt (3 Punkte)
 wohlbedachte;Adjektiv;TM;;4365;F5;Form von wohlbedacht
@@ -277403,6 +277574,8 @@ Województwo;Substantiv;WB:Q150093;;;F6;zu wenig belegt (1 Punkte)
 Wójt;Substantiv;WB:Q98637505;;;F6;zu wenig belegt (2 Punkte)
 Wojwode;Substantiv;WB:Q275102,ND:4288899-2;;1040;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Wojwodschaft;Substantiv;WB:Q150093;;1362;F7;nur aus Artikelnamen, Klassen oder Normdatei
+wok;Adjektiv;GW;;849;F12;gleiche Bedeutung wie woke (Adjektiv)
+woke;Unveränderlich;GW;;2083;F12;gleiche Bedeutung wie woke (Adjektiv)
 Wokou;Substantiv;WA:Q697605,WB:Q697605;;;F6;zu wenig belegt (3 Punkte)
 Wolant;Substantiv;WB:Q9377619;;;F6;zu wenig belegt (2 Punkte)
 Wolaytta;Substantiv;WB:Q36943;;;F6;zu wenig belegt (2 Punkte)
@@ -279014,6 +279187,7 @@ Xeyl;Substantiv;WB:Q13176229;;;F6;zu wenig belegt (2 Punkte)
 Xhaxché;Substantiv;WA:Q1474710;;;F6;zu wenig belegt (2 Punkte)
 Xhindi;Substantiv;WB:Q8044001;;;F6;zu wenig belegt (2 Punkte)
 Xhubleta;Substantiv;WA:Q24913070,ND:1275501435;;;F6;zu wenig belegt (3 Punkte)
+Xi;Ton- und Buchstabenname;RG,WD:L924403;geschlossene Wortart;19951;F12;gleiche Bedeutung wie Xi (Substantiv)
 Xia;Substantiv;ND:1101487100;;4471;F3;kurzes Wort ohne Prüfung
 Xiadynastie;Substantiv;ND:1101487100;;;F6;zu wenig belegt (1 Punkte)
 Xiaism;Substantiv;ND:1165548100;;;F6;zu wenig belegt (2 Punkte)
@@ -280443,6 +280617,8 @@ Zehenthof;Substantiv;ND:4131950-3;;419;F7;nur aus Artikelnamen, Klassen oder Nor
 Zehentscheuer;Substantiv;ND:4595653-4;;83;F6;zu wenig belegt (2 Punkte)
 Zehentscheune;Substantiv;ND:4595653-4;;70;F6;zu wenig belegt (2 Punkte)
 Zehlendorfer;Substantiv;TM;;4830;F8;Stufe 3: Einwohner eines Berliner Ortsteils, zu speziell
+Zehn;Zahl;RG,GW;geschlossene Wortart;474842;F12;gleiche Bedeutung wie Zehn (Substantiv)
+zehn;Unveränderlich;WD:L347769;;1167696;F12;gleiche Bedeutung wie zehn (Zahl)
 Zehnakter;Substantiv;WB:Q421744;;;F6;zu wenig belegt (2 Punkte)
 Zehnarmer;Substantiv;WD:L1471362,ND:4190568-4;;;F8;Stufe 4: seltene Bezeichnung für zehnarmige Kopffüßer
 Zehnbambushalle;Substantiv;ND:4286143-3;;229;F6;zu wenig belegt (2 Punkte)
@@ -281752,6 +281928,7 @@ Zestenschneider;Substantiv;WB:Q196816;;87;F6;zu wenig belegt (1 Punkte)
 Zesteur;Substantiv;GW,WB:Q196816;;;F8;Stufe 4: Küchengerät, meist als Zestenreißer bekannt
 Zestod;Substantiv;ND:4144000-6;;;F6;zu wenig belegt (2 Punkte)
 Zet;Substantiv;WB:Q196820;;3997;F3;kurzes Wort ohne Prüfung
+Zeta;Ton- und Buchstabenname;RG,WD:L918213,GW;geschlossene Wortart;8690;F12;gleiche Bedeutung wie Zeta (Substantiv)
 Zéta;Substantiv;WB:Q8076053;;;F6;zu wenig belegt (2 Punkte)
 Zetafunktion;Substantiv;ND:4190764-4;;1119;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Zetaintegral;Substantiv;ND:4825925-1;;;F6;zu wenig belegt (1 Punkte)
@@ -282281,6 +282458,7 @@ Ziffernwert;Substantiv;GW;;458;F8;Stufe 4: durchsichtig, Wert einer Ziffer
 Ziffersystem;Substantiv;WB:Q1074145;;79;F6;zu wenig belegt (2 Punkte)
 ziffrig;Adjektiv;TM,GW;;36;F8;Stufe 3: nur in Verbindungen wie zweiziffrig
 Ziftomenib;Substantiv;WA:Q133521494,WB:Q133521494;;;F6;zu wenig belegt (3 Punkte)
+zig;Unveränderlich;GW;;77131;F12;gleiche Bedeutung wie zig (Adjektiv)
 Zigajaschaf;Substantiv;ND:7579237-0;;;F6;zu wenig belegt (1 Punkte)
 Ziganologie;Substantiv;WB:Q2037434,ND:4205071-6;;;F6;zu wenig belegt (2 Punkte)
 Zigarettchen;Substantiv;WD:L902086;;1628;F8;Stufe 4: beliebige Verkleinerungsform von Zigarette
@@ -283622,6 +283800,7 @@ Zuchtversuch;Substantiv;GW;;414;F8;Stufe 3: einfach ein Versuch der Züchtung
 Zuchtwert;Substantiv;ND:4212023-8;;1334;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Zuchtwidder;Substantiv;WD:L832465;;144;F8;Stufe 4: einfach ein Widder zur Zucht
 Zuchtziel;Substantiv;ND:4328970-8;;3251;F7;nur aus Artikelnamen, Klassen oder Normdatei
+zuck;Unveränderlich;WD:L937846;;16640;F12;gleiche Bedeutung wie Zuck (Substantiv)
 Zucke;Substantiv;GW;;1312;F5;Form von Zuck
 Zuckerabkommen;Substantiv;ND:4219239-0;;895;F6;zu wenig belegt (3 Punkte)
 Zuckerahorn;Substantiv;WB:Q214733,ND:4375578-1;;1090;F7;nur aus Artikelnamen, Klassen oder Normdatei
@@ -284835,6 +285014,8 @@ Zweckzuschuss;Substantiv;WD:L1444769;;54;F8;Stufe 4: seltener Ausdruck des Finan
 Zweckzuweisung;Substantiv;ND:4191204-4;;367;F6;zu wenig belegt (3 Punkte)
 Zweckzuwendung;Substantiv;WA:Q231870;;595;F6;zu wenig belegt (3 Punkte)
 Zweefapollo;Substantiv;WB:Q1853512;;;F6;zu wenig belegt (1 Punkte)
+Zwei;Zahl;RG,GW;geschlossene Wortart;1230914;F12;gleiche Bedeutung wie Zwei (Substantiv)
+zwei;Unveränderlich;WD:L34133;;1698393;F12;gleiche Bedeutung wie zwei (Zahl)
 zweiaderig;Adjektiv;TM,GW;;;F8;Stufe 4: technische Beschreibung nach Zahl der Adern
 Zweibalkenkreuz;Substantiv;WA:Q10477353;;;F6;zu wenig belegt (0 Punkte)
 Zweibandenspiel;Substantiv;WD:L1444771;;;F6;zu wenig belegt (3 Punkte)
@@ -285397,10 +285578,12 @@ Zwitterion;Substantiv;WA:Q245115,WB:Q245115,ND:4283360-7;;971;F7;nur aus Artikel
 Zwittermünze;Substantiv;WA:Q2253387,WB:Q2253387;;31;F6;zu wenig belegt (3 Punkte)
 Zwitterparagraf;Substantiv;WA:Q18410324;;;F6;zu wenig belegt (0 Punkte)
 Zwiwwelkuche;Substantiv;WB:Q22980;;;F6;zu wenig belegt (1 Punkte)
+zwo;Unveränderlich;WD:L466843;;36710;F12;gleiche Bedeutung wie zwo (Zahl)
 Zwobot;Substantiv;WA:Q245114;;;F6;zu wenig belegt (2 Punkte)
 Zwockel;Substantiv;WA:Q245118;;181;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Zwollock;Substantiv;WB:Q76878515;;;F6;zu wenig belegt (2 Punkte)
 Zwottronin;Substantiv;WB:Q3706351;;;F6;zu wenig belegt (2 Punkte)
+zwäg;Unveränderlich;GW;;273;F12;gleiche Bedeutung wie zwäg (Adjektiv)
 Zwängung;Substantiv;WA:Q31836573;;446;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Zwänzger;Substantiv;WB:Q231721;;70;F6;zu wenig belegt (3 Punkte)
 Zwänzgerle;Substantiv;WA:Q245147;;;F6;zu wenig belegt (2 Punkte)
@@ -286094,6 +286277,7 @@ Zürichseeufer;Substantiv;TM;;961;F6;zu wenig belegt (3 Punkte)
 Öhruhr;Substantiv;WB:Q294754;;;F6;zu wenig belegt (2 Punkte)
 Ökelname;Substantiv;WB:Q49614;;54;F6;zu wenig belegt (3 Punkte)
 Ökistik;Substantiv;WA:Q3076155;;;F6;zu wenig belegt (2 Punkte)
+öko;Unveränderlich;GW;;21564;F12;gleiche Bedeutung wie öko (Adjektiv)
 Ökoakustik;Substantiv;WB:Q7564965;;;F6;zu wenig belegt (2 Punkte)
 Ökoarchitektur;Substantiv;WD:L925369;;55;F8;Stufe 4: durchsichtige Zusammensetzung mit Öko-
 Ökobank;Substantiv;TM,WD:L765762,GW,WA:Q294836;;750;F8;Stufe 3: Name einer früheren Bank
@@ -286425,6 +286609,7 @@ Zürichseeufer;Substantiv;TM;;961;F6;zu wenig belegt (3 Punkte)
 Übelmännin;Substantiv;RG;weiblich: Übelmann;;F8;Stufe 1: ungebräuchliche weibliche Form von Übelmann
 Übelsee;Substantiv;WA:Q18410393;;;F6;zu wenig belegt (2 Punkte)
 übelwollend;Adjektiv;TM;;2462;F5;Form von übelwollen
+üben;Unveränderlich;WD:L494839;;601564;F12;gleiche Bedeutung wie üben (Verb)
 Über;Substantiv;WB:Q3576879;;1382151;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Überabtastung;Substantiv;WA:Q331222,WB:Q331222;;462;F7;nur aus Artikelnamen, Klassen oder Normdatei
 Überabzählbar;Substantiv;WB:Q1128796;;66;F6;zu wenig belegt (2 Punkte)

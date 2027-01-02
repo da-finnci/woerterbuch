@@ -17,7 +17,7 @@ def pronomen():
         r += [(w, "Pronomen, ungebeugt")] + _gebeugt(w, "Pronomen")
         r.append((w + "s", "Pronomen, Neutrum (verkürzt)"))
     for w, kurz in (("unser", "unsr"), ("euer", "eur")):
-        r += [(w, "Pronomen, ungebeugt")] + (_gebeugt(w, "Pronomen") if w == "unser" else []) + _gebeugt(kurz, "Pronomen")
+        r += [(w, "Pronomen, ungebeugt")] + _gebeugt(w, "Pronomen") + _gebeugt(kurz, "Pronomen")
         r += [(w + "m", "Pronomen, Dativ (verkürzt)"), (w + "n", "Pronomen (verkürzt)"), (w + "s", "Pronomen, Neutrum (verkürzt)")]
     for w in "dies jen jed jedwed jeglich welch solch manch irgendwelch etwelch all beid etlich mehrer ebensolch derartig folgend".split():
         r += _gebeugt(w, "Pronomen")

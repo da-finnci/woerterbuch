@@ -169,7 +169,7 @@ Zählt bei einem trennbaren Verb die Form ohne den abgetrennten Teil, steht dies
 | `Zahladjektiv, ungebeugt` | ACHTFACH |
 | `Zahladjektiv, -e` * | ACHTFACHE |
 | `Zahladverb` | ACHTENS |
-| `Substantiv` | ACHT |
+| `Substantiv` | ZWÖLF |
 | `Substantiv, Gen.` | ACHTERS |
 | `Substantiv, Pl.` | ACHTEN |
 | `Substantiv, Dat. Pl.` | ACHTERN |
