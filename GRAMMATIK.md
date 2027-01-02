@@ -51,6 +51,7 @@ Angaben: Steigerung (`k` regelmäßig, `u` mit Umlaut), Tilgung, nur attributiv,
 - **A6 Englische Adjektive auf -y** bekommen keine deutschen Endungen, nur Steigerungsformen: SEXY, SEXYER, SEXYSTE.
 - **A7 Wörter auf -weise** nach einem Substantiv werden gebeugt, aber nicht gesteigert: STUFENWEISEN. Nach einem Adjektiv wie in GLÜCKLICHERWEISE bleiben sie unverändert.
 - **A8 Regionale Endungen.** Neben -haltig gilt auch -hältig, neben -farbig auch -färbig, wie es in Österreich üblich ist: ALKOHOLHÄLTIG, ANDERSFÄRBIG.
+- **A9 Verkürzte Formen.** Manche Adjektive auf -e gelten auch ohne dieses e: BÖS zu *böse*, ÖD zu *öde*. Sie stehen in `daten/weitere_formen.tsv`, zusammen mit einzelnen seltenen Nebenformen wie GRÖSSESTE.
 
 ## Substantive
 

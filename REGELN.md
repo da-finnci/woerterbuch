@@ -67,7 +67,7 @@ Diese Regeln machen aus `grundformen_gesammelt.csv` die Datei `grundformen.csv`.
 - **F9 Falsche Wortart.** Einzelne Einträge, die eine Quelle mit falscher Wortart führt, etwa *vollkommen* als Verb. Sie stehen in `werkzeug/grundformen/daten/falsche_wortart.tsv`.
 - **F10 Bedeutung unbekannt.** Wörter, deren Bedeutung das KI-Modell nicht sicher kannte. Sie stehen in `werkzeug/grundformen/daten/bedeutung_unbekannt.tsv`.
 - **F11 Ohne Beleg.** Wörter, die nur aus der Sprachkenntnis des KI-Modells stammen und für die wir keine Quelle haben: AYE, TWERKEN.
-- **F12 Doppelt.** Ein Eintrag je Bedeutung. Führen die Quellen dasselbe Wort mehrfach mit gleicher Bedeutung, etwa *la* als Tonname, als Substantiv und als unveränderliches Wort, bleibt nur ein Eintrag. Unterschiede wie *Arm* und *arm* oder *Blau* (die Farbe) und *blau* bleiben. Spielbare Wörter fallen dadurch nicht weg. Geprüft sind bisher die Grundformen mit 2 bis 4 Buchstaben. Sie stehen in `werkzeug/grundformen/daten/doppelt.tsv`.
+- **F12 Doppelt.** Ein Eintrag je Bedeutung. Führen die Quellen dasselbe Wort mehrfach mit gleicher Bedeutung, etwa *la* als Tonname, als Substantiv und als unveränderliches Wort, bleibt nur ein Eintrag. Unterschiede wie *Arm* und *arm* oder *Blau* (die Farbe) und *blau* bleiben. Spielbare Wörter fallen dadurch nicht weg. Verkürzte Formen wie *bös* zählen zur vollen Form *böse*. Alle zusammengefassten Einträge stehen in `werkzeug/grundformen/daten/doppelt.tsv`.
 
 | Regel | aussortiert |
 |---|---|
@@ -82,7 +82,7 @@ Diese Regeln machen aus `grundformen_gesammelt.csv` die Datei `grundformen.csv`.
 | F9 Falsche Wortart | 19 |
 | F10 Bedeutung unbekannt | 63 |
 | F11 Ohne Beleg | 14 |
-| F12 Doppelt | 185 |
+| F12 Doppelt | 1.445 |
 
 Zahlwörter, Pronomen, Ton- und Buchstabennamen und die einzeln geprüften kurzen Wörter bleiben unabhängig von diesen Regeln, außer F11 und F12. Weitere Wörter gelten nach einzelner Prüfung, etwa *moxen* und Marken wie OPEL. Sie stehen mit Begründung in `werkzeug/grundformen/daten/einzeln_geprueft.tsv`.
 

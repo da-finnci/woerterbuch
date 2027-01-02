@@ -31,7 +31,7 @@ Zwei Listen nennen die Formen, die genau so in einer Quelle stehen:
 
 Alle anderen gebeugten Formen hat unsere Formenbildung nach [GRAMMATIK.md](GRAMMATIK.md) gebildet.
 
-Die Angaben zur Beugung haben zwei Grundlagen. Ein Programm leitet sie aus den Formen in der Trennmuster-Wortliste und in Wikidata ab (`daten/abgeleitet/`). War das Ergebnis lückenhaft oder unsicher, hat Claude Opus 5.6 die Beugung einzeln angegeben (`daten/beugung.tsv`, 107.808 Grundformen). Steht ein Wort in beiden, gilt die einzelne Angabe.
+Die Angaben zur Beugung haben zwei Grundlagen. Ein Programm leitet sie aus den Formen in der Trennmuster-Wortliste und in Wikidata ab (`daten/abgeleitet/`). War das Ergebnis lückenhaft oder unsicher, hat Claude Opus 5.6 die Beugung einzeln angegeben (`daten/beugung.tsv`, 107.554 Grundformen). Steht ein Wort in beiden, gilt die einzelne Angabe.
 
 ## Definitionen
 

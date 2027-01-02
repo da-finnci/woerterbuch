@@ -37,6 +37,8 @@ def eintraege():
         yield "Substantiv", w, lambda w=w, g=g, pl=pl, f=f, a=a: G.substantiv(
             w, g.split(",") if g else (), pl.split(",") if pl else (), dativ_e=not f, wie_adjektiv=bool(a))
     erlaubt = grundformen()
+    for w, a, form, b in tabelle("weitere_formen.tsv"):      # A9: bös zu böse
+        yield a, w, lambda form=form, b=b: [(form, b)]
     for w, a in erlaubt:
         if a == "Unveränderlich":
             yield a, w, lambda w=w: [(w, "unveränderlich")]

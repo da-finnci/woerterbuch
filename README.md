@@ -2,7 +2,7 @@
 
 Ein deutsches Wörterbuch für Wortspiele mit Bedeutung und Grammatik, von Grund auf gebaut, nachvollziehbar und unter MIT-Lizenz.
 
-**1.008.942 Wortformen** mit 2 bis 15 Buchstaben zu 189.182 Grundformen (Lemmata). Alle Wortformen stehen in Großbuchstaben, mit Ä, Ö und Ü und mit SS statt ß.
+**1.008.942 Wortformen** mit 2 bis 15 Buchstaben zu 187.922 Grundformen (Lemmata). Alle Wortformen stehen in Großbuchstaben, mit Ä, Ö und Ü und mit SS statt ß.
 
 ## Das Wörterbuch
 
@@ -24,7 +24,7 @@ So sieht eine Zeile der CSV aus:
 ## So entsteht das Wörterbuch
 
 1. **Grundformen sammeln.** Aus mehreren freien Quellen und einigen Bildungsregeln entstehen 476.282 Grundformen. → [QUELLEN.md](QUELLEN.md), [`grundformen_gesammelt.csv`](grundformen_gesammelt.csv)
-2. **Unpassende Grundformen aussortieren.** Feste Regeln entfernen Namen, Abkürzungen und zu selten belegte Wörter. Was dann noch übrig ist, bewertet ein KI-Modell einzeln. 189.182 Grundformen bleiben. → [REGELN.md](REGELN.md), [`grundformen.csv`](grundformen.csv)
+2. **Unpassende Grundformen aussortieren.** Feste Regeln entfernen Namen, Abkürzungen und zu selten belegte Wörter. Was dann noch übrig ist, bewertet ein KI-Modell einzeln. 187.922 Grundformen bleiben. → [REGELN.md](REGELN.md), [`grundformen.csv`](grundformen.csv)
 3. **Bedeutung und Beugung ergänzen.** Jede Grundform bekommt eine kurze Definition und die Angaben, die man zum Beugen braucht, zum Beispiel *Haus, des Hauses, die Häuser*. → [`daten/`](daten)
 4. **Formen bilden.** Die Formenbildung erzeugt daraus alle Wortformen mit 2 bis 15 Buchstaben. → [GRAMMATIK.md](GRAMMATIK.md)
 
@@ -48,6 +48,7 @@ python3 -m woerterbuch.bauen lang.txt --laenge 21     # eigene Wortliste mit and
 |---|---|
 | Grundform aufnehmen oder entfernen | `grundformen.csv` |
 | Beugung eines Worts | `daten/beugung.tsv` |
+| Einzelne weitere Form eines Worts | `daten/weitere_formen.tsv` |
 | Definition | `daten/definitionen.tsv` |
 | Starke und unregelmäßige Verben | `daten/starke_verben.tsv`, `daten/unregelmaessige_verben.tsv` |
 | Einzelne Form sperren | `daten/ausschluss.tsv` |

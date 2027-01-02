@@ -132,6 +132,7 @@ Zählt bei einem trennbaren Verb die Form ohne den abgetrennten Teil, steht dies
 | Grammatik | Beispiel |
 |---|---|
 | `Positiv, ungebeugt` | SCHÖN |
+| `Positiv, ungebeugt (verkürzt)` | BÖS |
 | `Positiv, -e` * | SCHÖNE |
 | `Positiv, Dat. (verkürzt)` | UNSAUBERM |
 | `Positiv, schwach (verkürzt)` | UNSAUBERN |
@@ -163,16 +164,12 @@ Zählt bei einem trennbaren Verb die Form ohne den abgetrennten Teil, steht dies
 |---|---|
 | `Zahlwort` | DREI |
 | `Ordnungszahl, -e` * | ACHTE |
-| `Bruchzahl` | ACHTEL |
-| `Bruchzahl, Gen.` | ACHTELS |
-| `Bruchzahl, Dat. Pl.` | ACHTELN |
+| `Bruchzahl` | VIERZEHNTEL |
+| `Bruchzahl, Gen.` | VIERZEHNTELS |
+| `Bruchzahl, Dat. Pl.` | VIERZEHNTELN |
 | `Zahladjektiv, ungebeugt` | ACHTFACH |
 | `Zahladjektiv, -e` * | ACHTFACHE |
 | `Zahladverb` | ACHTENS |
-| `Substantiv` | ZWÖLF |
-| `Substantiv, Gen.` | ACHTERS |
-| `Substantiv, Pl.` | ACHTEN |
-| `Substantiv, Dat. Pl.` | ACHTERN |
 | `zu zweit, zu dritt` | ACHT |
 | `unveränderlich: zwanziger Jahre` | ACHTZIGER |
 
@@ -181,7 +178,7 @@ Zählt bei einem trennbaren Verb die Form ohne den abgetrennten Teil, steht dies
 | Grammatik | Beispiel |
 |---|---|
 | `Nom. Sg.` | AIS |
-| `Gen. und Pl.` | ALEPHS |
+| `Gen. und Pl.` | ESZETTS |
 
 ### Unveränderlich
 

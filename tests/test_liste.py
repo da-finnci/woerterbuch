@@ -95,13 +95,13 @@ class Dateien(unittest.TestCase):
         self.assertFalse([z["Wort"] for z in self.csv if not z["Definition"]][:5])
 
     def test_nichts_doppelt(self):
-        """F12: Bei 2 bis 4 Buchstaben steht jede Bedeutung nur einmal da, und jedes zusammengefasste Wort bleibt spielbar."""
+        """F12: Gleich geschriebene Grundformen haben keine Bedeutung gemeinsam, und jedes zusammengefasste Wort bleibt spielbar."""
         weg = list(tabelle("grundformen/daten/doppelt.tsv", WURZEL / "werkzeug")); da = grundformen()
         for w, a, w2, a2 in weg:
             self.assertNotIn((w, a), da); self.assertIn((w2, a2), da); self.assertIn(G.spielform(w), self.w)
         gruppen = {}
         for w, a, d in tabelle("definitionen.tsv"):
-            if len(G.spielform(w)) <= 4: gruppen.setdefault(G.spielform(w), []).append((w, a, d))
+            gruppen.setdefault(G.spielform(w), []).append((w, a, d))
         for g in gruppen.values():
             teile = [(t, w, a) for w, a, d in g for t in {re.sub(r"^[^:]*: |\W", "", x).lower() for x in d.split(";")}]
             self.assertEqual(len(teile), len({t for t, _, _ in teile}), g)
