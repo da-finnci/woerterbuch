@@ -1,4 +1,4 @@
-# Kurze Wörter und Wörter mit seltenen Buchstaben, einzeln geprüft von Claude Opus 5.6 (REGELN.md, Abschnitt Kurze Wörter)
+# Kurze Wörter und Wörter mit seltenen Buchstaben, einzeln geprüft von Claude Opus 5.6 (doku/REGELN.md, Abschnitt Kurze Wörter)
 # Wort; Art (S Substantiv, V Verb, A Adjektiv, U unveränderlich); Beugung (S: Genitivendungen|Mehrzahl; V: p = Partizip beugbar, s = ohne ge-, x+ = trennbarer Teil, x_ = feste Vorsilbe; A: k/u = Steigerung, - = keine, i = ungebeugt); Definition
 ad;U;;lateinisch: zu
 bi;U;;ugs.: zu Männern und Frauen hingezogen

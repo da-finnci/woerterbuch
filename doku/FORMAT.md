@@ -1,6 +1,6 @@
 # Wörterbuchformat
 
-So ist ein Wörterbuch als CSV-Datei aufgebaut. [`woerterbuch.csv`](woerterbuch.csv) hat dieses Format, und eigene Wörterbücher lassen sich genauso anlegen. Woher die Wörter kommen, steht in [QUELLEN.md](QUELLEN.md).
+So ist ein Wörterbuch als CSV-Datei aufgebaut. [`woerterbuch.csv`](../woerterbuch.csv) hat dieses Format, und eigene Wörterbücher lassen sich genauso anlegen. Woher die Wörter kommen, steht in [QUELLEN.md](QUELLEN.md).
 
 ## Beispiel
 
@@ -37,7 +37,7 @@ Weitere Spalten sind erlaubt, zum Beispiel für eigene Notizen. Beim Einlesen ei
 - **Jede Form zählt einzeln.** Steht nur BANK in der Datei, gilt BÄNKE nicht.
 - **Kodierung** ist UTF-8.
 
-Ohne weitere Angaben genügt eine Textdatei mit einem Wort je Zeile, wie [`wortliste.txt`](wortliste.txt).
+Ohne weitere Angaben genügt eine Textdatei mit einem Wort je Zeile, wie [`wortliste.txt`](../wortliste.txt).
 
 ## Wortarten und Grammatik
 

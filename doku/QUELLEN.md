@@ -1,6 +1,6 @@
 # Quellen
 
-Alle Quellen sind frei nutzbar. [`quellen.csv`](quellen.csv) erklärt die Kürzel, die in den Dateien der Grundformen stehen.
+Alle Quellen sind frei nutzbar. [`grundformen/quellen.csv`](../grundformen/quellen.csv) erklärt die Kürzel, die in den Dateien der Grundformen stehen.
 
 ## Grundformen
 
@@ -20,14 +20,14 @@ Dazu kommen zwei eigene Kürzel:
 - **RG:** nach einer Regel aus einer anderen Grundform gebildet, zum Beispiel TANZLEHRERIN. Die Regeln G1 bis G6 stehen in [REGELN.md](REGELN.md#grundformen-bilden).
 - **KI:** aus der Sprachkenntnis von Claude Opus 5.6 (`claude-opus-5-6`), einem KI-Modell von Anthropic. Das allein genügt nicht: Solche Grundformen werden aussortiert (F11 in [REGELN.md](REGELN.md)).
 
-Die Quellen jeder Grundform stehen in [`grundformen.csv`](grundformen.csv), Spalte „Quellen“. Dort sind alle genannt, in denen sie vorkommt. Nummern hinter dem Doppelpunkt führen zum Eintrag: `WD:L496896` steht für <https://www.wikidata.org/wiki/Lexeme:L496896>, `ND:4167303-7` für <https://d-nb.info/gnd/4167303-7>.
+Die Quellen jeder Grundform stehen in [`grundformen/grundformen.csv`](../grundformen/grundformen.csv), Spalte „Quellen“. Dort sind alle genannt, in denen sie vorkommt. Nummern hinter dem Doppelpunkt führen zum Eintrag: `WD:L496896` steht für <https://www.wikidata.org/wiki/Lexeme:L496896>, `ND:4167303-7` für <https://d-nb.info/gnd/4167303-7>.
 
 ## Formen
 
 Zwei Listen nennen die Formen, die genau so in einer Quelle stehen:
 
-- [`daten/belegte_formen.txt`](daten/belegte_formen.txt): in der Trennmuster-Wortliste
-- [`daten/belegte_formen_wikidata.txt`](daten/belegte_formen_wikidata.txt): in Wikidata
+- [`daten/belegte_formen.txt`](../daten/belegte_formen.txt): in der Trennmuster-Wortliste
+- [`daten/belegte_formen_wikidata.txt`](../daten/belegte_formen_wikidata.txt): in Wikidata
 
 Alle anderen gebeugten Formen hat unsere Formenbildung nach [GRAMMATIK.md](GRAMMATIK.md) gebildet.
 
@@ -35,7 +35,7 @@ Die Angaben zur Beugung haben zwei Grundlagen. Ein Programm leitet sie aus den F
 
 ## Definitionen
 
-Alle Definitionen hat Claude Opus 5.6 in eigenen Worten geschrieben. Rund 100.000 davon entstanden schon für ein eigenes Wortspiel, die übrigen für dieses Wörterbuch. Bei einzelnen seltenen Wörtern haben wir vorher nachgeschlagen, was sie bedeuten. Der Prompt steht in [`bewertung/prompt_bedeutung.md`](bewertung/prompt_bedeutung.md).
+Alle Definitionen hat Claude Opus 5.6 in eigenen Worten geschrieben. Rund 100.000 davon entstanden schon für ein eigenes Wortspiel, die übrigen für dieses Wörterbuch. Bei einzelnen seltenen Wörtern haben wir vorher nachgeschlagen, was sie bedeuten. Der Prompt steht in [`bewertung/prompt_bedeutung.md`](../bewertung/prompt_bedeutung.md).
 
 ## Regeln
 
@@ -43,7 +43,7 @@ Die Regeln in [REGELN.md](REGELN.md) und [GRAMMATIK.md](GRAMMATIK.md) sind unser
 
 ## Neu bauen
 
-Für Änderungen an einzelnen Wörtern genügen die Befehle im [README](README.md#etwas-ändern). Wer alles von den Quellen an neu aufbauen will, braucht rund 3 Stunden und 8 GB Speicher:
+Für Änderungen an einzelnen Wörtern genügen die Befehle im [README](../README.md#etwas-ändern). Wer alles von den Quellen an neu aufbauen will, braucht rund 3 Stunden und 8 GB Speicher:
 
 ```
 # Quellen holen

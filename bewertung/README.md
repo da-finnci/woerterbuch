@@ -11,7 +11,7 @@ Claude Opus 5.6 (`claude-opus-5-6`) hat an zwei Stellen mitgearbeitet: Es hat di
 
 # 1. Bewertung der Grundformen
 
-Nach den Regeln F1 bis F7 blieben 267.536 Grundformen übrig. Jede davon hat das Modell mit einer Stufe von 0 bis 10 und einer kurzen Begründung bewertet. Ab Stufe 5 bleibt ein Wort im Wörterbuch (Regel F8 in [REGELN.md](../REGELN.md)). Steht es im Duden von 1890, reicht Stufe 3.
+Nach den Regeln F1 bis F7 blieben 267.536 Grundformen übrig. Jede davon hat das Modell mit einer Stufe von 0 bis 10 und einer kurzen Begründung bewertet. Ab Stufe 5 bleibt ein Wort im Wörterbuch (Regel F8 in [REGELN.md](../doku/REGELN.md)). Steht es im Duden von 1890, reicht Stufe 3.
 
 ## Urteil
 

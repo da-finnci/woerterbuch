@@ -1,4 +1,4 @@
-"""Prüft Regeln aus REGELN.md an der fertig gebauten Liste."""
+"""Prüft Regeln aus doku/REGELN.md an der fertig gebauten Liste."""
 import csv
 import re
 import unittest
@@ -51,10 +51,10 @@ class Dateien(unittest.TestCase):
     def setUpClass(cls):
         cls.w = set((WURZEL / "wortliste.txt").read_text(encoding="utf-8").split())
         cls.csv = zeilen("woerterbuch.csv")
-        cls.ids = {z["ID"] for z in zeilen("quellen.csv")}
+        cls.ids = {z["ID"] for z in zeilen("grundformen/quellen.csv")}
 
     def test_grundformen(self):
-        with open(WURZEL / "grundformen_gesammelt.csv", encoding="utf-8-sig", newline="") as f: z = list(csv.DictReader(f, delimiter=";"))
+        with open(WURZEL / "grundformen/grundformen_gesammelt.csv", encoding="utf-8-sig", newline="") as f: z = list(csv.DictReader(f, delimiter=";"))
         self.assertEqual(len(z), len({(x["Grundform"], x["Wortart"]) for x in z}))
         for x in z:
             q = {y.split(":")[0] for y in x["Quellen"].split(",")}
@@ -63,7 +63,7 @@ class Dateien(unittest.TestCase):
     def test_gefiltert(self):
         def lies(n):
             with open(WURZEL / n, encoding="utf-8-sig", newline="") as f: return {(z["Grundform"], z["Wortart"]): z for z in csv.DictReader(f, delimiter=";")}
-        alle, gut, weg = lies("grundformen_gesammelt.csv"), lies("grundformen.csv"), lies("grundformen_aussortiert.csv")
+        alle, gut, weg = lies("grundformen/grundformen_gesammelt.csv"), lies("grundformen/grundformen.csv"), lies("grundformen/grundformen_aussortiert.csv")
         self.assertFalse(gut.keys() & weg.keys()); self.assertEqual(alle.keys() - gut.keys(), weg.keys())
         self.assertFalse([x for x, z in gut.items() if z["Quellen"] == "KI"])
         self.assertTrue(all(z["Regel"] and z["Grund"] for z in weg.values()))

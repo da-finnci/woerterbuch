@@ -1,5 +1,5 @@
 #!/bin/sh
-# Leitet daten/abgeleitet/ neu aus der Trennmuster-Wortliste und Wikidata ab (rund 5 Minuten). Vorher die Quellen holen, siehe QUELLEN.md.
+# Leitet daten/abgeleitet/ neu aus der Trennmuster-Wortliste und Wikidata ab (rund 5 Minuten). Vorher die Quellen holen, siehe doku/QUELLEN.md.
 set -e
 cd "$(dirname "$0")/../.."
 mkdir -p bau

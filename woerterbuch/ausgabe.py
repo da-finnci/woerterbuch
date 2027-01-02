@@ -1,7 +1,7 @@
 """Schreibt wortliste.txt (nur Wörter) und woerterbuch.csv (Grundform, Wortart, Grammatik, Definition je Wortform).
 
 Eine Zeile je Wort und Grundform. Ein Wort mit mehreren Lesarten steht also mehrfach in der CSV.
-Die Quellen der Grundformen stehen in grundformen.csv, die belegten Formen in daten/belegte_formen.txt und daten/belegte_formen_wikidata.txt.
+Die Quellen der Grundformen stehen in grundformen/grundformen.csv, die belegten Formen in daten/belegte_formen.txt und daten/belegte_formen_wikidata.txt.
 """
 import csv
 from .bauen import WURZEL, G, ausschluss, eintraege, gueltig, tabelle

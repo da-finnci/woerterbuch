@@ -1,4 +1,4 @@
-"""Wählt die Grundformen aus Regeln und Google Books aus und schreibt grundformen_gesammelt.csv"""
+"""Wählt die Grundformen aus Regeln und Google Books aus und schreibt grundformen/grundformen_gesammelt.csv"""
 from kandidaten import *
 C = speicher("kandidaten", kandidaten); POOL = {K(g) for g, _ in L}; ART = speicher("artikel", artikel); W = {}; ZAHL = collections.Counter()
 
@@ -120,7 +120,7 @@ for (w, a), c in sorted(C.items()):
 
 if __name__ == "__main__":
     n = 0
-    with open(WURZEL / "grundformen_gesammelt.csv", "w", encoding="utf-8-sig", newline="") as f:
+    with open(WURZEL / "grundformen/grundformen_gesammelt.csv", "w", encoding="utf-8-sig", newline="") as f:
         aus_ = csv.writer(f, delimiter=";", lineterminator="\n"); aus_.writerow(["Grundform", "Wortart", "Quellen", "Herkunft", "Bände"])
         alle = {(g, a): (",".join(q + (":" + nr if nr and q != "RG" else "") for q, nr in s.items()), s.get("RG", "")) for (g, a), s in L.items()} | {x: (q, h) for x, (q, h, _) in W.items()}
         for (g, a), (q, h) in sorted(alle.items(), key=lambda x: (K(x[0][0]), x[0])):

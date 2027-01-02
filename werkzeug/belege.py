@@ -1,5 +1,5 @@
 """Schreibt daten/belegte_formen.txt und daten/belegte_formen_wikidata.txt: Formen unserer Liste, die in der Trennmuster-Wortliste
-oder bei einem Wikidata-Lexem unserer Grundformen stehen. Alle anderen gebeugten Formen sind nach GRAMMATIK.md gebildet. Braucht die Quellen in quellen/."""
+oder bei einem Wikidata-Lexem unserer Grundformen stehen. Alle anderen gebeugten Formen sind nach doku/GRAMMATIK.md gebildet. Braucht die Quellen in quellen/."""
 import csv, glob, sys
 from pathlib import Path
 WURZEL = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(WURZEL), str(WURZEL / "werkzeug/ableitung")]

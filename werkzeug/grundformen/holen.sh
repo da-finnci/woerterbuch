@@ -1,5 +1,5 @@
 #!/bin/sh
-# Holt die Quellen der Grundformen nach quellen/grundformen/. Wikidata-Lexeme und Trennmuster-Wortliste siehe QUELLEN.md. Dauer: rund 2 Stunden.
+# Holt die Quellen der Grundformen nach quellen/grundformen/. Wikidata-Lexeme und Trennmuster-Wortliste siehe doku/QUELLEN.md. Dauer: rund 2 Stunden.
 set -e
 cd "$(dirname "$0")/../.."
 Z=quellen/grundformen

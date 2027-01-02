@@ -1,4 +1,4 @@
-# Eigennamen und Schreibfehler unter den Substantiv-Kandidaten, von Claude Opus 5.6 aussortiert (REGELN.md, N1)
+# Eigennamen und Schreibfehler unter den Substantiv-Kandidaten, von Claude Opus 5.6 aussortiert (doku/REGELN.md, N1)
 Aachen
 Aadorf
 Aalders

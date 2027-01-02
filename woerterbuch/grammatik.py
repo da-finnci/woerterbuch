@@ -1,7 +1,7 @@
 """Formenbildung: erzeugt aus einer Grundform und ihren Angaben alle Beugungsformen.
 
 Jede Funktion liefert eine Liste (Form, Bestimmung). Welche Angaben ein Wort braucht, steht in
-GRAMMATIK.md. Die Kürzel in den Kommentaren (V1, S2, A3 ...) verweisen auf die Regeln dort.
+doku/GRAMMATIK.md. Die Kürzel in den Kommentaren (V1, S2, A3 ...) verweisen auf die Regeln dort.
 """
 import re
 from functools import lru_cache

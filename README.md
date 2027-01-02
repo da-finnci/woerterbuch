@@ -10,8 +10,8 @@ Ein deutsches Wörterbuch für Wortspiele mit Bedeutung und Grammatik, von Grund
 |---|---|
 | [`wortliste.txt`](wortliste.txt) | reine Wortliste, eine Wortform je Zeile |
 | [`woerterbuch.csv`](woerterbuch.csv) | jede Wortform mit Grundform, Wortart, Grammatik und Definition |
-| [`grundformen.csv`](grundformen.csv) | alle Grundformen des Wörterbuchs mit ihren Quellen |
-| [`quellen.csv`](quellen.csv) | Legende: was die Kürzel der Quellen bedeuten, mit Adresse und Lizenz |
+| [`grundformen/grundformen.csv`](grundformen/grundformen.csv) | alle Grundformen des Wörterbuchs mit ihren Quellen |
+| [`grundformen/quellen.csv`](grundformen/quellen.csv) | Legende: was die Kürzel der Quellen bedeuten, mit Adresse und Lizenz |
 
 So sieht eine Zeile der CSV aus:
 
@@ -19,16 +19,16 @@ So sieht eine Zeile der CSV aus:
 |---|---|---|---|---|
 | APPARATEN | Apparat | Substantiv | Dat. Pl. | Gerät |
 
-[FORMAT.md](FORMAT.md) beschreibt alle Spalten und Grammatikangaben. Die Dateien sind UTF-8 mit Semikolon als Trennzeichen. Hat eine Wortform mehrere Lesarten, hat sie mehrere Zeilen. Alle Definitionen stammen vom KI-Modell. Die Quellen eines Worts stehen bei seiner Grundform in `grundformen.csv`.
+[FORMAT.md](doku/FORMAT.md) beschreibt alle Spalten und Grammatikangaben. Die Dateien sind UTF-8 mit Semikolon als Trennzeichen. Hat eine Wortform mehrere Lesarten, hat sie mehrere Zeilen. Alle Definitionen stammen vom KI-Modell. Die Quellen eines Worts stehen bei seiner Grundform in `grundformen/grundformen.csv`.
 
 ## So entsteht das Wörterbuch
 
-1. **Grundformen sammeln.** Aus mehreren freien Quellen und einigen Bildungsregeln entstehen 476.282 Grundformen. → [QUELLEN.md](QUELLEN.md), [`grundformen_gesammelt.csv`](grundformen_gesammelt.csv)
-2. **Unpassende Grundformen aussortieren.** Feste Regeln entfernen Namen, Abkürzungen und zu selten belegte Wörter. Was dann noch übrig ist, bewertet ein KI-Modell einzeln. 187.922 Grundformen bleiben. → [REGELN.md](REGELN.md), [`grundformen.csv`](grundformen.csv)
+1. **Grundformen sammeln.** Aus mehreren freien Quellen und einigen Bildungsregeln entstehen 476.282 Grundformen. → [QUELLEN.md](doku/QUELLEN.md), [`grundformen/grundformen_gesammelt.csv`](grundformen/grundformen_gesammelt.csv)
+2. **Unpassende Grundformen aussortieren.** Feste Regeln entfernen Namen, Abkürzungen und zu selten belegte Wörter. Was dann noch übrig ist, bewertet ein KI-Modell einzeln. 187.922 Grundformen bleiben. → [REGELN.md](doku/REGELN.md), [`grundformen/grundformen.csv`](grundformen/grundformen.csv)
 3. **Bedeutung und Beugung ergänzen.** Jede Grundform bekommt eine kurze Definition und die Angaben, die man zum Beugen braucht, zum Beispiel *Haus, des Hauses, die Häuser*. → [`daten/`](daten)
-4. **Formen bilden.** Die Formenbildung erzeugt daraus alle Wortformen mit 2 bis 15 Buchstaben. → [GRAMMATIK.md](GRAMMATIK.md)
+4. **Formen bilden.** Die Formenbildung erzeugt daraus alle Wortformen mit 2 bis 15 Buchstaben. → [GRAMMATIK.md](doku/GRAMMATIK.md)
 
-Jede Entscheidung lässt sich nachlesen: Jedes aussortierte Wort steht mit Regel und Grund in [`grundformen_aussortiert.csv`](grundformen_aussortiert.csv), jedes Urteil der KI mit Begründung in [`bewertung/`](bewertung/README.md).
+Jede Entscheidung lässt sich nachlesen: Jedes aussortierte Wort steht mit Regel und Grund in [`grundformen/grundformen_aussortiert.csv`](grundformen/grundformen_aussortiert.csv), jedes Urteil der KI mit Begründung in [`bewertung/`](bewertung/README.md).
 
 Als KI-Modell wurde Claude Opus 5.6 von Anthropic genutzt. Es hat die Grundformen bewertet, die Definitionen geschrieben, die Beugung angegeben, wo sie nicht sicher aus den Quellen folgte, und Zweifelsfälle entschieden.
 
@@ -46,7 +46,7 @@ python3 -m woerterbuch.bauen lang.txt --laenge 21     # eigene Wortliste mit and
 
 | Was | Wo |
 |---|---|
-| Grundform aufnehmen oder entfernen | `grundformen.csv` |
+| Grundform aufnehmen oder entfernen | `grundformen/grundformen.csv` |
 | Beugung eines Worts | `daten/beugung.tsv` |
 | Einzelne weitere Form eines Worts | `daten/weitere_formen.tsv` |
 | Definition | `daten/definitionen.tsv` |
@@ -61,7 +61,7 @@ python3 -m woerterbuch.ausgabe    # wortliste.txt und woerterbuch.csv
 python3 -m unittest               # Tests
 ```
 
-Wie man die Quellen neu holt und die Grundformen neu sammelt, steht in [QUELLEN.md](QUELLEN.md#neu-bauen).
+Wie man die Quellen neu holt und die Grundformen neu sammelt, steht in [QUELLEN.md](doku/QUELLEN.md#neu-bauen).
 
 ## Aufbau
 
@@ -70,6 +70,8 @@ Wie man die Quellen neu holt und die Grundformen neu sammelt, steht in [QUELLEN.
 | `woerterbuch/` | Formenbildung, Bau des Wörterbuchs, Nachschlagen |
 | `daten/` | Beugung und Definition je Grundform, belegte Formen |
 | `bewertung/` | die beiden Prompts und alle Urteile der KI |
+| `grundformen/` | alle gesammelten, aussortierten und behaltenen Grundformen, Legende der Quellen |
+| `doku/` | Format, Quellen, Regeln und Grammatik |
 | `werkzeug/` | Programme, die Grundformen sammeln, aussortieren und die Tabellen in `daten/` bauen |
 
 ## Grenzen
@@ -82,4 +84,4 @@ Hinweise auf Fehler sind willkommen.
 
 ## Lizenz
 
-MIT, siehe [LICENSE](LICENSE). Die Lizenzen der Quellen stehen in [QUELLEN.md](QUELLEN.md).
+MIT, siehe [LICENSE](LICENSE). Die Lizenzen der Quellen stehen in [QUELLEN.md](doku/QUELLEN.md).

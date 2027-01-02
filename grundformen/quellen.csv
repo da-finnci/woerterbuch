@@ -1,11 +1,11 @@
 ID;Name;Erklärung;Adresse;Lizenz
 TM;Trennmuster-Wortliste;Das Wort oder die Form steht in der Wortliste der deutschsprachigen Trennmustermannschaft, Stand 1. Mai 2016.;https://github.com/hyphenation/languages-german;MIT
-KI;Sprachkenntnis von Claude Opus 5.6;Aus der Sprachkenntnis des KI-Modells Claude Opus 5.6 (claude-opus-5-6) von Anthropic, ohne Einzelbeleg.;QUELLEN.md;MIT (Teil dieses Projekts)
+KI;Sprachkenntnis von Claude Opus 5.6;Aus der Sprachkenntnis des KI-Modells Claude Opus 5.6 (claude-opus-5-6) von Anthropic, ohne Einzelbeleg.;doku/QUELLEN.md;MIT (Teil dieses Projekts)
 WD;Wikidata;Das Wort oder die Form steht in den Lexemen von Wikidata. Hinter dem Doppelpunkt steht die Nummer des Lexems: WD:L496896 ist unter https://www.wikidata.org/wiki/Lexeme:L496896 zu finden.;https://www.wikidata.org/wiki/Wikidata:Lexicographical_data;CC0 1.0
 GW;german-wordlist;Eine Form des Wortes steht in der german-wordlist, Stand 13. September 2026.;https://github.com/enz/german-wordlist;CC0 1.0
 WA;Artikelname in Wikidata;Das Wort ist der Name eines Artikels der deutschen Wikipedia, wie Wikidata ihn führt. Hinter dem Doppelpunkt steht die Nummer des Objekts.;https://www.wikidata.org;CC0 1.0
 WB;Bezeichnung in Wikidata;Das Wort ist eine deutsche Bezeichnung eines Wikidata-Objekts, das eine Klasse von Dingen beschreibt. Hinter dem Doppelpunkt steht die Nummer des Objekts.;https://www.wikidata.org;CC0 1.0
 ND;Gemeinsame Normdatei;Das Wort ist ein Schlagwort oder eine Nebenbezeichnung in der Gemeinsamen Normdatei. Hinter dem Doppelpunkt steht die Nummer: ND:4167303-7 ist unter https://d-nb.info/gnd/4167303-7 zu finden.;https://www.dnb.de/gnd;CC0 1.0
 BU;Google Books Ngrams;Das Wort kommt in deutschen Büchern ab 1970 vor und hat unsere Filter bestanden. Die Spalte Herkunft nennt seine Teile.;https://storage.googleapis.com/books/ngrams/books/datasetsv3.html;CC BY 3.0
-RG;Regel;Das Wort ist nach einer Regel aus einer anderen Grundform gebildet (REGELN.md, Abschnitt Grundformen bilden). Die Spalte Herkunft nennt Regel und Ausgangswort.;REGELN.md;MIT (Teil dieses Projekts)
+RG;Regel;Das Wort ist nach einer Regel aus einer anderen Grundform gebildet (doku/REGELN.md, Abschnitt Grundformen bilden). Die Spalte Herkunft nennt Regel und Ausgangswort.;doku/REGELN.md;MIT (Teil dieses Projekts)
 DU;Duden von 1890;Das Wort ist ein Stichwort in Konrad Duden, Vollständiges Orthographisches Wörterbuch der deutschen Sprache, 3. Auflage, Leipzig 1890. Nur bei Wörtern angegeben, die deshalb im Wörterbuch bleiben.;https://www.gutenberg.org/ebooks/75007;gemeinfrei

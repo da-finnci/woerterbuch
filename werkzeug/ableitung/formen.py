@@ -1,6 +1,6 @@
 """Erzeugt aus einer Grundform und ihrer Beugungsangabe alle Formen.
 
-Die Regelnummern verweisen auf REGELN.md.
+Die Regelnummern verweisen auf doku/REGELN.md.
 """
 import os, re
 HIER = os.path.dirname(os.path.abspath(__file__))

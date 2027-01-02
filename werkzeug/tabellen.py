@@ -1,4 +1,4 @@
-"""Setzt die Beugungstabellen in daten/ zusammen: eine Zeile je Grundform aus grundformen.csv.
+"""Setzt die Beugungstabellen in daten/ zusammen: eine Zeile je Grundform aus grundformen/grundformen.csv.
 
 Die Angaben kommen aus zwei Dateien:
   daten/beugung.tsv      Beugung, die Claude Opus 5.6 für ein Wort einzeln angegeben hat (Schreibweise: bewertung/prompt_bedeutung.md)

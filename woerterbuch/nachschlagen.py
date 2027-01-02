@@ -12,7 +12,7 @@ def beleg(form, w):
     """Quellen, in denen genau diese Form steht"""
     if form == w: return ""
     q = [n for n, d in (("Trennmuster-Wortliste", "belegte_formen.txt"), ("Wikidata", "belegte_formen_wikidata.txt")) if form in (DATEN / d).read_text(encoding="utf-8").split()]
-    return ", Form belegt in: " + ", ".join(q) if q else ", Form nach GRAMMATIK.md gebildet"
+    return ", Form belegt in: " + ", ".join(q) if q else ", Form nach doku/GRAMMATIK.md gebildet"
 
 
 def herkunft(wort):
@@ -28,7 +28,7 @@ if __name__ == "__main__":
     a.add_argument("wort")
     a.add_argument("--formen", action="store_true", help="alle Formen der Grundform")
     x = a.parse_args()
-    gefunden = False; quellen = grundformen()      # Kürzel siehe quellen.csv
+    gefunden = False; quellen = grundformen()      # Kürzel siehe grundformen/quellen.csv
     if x.formen:
         for art, w, formen in eintraege():
             if w.lower() == x.wort.lower():

@@ -17,8 +17,8 @@ def tabelle(name, ordner=DATEN):
 
 
 def grundformen():
-    """(Grundform, Wortart) -> Quellen, aus grundformen.csv"""
-    with open(WURZEL / "grundformen.csv", encoding="utf-8-sig", newline="") as f:
+    """(Grundform, Wortart) -> Quellen, aus grundformen/grundformen.csv"""
+    with open(WURZEL / "grundformen/grundformen.csv", encoding="utf-8-sig", newline="") as f:
         return {(z["Grundform"], z["Wortart"]): z["Quellen"] for z in csv.DictReader(f, delimiter=";")}
 
 

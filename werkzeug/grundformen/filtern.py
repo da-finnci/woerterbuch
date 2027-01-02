@@ -1,4 +1,4 @@
-"""Sortiert unpassende Grundformen aus: grundformen_gesammelt.csv -> grundformen.csv und grundformen_aussortiert.csv (Regeln F1 bis F12)"""
+"""Sortiert unpassende Grundformen aus: grundformen/grundformen_gesammelt.csv -> grundformen/grundformen.csv und grundformen/grundformen_aussortiert.csv (Regeln F1 bis F12)"""
 from kandidaten import *
 GRENZE = 4                                                  # F6: so viele Punkte braucht ein Wort mindestens
 NAMENSQUELLEN = {"WA", "WB", "ND"}                          # F7: reichen allein nicht
@@ -18,7 +18,7 @@ def schreiben(p, kopf, zeilen):
 
 quellen = lambda z: {q.split(":")[0] for q in z["Quellen"].split(",")}
 baende = lambda z: int(z["Bände"] or 0)
-P = lesen(WURZEL / "grundformen_gesammelt.csv"); WEG = {}; DAZU = {}
+P = lesen(WURZEL / "grundformen/grundformen_gesammelt.csv"); WEG = {}; DAZU = {}
 def weg(x, regel, grund): WEG.setdefault(x, (regel, grund))
 with open(WURZEL / "bewertung/bewertung.csv", encoding="utf-8-sig", newline="") as f: BEWERTUNG = {(z["Grundform"], z["Wortart"]): z for z in csv.DictReader(f, delimiter=";")}
 DUDEN = {(K(w), w[0].isupper()) for w in open(HIER / "daten/duden1890.txt", encoding="utf-8").read().split()}
@@ -168,6 +168,6 @@ if __name__ == "__main__":
         if x in P: weg(x, "F12", "gleiche Bedeutung wie %s (%s)" % bleibt)
         else: DAZU.pop(x, None)
     print(offen, "ohne Bewertung,", len(BELEGT) - len(EINZELN), "über den Duden von 1890")
-    schreiben(WURZEL / "grundformen.csv", SPALTEN + ["Punkte"], [dict(z, Punkte=punkte(*x, quellen(z), baende(z))) for x, z in (P | DAZU | BELEGT).items() if x not in WEG])
-    schreiben(WURZEL / "grundformen_aussortiert.csv", SPALTEN + ["Regel", "Grund"], [dict(P[x], Regel=r, Grund=g) for x, (r, g) in WEG.items()])
+    schreiben(WURZEL / "grundformen/grundformen.csv", SPALTEN + ["Punkte"], [dict(z, Punkte=punkte(*x, quellen(z), baende(z))) for x, z in (P | DAZU | BELEGT).items() if x not in WEG])
+    schreiben(WURZEL / "grundformen/grundformen_aussortiert.csv", SPALTEN + ["Regel", "Grund"], [dict(P[x], Regel=r, Grund=g) for x, (r, g) in WEG.items()])
     print(len(P) + len(DAZU) - len(WEG), "bleiben, davon neu als Einzahl", len(DAZU)); print(collections.Counter(r for r, _ in WEG.values()))

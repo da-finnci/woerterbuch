@@ -42,7 +42,7 @@ Die meisten Grundformen stehen direkt in einer Quelle. Diese Regeln ergänzen we
 
 ## Unpassende Grundformen aussortieren
 
-Diese Regeln machen aus `grundformen_gesammelt.csv` die Datei `grundformen.csv`. Jedes aussortierte Wort steht mit Regel und Grund in `grundformen_aussortiert.csv`.
+Diese Regeln machen aus `grundformen/grundformen_gesammelt.csv` die Datei `grundformen/grundformen.csv`. Jedes aussortierte Wort steht mit Regel und Grund in `grundformen/grundformen_aussortiert.csv`.
 
 - **F1 Namen und Marken,** die nach N1 und N2 nicht gelten. Sie stehen mit ihrer Art in `werkzeug/grundformen/daten/namen_und_marken.tsv` und `eigennamen.txt`, oder Wikidata führt sie als Name. Namen mit eigener Bedeutung bleiben: KIEL, HAVANNA.
 - **F2 Kürzel** ohne Selbstlaut, meist Namen von Genen.
@@ -63,7 +63,7 @@ Diese Regeln machen aus `grundformen_gesammelt.csv` die Datei `grundformen.csv`.
 | Länge | je vier Buchstaben über 7 einer weniger |
 
 - **F7 Nur Namensquellen.** Artikelnamen, Klassenbezeichnungen und die Normdatei reichen allein nicht. Dort stehen viele Namen, Abkürzungen und Fachbegriffe.
-- **F8 KI-Bewertung.** Was nach F1 bis F7 bleibt, bewertet ein KI-Modell einzeln mit einer Stufe von 0 bis 10. Ab Stufe 5 bleibt das Wort. Steht es im Wörterbuch von Konrad Duden aus dem Jahr 1890, reicht Stufe 3: FINSTERKEIT, VERUNEINIGUNG. Prompt, Ablauf und jedes Urteil mit Begründung stehen in [`bewertung/`](bewertung/README.md).
+- **F8 KI-Bewertung.** Was nach F1 bis F7 bleibt, bewertet ein KI-Modell einzeln mit einer Stufe von 0 bis 10. Ab Stufe 5 bleibt das Wort. Steht es im Wörterbuch von Konrad Duden aus dem Jahr 1890, reicht Stufe 3: FINSTERKEIT, VERUNEINIGUNG. Prompt, Ablauf und jedes Urteil mit Begründung stehen in [`bewertung/`](../bewertung/README.md).
 - **F9 Falsche Wortart.** Einzelne Einträge, die eine Quelle mit falscher Wortart führt, etwa *vollkommen* als Verb. Sie stehen in `werkzeug/grundformen/daten/falsche_wortart.tsv`.
 - **F10 Bedeutung unbekannt.** Wörter, deren Bedeutung das KI-Modell nicht sicher kannte. Sie stehen in `werkzeug/grundformen/daten/bedeutung_unbekannt.tsv`.
 - **F11 Ohne Beleg.** Wörter, die nur aus der Sprachkenntnis des KI-Modells stammen und für die wir keine Quelle haben: AYE, TWERKEN.
